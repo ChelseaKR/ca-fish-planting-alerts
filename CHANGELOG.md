@@ -256,6 +256,10 @@ This repository was republished with a new history on 2026-09-18
 
 ### Changed
 
+- Site: on a California water page the gear block, with its affiliate links
+  and disclosure unchanged, now sits above the "Planting history" table
+  instead of below it (DECISIONS 0045, addendum 2026-11-24). No other page
+  changes.
 - Site: Google Analytics loads only on trouttruck.com and never in an
   automated browser (`navigator.webdriver`, as Playwright, Puppeteer and
   headless Chrome set it), so local builds and scripted checks are not

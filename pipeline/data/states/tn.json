@@ -2,7 +2,7 @@
   "schema": "cfpa-state-history-v1",
   "state": "TN",
   "checks": {
-    "last_attempt_at": "2026-12-01T13:29:44Z",
+    "last_attempt_at": "2026-12-02T01:36:37Z",
     "last_success_at": "2026-11-25T20:27:18Z",
     "last_attempt_ok": false,
     "last_error": "robots.txt at https://www.tn.gov/robots.txt answered HTTP 403; an unreadable robots.txt puts the host off-limits",

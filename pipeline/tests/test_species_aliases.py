@@ -74,12 +74,13 @@ def test_slugify_handles_punctuation():
     assert species_aliases.slugify("Trout - Rainbow") == "trout-rainbow"
 
 
-def test_real_committed_alias_file_loads_and_is_empty_today():
-    """The committed pipeline/data/species_aliases.json is the defensive,
-    empty-by-default table this module ships with -- real CDFW data has
-    never needed a curated entry."""
+def test_real_committed_alias_file_keeps_the_name_history_uses():
+    """The one curated entry: CDFW's Export file says "Rainbow Trout" where
+    its table said "Trout" (ADR 0077)."""
     path = Path(__file__).parent.parent / "data" / "species_aliases.json"
     table = species_aliases.SpeciesAliasTable.load(path)
-    assert table.entries == []
+    assert [e.canonical_name for e in table.entries] == ["Trout"]
+    assert table.normalize("Rainbow Trout") == "Trout"
+    assert table.normalize("Brook Trout") == "Brook Trout"
     assert table.normalize("Trout") == "Trout"
     assert table.normalize("Catfish") == "Catfish"

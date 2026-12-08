@@ -90,6 +90,8 @@ def _ca_state(v1: dict[str, Any]) -> dict[str, Any]:
         key=lambda wk: wk["start"],
         default=None,
     )
+    # Present only when this run could not read CDFW (ADR 0077).
+    status = v1.get("update_status")
     return {
         "code": "CA",
         "name": "California",
@@ -100,7 +102,7 @@ def _ca_state(v1: dict[str, Any]) -> dict[str, Any]:
         "current_week": v1["source_week"],
         "as_of": as_of.isoformat(),
         "newest_record": _week_period(newest) if newest else None,
-        "recency_note": None,
+        "recency_note": status["notice"] if status else None,
         "source": {
             "name": v1["source"]["name"],
             "url": v1["source"]["url"],
@@ -108,12 +110,12 @@ def _ca_state(v1: dict[str, Any]) -> dict[str, Any]:
             "content_sha256": v1["source"]["content_sha256"],
             "last_modified": None,
         },
-        # A California fetch that fails publishes nothing at all, so a v2
-        # with California in it always comes from a good fetch.
+        # A refused California read leaves the last good one here, with the
+        # failed attempt beside it (ADR 0077).
         "checks": {
-            "last_attempt_at": fetched_at,
+            "last_attempt_at": status["last_attempt_at"] if status else fetched_at,
             "last_success_at": fetched_at,
-            "last_attempt_ok": True,
+            "last_attempt_ok": not status,
         },
         "attribution": v1["attribution"],
         "disclaimer": CA_DISCLAIMER,

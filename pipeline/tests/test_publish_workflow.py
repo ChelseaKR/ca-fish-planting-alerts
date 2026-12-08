@@ -175,3 +175,11 @@ def test_no_expression_is_interpolated_into_a_run_body(steps):
     for name, block in steps.items():
         if "run: |" in block:
             assert "${{" not in _run_body(block), name
+
+
+def test_the_publish_run_commits_californias_last_good_read():
+    """Without it on main, the next refused read has nothing to fall back to,
+    or falls back to an older week (ADR 0077)."""
+    text = (Path(__file__).parents[2] / ".github/workflows/publish.yml").read_text()
+    line = next(ln for ln in text.splitlines() if "git add pipeline/data/" in ln)
+    assert "pipeline/data/ca_last_good.json" in line.split()

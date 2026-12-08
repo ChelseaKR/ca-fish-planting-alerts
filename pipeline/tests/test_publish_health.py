@@ -638,3 +638,16 @@ def test_the_red_step_check_catches_a_missing_condition():
     sabotaged = _wf().replace("if: steps.health.outputs.healthy == 'false'\n", "")
     assert sabotaged != _wf()
     assert "if: steps.health.outputs.healthy == 'false'" not in _steps(sabotaged)[-1]
+
+
+def test_california_published_from_its_last_good_read_is_unhealthy():
+    """ADR 0077: the publish run is green then, so this must not be."""
+    snapshot = healthy()
+    california = next(s for s in snapshot["states"] if s["code"] == "CA")
+    california["checks"] = {"last_attempt_ok": True}
+    assert "ca-not-updating" not in failing_keys(snapshot)
+    california["checks"] = {
+        "last_attempt_ok": False,
+        "last_success_at": "2026-12-03T13:28:58Z",
+    }
+    assert "ca-not-updating" in failing_keys(snapshot)

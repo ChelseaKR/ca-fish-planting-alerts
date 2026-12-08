@@ -37,6 +37,7 @@ from markupsafe import Markup, escape
 
 from . import ads as ads_mod
 from . import (
+    ca_notice,
     feeds,
     guides,
     ics,
@@ -50,6 +51,7 @@ from . import (
 )
 from . import push as push_mod
 from .snapshot import week_of
+from .states import registered_sources
 from .thin import is_thin
 from .water_kind import WaterKind, water_kind
 
@@ -3920,6 +3922,15 @@ def build_site(
         # build carries it because the key proves ownership of that host.
         # find_key reads TEMPLATES_DIR, which holds exactly one such file.
         written.append(indexnow.copy_key_file(TEMPLATES_DIR, out_dir))
+
+    # California was not read this run (ADR 0077): say so on every
+    # California page, calendar and feed, and date every "this week".
+    if "update_status" in snapshot:
+        ca_notice.mark_not_updating(
+            out_dir,
+            snapshot,
+            other_state_dirs=[s.path_segment for s in registered_sources().values()],
+        )
 
     ensure_unique_titles(out_dir, written)
     return written

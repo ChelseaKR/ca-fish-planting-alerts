@@ -1,7 +1,11 @@
-"""Fetch the CDFW Fish Planting Schedule page.
+"""Fetch the CDFW Fish Planting Schedule page and its Export file.
 
-One page, at most once per scheduled run (see
-``docs/LICENSES-AND-ATTRIBUTION.md`` for the declared crawl budget). This
+Two requests per scheduled run (see
+``docs/LICENSES-AND-ATTRIBUTION.md`` for the declared crawl budget): the
+public page, which states the current week and holds the water and county
+pickers, and the file its own "Export" button returns, which holds the rows
+(ADR 0077; since the week of 2026-12-06 the page's table is empty
+until its script fills it). The request token on the page is never sent. This
 module is deliberately paranoid about staleness: the research behind this
 product ("the 2026-09-13 research notes", idea 1, biggest risk) hit a *stale
 2025 cache* on the very first fetch. A stale or failed fetch must never be
@@ -22,6 +26,9 @@ import httpx
 
 SCHEDULE_URL = "https://nrm.dfg.ca.gov/FishPlants/PublicPlantSearch"
 ROBOTS_URL = "https://nrm.dfg.ca.gov/robots.txt"
+# The action of the page's own search form, a GET form whose "Export" button
+# answers with a CSV file (ADR 0077).
+EXPORT_URL = "https://nrm.dfg.ca.gov/fishplants/publicplantsearch"
 USER_AGENT_TEMPLATE = (
     "ca-fish-planting-alerts/{version} "
     "(+https://github.com/ChelseaKR/ca-fish-planting-alerts)"
@@ -47,17 +54,18 @@ USER_AGENT_TEMPLATE = (
 # This is a content-derived signal, independent of (and a check on top of)
 # HTTP cache headers -- a cached response still carries this text, so a
 # stale cache is still caught; see ``assert_fresh``.
+# Since the week of 2026-12-06 the option reads "Current Plants (12/06/26 -
+# 12/20/26)": a new name and two-digit years. Both spellings are accepted.
+_DATE = r"\d{1,2}/\d{1,2}/(?:\d{4}|\d{2})"
 _TIME_PERIOD_RE = re.compile(
-    r'text="Current-Future Plants \((\d{1,2}/\d{1,2}/\d{4}) - \d{1,2}/\d{1,2}/\d{4}\)"'
+    rf'text="Current(?:-Future)? Plants \(({_DATE}) - ({_DATE})\)"'
 )
 
 # The "All Plants (<start> - <end>)" radio option states the page's full
 # rolling window -- used to tell whether an existing "listed" history record
 # was inside the window CDFW could have shown this run (and so its absence
 # means CDFW removed it) or outside it (ages off naturally, not a removal).
-_ALL_PLANTS_RE = re.compile(
-    r'text="All Plants \((\d{1,2}/\d{1,2}/\d{4}) - (\d{1,2}/\d{1,2}/\d{4})\)"'
-)
+_ALL_PLANTS_RE = re.compile(rf'text="All Plants \(({_DATE}) - ({_DATE})\)"')
 
 # The page's Time Period control has three radio options: "All Plants",
 # "Current-Future Plants" and "Past Plants". They are three different queries
@@ -82,6 +90,7 @@ _ATTRIBUTE_RE = re.compile(
 _VIEW_LABEL_PREFIXES: tuple[tuple[str, str], ...] = (
     ("All Plants", "all"),
     ("Current-Future Plants", "current-future"),
+    ("Current Plants", "current-future"),
     ("Past Plants", "past"),
 )
 
@@ -220,6 +229,41 @@ class FetchedPage:
     # FetchedPage cannot forget to read it.
     view: TimePeriodView
     view_labels: tuple[str, ...]
+    # The Export file's text, which holds the rows. None only for a saved
+    # fixture from before 2026-12-06, whose rows are in the page's own table.
+    export_csv: str | None = None
+
+
+def _page_date(text: str) -> dt.date:
+    month, day, year = (int(x) for x in text.split("/"))
+    return dt.date(year + 2000 if year < 100 else year, month, day)
+
+
+def _current_range(html: str) -> tuple[dt.date, dt.date]:
+    """The page's "Current Plants (<start> - <end>)" range."""
+    m = _TIME_PERIOD_RE.search(html)
+    if not m:
+        raise PageFormatError(
+            "could not find the 'Current Plants (<date> - ...)' marker "
+            "in the schedule page -- page format may have changed"
+        )
+    return _page_date(m.group(1)), _page_date(m.group(2))
+
+
+def one_year_window(html: str) -> tuple[dt.date, dt.date]:
+    """The range asked of the Export button, and the window removals are
+    inferred in: the same one as before 2026-12-06, from one year before the
+    page's current week to the end of its current-and-future range. The
+    page's own "All Plants" option now spans five years, which would change
+    what "first observed" and "removed" mean, so it is not used."""
+    start = extract_stated_today(html)
+    _, current_end = _current_range(html)
+    # replace() fails only for February 29, which becomes February 28.
+    try:
+        year_before = start.replace(year=start.year - 1)
+    except ValueError:
+        year_before = dt.date(start.year - 1, 2, 28)
+    return year_before, current_end
 
 
 def check_robots(user_agent: str, client: httpx.Client) -> None:
@@ -238,10 +282,11 @@ def check_robots(user_agent: str, client: httpx.Client) -> None:
         parser.parse(resp.text.splitlines())
     except httpx.HTTPError:
         return
-    if not parser.can_fetch(user_agent, SCHEDULE_URL):
-        raise RobotsDisallowedError(
-            f"robots.txt at {ROBOTS_URL} disallows {SCHEDULE_URL} for {user_agent!r}"
-        )
+    for url in (SCHEDULE_URL, EXPORT_URL):
+        if not parser.can_fetch(user_agent, url):
+            raise RobotsDisallowedError(
+                f"robots.txt at {ROBOTS_URL} disallows {url} for {user_agent!r}"
+            )
 
 
 def extract_stated_today(html: str) -> dt.date:
@@ -258,14 +303,7 @@ def extract_stated_today(html: str) -> dt.date:
     compares week starts: a page that started stating a real "today" again
     must be noticed, not silently accepted on its own Sundays only.
     """
-    m = _TIME_PERIOD_RE.search(html)
-    if not m:
-        raise PageFormatError(
-            "could not find the 'Current-Future Plants (<date> - ...)' marker "
-            "in the schedule page -- page format may have changed"
-        )
-    month, day, year = m.group(1).split("/")
-    stated = dt.date(int(year), int(month), int(day))
+    stated, _ = _current_range(html)
     if stated.weekday() != 6:
         raise PageFormatError(
             f"the 'Current-Future Plants' range starts {stated.isoformat()}, a "
@@ -283,9 +321,7 @@ def extract_stated_period(html: str) -> tuple[dt.date, dt.date]:
             "could not find the 'All Plants (<date> - <date>)' marker "
             "in the schedule page -- page format may have changed"
         )
-    m1, d1, y1 = (int(x) for x in m.group(1).split("/"))
-    m2, d2, y2 = (int(x) for x in m.group(2).split("/"))
-    return dt.date(y1, m1, d1), dt.date(y2, m2, d2)
+    return _page_date(m.group(1)), _page_date(m.group(2))
 
 
 def extract_time_period_view(html: str) -> tuple[TimePeriodView, tuple[str, ...]]:
@@ -347,13 +383,73 @@ def assert_fresh(stated_today: dt.date, run_today: dt.date) -> None:
         raise StalePageError(stated_today, run_today)
 
 
+def export_params(start: dt.date, end: dt.date) -> dict[str, str]:
+    """What pressing "Export" sends with only the two date fields filled in,
+    minus the page's request token, which is never sent."""
+    return {
+        "Params.StockingWaterID": "",
+        "RegionCountyMappings": "",
+        "Params.StartDate": start.isoformat(),
+        "Params.EndDate": end.isoformat(),
+        "submit": "Export",
+    }
+
+
+def _fetch_export(
+    client: httpx.Client, user_agent: str, start: dt.date, end: dt.date
+) -> str:
+    try:
+        resp = client.get(
+            EXPORT_URL,
+            params=export_params(start, end),
+            headers={"User-Agent": user_agent, "Accept": "text/csv"},
+            timeout=90,
+        )
+        resp.raise_for_status()
+    except httpx.HTTPError as exc:
+        raise FetchError(f"the schedule's Export request failed: {exc}") from exc
+    content_type = resp.headers.get("content-type", "")
+    if content_type.split(";")[0].strip().lower() != "text/csv":
+        raise PageFormatError(
+            "the schedule's Export button did not answer with a CSV file "
+            f"(content type {content_type!r}) -- page format may have changed"
+        )
+    return resp.content.decode("utf-8-sig", errors="strict")
+
+
+def _build_page(
+    html: str, export_csv: str | None, *, fetched_at: dt.datetime, url: str
+) -> FetchedPage:
+    if export_csv is None:
+        period_start, period_end = extract_stated_period(html)
+    else:
+        period_start, period_end = one_year_window(html)
+    view, view_labels = extract_time_period_view(html)
+    # The hash is of whatever holds the rows. The page itself carries a new
+    # request token on every load, so its hash would never repeat.
+    data = html if export_csv is None else export_csv
+    return FetchedPage(
+        html=html,
+        fetched_at=fetched_at,
+        stated_today=extract_stated_today(html),
+        stated_period_start=period_start,
+        stated_period_end=period_end,
+        content_sha256=hashlib.sha256(data.encode("utf-8")).hexdigest(),
+        url=url,
+        view=view,
+        view_labels=view_labels,
+        export_csv=export_csv,
+    )
+
+
 def fetch_schedule(
     *,
     version: str,
     run_today: dt.date | None = None,
     client: httpx.Client | None = None,
 ) -> FetchedPage:
-    """Fetch and freshness-check the schedule page. Raises, never guesses.
+    """Fetch the page, freshness-check it, then ask its Export button for the
+    rows. Raises, never guesses.
 
     ``run_today`` defaults to the real UTC date; tests pass a fixed date so
     fixtures stay valid regardless of when the suite runs.
@@ -378,44 +474,41 @@ def fetch_schedule(
             raise FetchError(f"fetch of {SCHEDULE_URL} failed: {exc}") from exc
 
         html = resp.text
-        fetched_at = dt.datetime.now(dt.UTC)
-        stated_today = extract_stated_today(html)
-        assert_fresh(stated_today, run_today)
-        period_start, period_end = extract_stated_period(html)
+        # A stale or odd page stops here, before the second request.
+        assert_fresh(extract_stated_today(html), run_today)
         view, view_labels = extract_time_period_view(html)
-
-        page = FetchedPage(
-            html=html,
-            fetched_at=fetched_at,
-            stated_today=stated_today,
-            stated_period_start=period_start,
-            stated_period_end=period_end,
-            content_sha256=hashlib.sha256(html.encode("utf-8")).hexdigest(),
-            url=str(resp.url),
-            view=view,
-            view_labels=view_labels,
+        if not view.covers_full_window:
+            raise WrongViewError(view, view_labels)
+        start, end = one_year_window(html)
+        try:
+            export_csv = _fetch_export(client, user_agent, start, end)
+        except UnicodeDecodeError as exc:
+            raise PageFormatError(f"the Export file is not UTF-8: {exc}") from exc
+        return _build_page(
+            html, export_csv, fetched_at=dt.datetime.now(dt.UTC), url=str(resp.url)
         )
-        assert_full_window_view(page)
-        return page
     finally:
         if owns_client:
             client.close()
 
 
-def load_fixture(path: str, *, fetched_at: dt.datetime | None = None) -> FetchedPage:
-    """Build a FetchedPage from a saved HTML fixture, for tests and CI dry-runs."""
+def load_fixture(
+    path: str,
+    *,
+    fetched_at: dt.datetime | None = None,
+    export_path: str | None = None,
+) -> FetchedPage:
+    """Build a FetchedPage from a saved HTML page (and, for the page as it is
+    since 2026-12-06, its saved Export file), for tests and CI dry-runs."""
     with open(path, encoding="utf-8") as fh:
         html = fh.read()
-    period_start, period_end = extract_stated_period(html)
-    view, view_labels = extract_time_period_view(html)
-    return FetchedPage(
-        html=html,
+    export_csv = None
+    if export_path is not None:
+        with open(export_path, encoding="utf-8-sig", newline="") as fh:
+            export_csv = fh.read()
+    return _build_page(
+        html,
+        export_csv,
         fetched_at=fetched_at or dt.datetime.now(dt.UTC),
-        stated_today=extract_stated_today(html),
-        stated_period_start=period_start,
-        stated_period_end=period_end,
-        content_sha256=hashlib.sha256(html.encode("utf-8")).hexdigest(),
         url=SCHEDULE_URL,
-        view=view,
-        view_labels=view_labels,
     )

@@ -1,15 +1,19 @@
 """Orchestrate one pipeline run: fetch -> parse -> match -> history -> snapshot
 -> validate -> site -> coverage report.
 
-A failed run (fetch failure, stale page, a page showing a partial Time Period
-view, parse drift, a live fetch with too few rows, history-integrity violation,
-schema validation failure) writes nothing new and exits non-zero.
-There is no code path that publishes a partial or assumed result.
+A California read that is refused (fetch failure, stale page, a page showing a
+partial Time Period view, parse drift, a live fetch with too few rows,
+history-integrity violation, schema validation failure) changes no California
+data. When a last good read is on file, California is published from it,
+marked as not updating, and the other states publish as usual (ADR
+ 0077). With none, the run writes nothing new and exits non-zero. There is no
+code path that publishes a partial or assumed result.
 """
 
 from __future__ import annotations
 
 import argparse
+import dataclasses
 import datetime as dt
 import json
 import os
@@ -22,6 +26,8 @@ import jsonschema
 
 from . import VERSION
 from . import aliases as aliases_mod
+from . import ca_last_good as ca_last_good_mod
+from . import ca_notice as ca_notice_mod
 from . import fetch as fetch_mod
 from . import history as history_mod
 from . import legacy as legacy_mod
@@ -44,6 +50,7 @@ DEFAULT_HISTORY_PATH = PIPELINE_DIR / "data" / "history.json"
 DEFAULT_ALIASES_PATH = PIPELINE_DIR / "data" / "aliases.json"
 DEFAULT_SPECIES_ALIASES_PATH = PIPELINE_DIR / "data" / "species_aliases.json"
 DEFAULT_SOURCE_LOG_PATH = PIPELINE_DIR / "data" / "source_log.json"
+DEFAULT_CA_LAST_GOOD_PATH = PIPELINE_DIR / "data" / "ca_last_good.json"
 DEFAULT_SCHEMA_PATH = REPO_ROOT / "schema" / "snapshot.v1.json"
 DEFAULT_V2_SCHEMA_PATH = REPO_ROOT / "schema" / "snapshot.v2.json"
 DEFAULT_STATES_DIR = PIPELINE_DIR / "data" / "states"
@@ -140,72 +147,40 @@ def _load_usgs_lake_names(path: Path | None) -> dict[int, str] | None:
         ) from exc
 
 
-def run(
+@dataclasses.dataclass(frozen=True, slots=True)
+class _California:
+    """One accepted California read, with nothing yet written."""
+
+    page: fetch_mod.FetchedPage
+    rows: list[parse_mod.RawRow]
+    observed: set[history_mod.RecordKey]
+    history: history_mod.HistoryStore
+    alias_table: aliases_mod.AliasTable
+    unlisted: list[snapshot_mod.UnlistedWater]
+    water_options: list[parse_mod.SelectOption]
+    county_options: list[parse_mod.SelectOption]
+    region_county_options: list[parse_mod.SelectOption]
+    snap: dict[str, Any]
+    generated_at: dt.datetime
+
+
+def _read_california(
     *,
     fixture_path: str | None,
+    fixture_export_path: str | None,
+    fixture_fetched_at: dt.datetime | None,
+    run_today: dt.date | None,
     history_path: Path,
     aliases_path: Path,
-    species_aliases_path: Path = DEFAULT_SPECIES_ALIASES_PATH,
+    species_aliases_path: Path,
     schema_path: Path,
-    site_out: Path,
-    base_url: str,
-    write_site: bool = True,
-    legacy_site_out: Path | None = None,
-    app_store_url: str | None = None,
-    app_store_live: bool = False,
-    support_email: str | None = None,
-    ga4_measurement_id: str | None = None,
-    google_site_verification: str | None = None,
-    fixture_fetched_at: dt.datetime | None = None,
-    run_today: dt.date | None = None,
-    states_dir: Path | None = None,
-    states_fetch: Sequence[str] = (),
-    states_fixtures: Path | None = None,
-    v2_schema_path: Path = DEFAULT_V2_SCHEMA_PATH,
-    locations_path: Path | None = DEFAULT_LOCATIONS_PATH,
-    source_log_path: Path | None = None,
-    push: push_mod.PushConfig | None = None,
-) -> dict[str, Any]:
-    """Execute one full run. Returns the built snapshot dict. Raises on any
-    of: fetch failure, stale page, wrong Time Period view, parse error,
-    history-integrity violation, schema violation -- and writes nothing to
-    history/aliases/site/snapshot on any of those.
-
-    The freshness check runs here, uniformly, for *both* the live and
-    ``--fixture`` paths (the live path also self-checks inside
-    ``fetch_schedule`` as a second, independent line of defense -- but this
-    call is what a ``--fixture`` dry run relies on; without it a stale saved
-    page would build a snapshot just like a fresh one).
-
-    ``legacy_site_out``, given only with a custom-domain ``base_url``, also
-    writes the github.io site that keeps the snapshot and the calendar feeds
-    and redirects every page to the domain (``cfpa.legacy``, DECISIONS 0019).
-
-    ``states_dir`` turns on the other states (DECISIONS 0025): their histories
-    are read from it, the states in ``states_fetch`` are fetched (from
-    ``states_fixtures`` when given, else live), and ``snapshot/v2.json`` and
-    the state pages are built. A state that fails keeps its last good data
-    and never stops California. None (the default) builds v2 with
-    California alone and touches no state file.
-
-    ``source_log_path`` turns on the unchanged-source warning
-    (``cfpa.source_log``; in CI the file travels as a workflow artifact, and it
-    is never committed): this run's content hash is added to the log and the
-    days it has gone unchanged are reported. It only warns, never refuses, and
-    None (the default) leaves the log alone.
-
-    ``push`` (``cfpa.push.push_config_or_none``, DECISIONS 0069) adds the web
-    push control to the schedule states' water pages and the files it needs;
-    None (the default) builds the site without any of it.
-    """
-    cname = site_mod.custom_domain(base_url)
-    if legacy_site_out is not None and (cname is None or not write_site):
-        raise legacy_mod.LegacySiteError(
-            "--legacy-site-out needs a site build (no --no-site) for a custom "
-            f"domain (https://<host>, no path, not github.io); got {base_url!r}"
-        )
+) -> _California:
     if fixture_path:
-        page = fetch_mod.load_fixture(fixture_path, fetched_at=fixture_fetched_at)
+        page = fetch_mod.load_fixture(
+            fixture_path,
+            fetched_at=fixture_fetched_at,
+            export_path=fixture_export_path,
+        )
     else:
         page = fetch_mod.fetch_schedule(version=VERSION)
     fetch_mod.assert_fresh(
@@ -217,12 +192,25 @@ def run(
     # (DECISIONS 0016). Like the freshness check, this runs for --fixture too.
     fetch_mod.assert_full_window_view(page)
 
-    rows = parse_mod.parse_schedule_table(page.html)
+    if page.export_csv is None:
+        rows = parse_mod.parse_schedule_table(page.html)
+    else:
+        rows = parse_mod.rows_in_window(
+            parse_mod.parse_export_csv(page.export_csv),
+            page.stated_period_start,
+            page.stated_period_end,
+        )
     # A live fetch that parses far fewer rows than any real one has is a
     # truncated or emptied table, and the merge below would read every plant
     # missing from it as removed. Fixtures are small by design and skip this.
-    if not fixture_path:
+    # An Export file is held to the same floor and must span the range, saved
+    # or live: it only ever holds a whole year.
+    if not fixture_path or page.export_csv is not None:
         parse_mod.assert_live_row_floor(len(rows))
+    if page.export_csv is not None:
+        parse_mod.assert_export_spans_window(
+            rows, page.stated_period_start, page.stated_today
+        )
     water_options = parse_mod.parse_select_options(page.html, "Params_StockingWaterID")
     county_options = parse_mod.parse_select_options(page.html, "Params_Counties")
     region_county_options = parse_mod.parse_select_options(
@@ -296,6 +284,233 @@ def run(
         leave_out={u.cdfw_stock_id for u in unlisted},
     )
     snapshot_mod.validate_snapshot(snap, schema_path)
+    return _California(
+        page=page,
+        rows=rows,
+        observed=observed_keys,
+        history=new_history,
+        alias_table=alias_table,
+        unlisted=unlisted,
+        water_options=water_options,
+        county_options=county_options,
+        region_county_options=region_county_options,
+        snap=snap,
+        generated_at=generated_at,
+    )
+
+
+# What refuses a California read without saying anything about the rest of the
+# run (ADR 0077).
+CALIFORNIA_REFUSALS = (
+    fetch_mod.FetchError,
+    fetch_mod.StalePageError,
+    fetch_mod.WrongViewError,
+    fetch_mod.PageFormatError,
+    fetch_mod.RobotsDisallowedError,
+    parse_mod.ParseError,
+    history_mod.HistoryIntegrityError,
+    snapshot_mod.SnapshotBuildError,
+    jsonschema.ValidationError,
+)
+
+
+def print_california_refused(exc: Exception) -> None:
+    """Say loudly why California was not read. A refusal's first 300
+    characters: a schema error's text can carry the whole snapshot."""
+    why = str(getattr(exc, "message", exc))[:300]
+    print(
+        f"cfpa: WARNING California was not read, so its last good data is "
+        f"published as not updating: {why}",
+        file=sys.stderr,
+    )
+    if os.environ.get("GITHUB_ACTIONS") == "true":
+        one_line = " ".join(why.split())
+        print(f"::warning title=California is not updating::{one_line}")
+
+
+def _california_from_last_good(
+    path: Path,
+    *,
+    history_path: Path,
+    aliases_path: Path,
+    schema_path: Path,
+    generated_at: dt.datetime,
+) -> tuple[dict[str, Any], ca_last_good_mod.LastGood]:
+    history = history_mod.HistoryStore.load(history_path)
+    alias_table = aliases_mod.AliasTable.load(aliases_path)
+    last = ca_last_good_mod.load(path, history=history, aliases=alias_table)
+    match_report = aliases_mod.apply_all(
+        alias_table, [(r.cdfw_stock_id, r.water_name) for r in last.rows]
+    )
+    unlisted = snapshot_mod.find_unlisted_waters(
+        history, alias_table, last.rows, last.water_options
+    )
+    snapshot_mod.assert_unlisted_within_limit(unlisted)
+    snap = snapshot_mod.build_snapshot(
+        page=last.page,
+        rows=last.rows,
+        history=history,
+        aliases=alias_table,
+        generated_at=generated_at,
+        names_matched=match_report.names_matched,
+        names_seen=match_report.names_seen,
+        counties_options=last.county_options,
+        region_county_options=last.region_county_options,
+        waters_known=len(last.water_options),
+        water_options=last.water_options,
+        leave_out={u.cdfw_stock_id for u in unlisted},
+    )
+    snap["update_status"] = ca_notice_mod.update_status(
+        last_good=last.page.fetched_at, attempted=generated_at
+    )
+    snapshot_mod.validate_snapshot(snap, schema_path)
+    return snap, last
+
+
+@dataclasses.dataclass(frozen=True, slots=True)
+class _LastGoodCalifornia:
+    """California as last read, after a refusal (ADR 0077)."""
+
+    snap: dict[str, Any]
+    generated_at: dt.datetime
+    last_good: ca_last_good_mod.LastGood
+    path: Path
+
+
+def _california(
+    *, ca_last_good_path: Path | None, **read: Any
+) -> _California | _LastGoodCalifornia:
+    """This run's California: read now, or the last good read when it is
+    refused and one is on file."""
+    try:
+        return _read_california(**read)
+    except CALIFORNIA_REFUSALS as exc:
+        if ca_last_good_path is None or not ca_last_good_path.exists():
+            raise
+        print_california_refused(exc)
+    generated_at = dt.datetime.now(dt.UTC)
+    snap, last_good = _california_from_last_good(
+        ca_last_good_path,
+        history_path=read["history_path"],
+        aliases_path=read["aliases_path"],
+        schema_path=read["schema_path"],
+        generated_at=generated_at,
+    )
+    return _LastGoodCalifornia(snap, generated_at, last_good, ca_last_good_path)
+
+
+def _write_california(
+    california: _California | _LastGoodCalifornia,
+    *,
+    history_path: Path,
+    aliases_path: Path,
+    ca_last_good_path: Path | None,
+) -> None:
+    if isinstance(california, _LastGoodCalifornia):
+        # History and aliases stay as they are; only the failed attempt is
+        # recorded.
+        ca_last_good_mod.mark_failed(
+            california.path, california.last_good, california.generated_at
+        )
+        return
+    # raises HistoryIntegrityError; nothing written on failure
+    california.history.save(history_path)
+    california.alias_table.save(aliases_path)
+    if ca_last_good_path is not None:
+        ca_last_good_mod.save(
+            ca_last_good_path,
+            page=california.page,
+            observed=california.observed,
+            rows=california.rows,
+            water_options=california.water_options,
+            county_options=california.county_options,
+            region_county_options=california.region_county_options,
+        )
+
+
+def run(
+    *,
+    fixture_path: str | None,
+    history_path: Path,
+    aliases_path: Path,
+    species_aliases_path: Path = DEFAULT_SPECIES_ALIASES_PATH,
+    schema_path: Path,
+    site_out: Path,
+    base_url: str,
+    write_site: bool = True,
+    legacy_site_out: Path | None = None,
+    app_store_url: str | None = None,
+    app_store_live: bool = False,
+    support_email: str | None = None,
+    ga4_measurement_id: str | None = None,
+    google_site_verification: str | None = None,
+    fixture_fetched_at: dt.datetime | None = None,
+    run_today: dt.date | None = None,
+    states_dir: Path | None = None,
+    states_fetch: Sequence[str] = (),
+    states_fixtures: Path | None = None,
+    v2_schema_path: Path = DEFAULT_V2_SCHEMA_PATH,
+    locations_path: Path | None = DEFAULT_LOCATIONS_PATH,
+    source_log_path: Path | None = None,
+    push: push_mod.PushConfig | None = None,
+    fixture_export_path: str | None = None,
+    ca_last_good_path: Path | None = None,
+) -> dict[str, Any]:
+    """Execute one full run. Returns the built snapshot dict.
+
+    A California refusal (``CALIFORNIA_REFUSALS``: fetch failure, stale page,
+    wrong Time Period view, parse error, history-integrity violation, schema
+    violation) writes nothing to California's history or aliases. With a
+    ``ca_last_good_path`` file on disk, California is then published from its
+    last good read, marked as not updating (ADR 0077); without one the
+    refusal is raised and nothing at all is written.
+
+    The freshness check runs here, uniformly, for *both* the live and
+    ``--fixture`` paths (the live path also self-checks inside
+    ``fetch_schedule`` as a second, independent line of defense -- but this
+    call is what a ``--fixture`` dry run relies on; without it a stale saved
+    page would build a snapshot just like a fresh one).
+
+    ``legacy_site_out``, given only with a custom-domain ``base_url``, also
+    writes the github.io site that keeps the snapshot and the calendar feeds
+    and redirects every page to the domain (``cfpa.legacy``, DECISIONS 0019).
+
+    ``states_dir`` turns on the other states (DECISIONS 0025): their histories
+    are read from it, the states in ``states_fetch`` are fetched (from
+    ``states_fixtures`` when given, else live), and ``snapshot/v2.json`` and
+    the state pages are built. A state that fails keeps its last good data
+    and never stops California. None (the default) builds v2 with
+    California alone and touches no state file.
+
+    ``source_log_path`` turns on the unchanged-source warning
+    (``cfpa.source_log``; in CI the file travels as a workflow artifact, and it
+    is never committed): this run's content hash is added to the log and the
+    days it has gone unchanged are reported. It only warns, never refuses, and
+    None (the default) leaves the log alone.
+
+    ``push`` (``cfpa.push.push_config_or_none``, DECISIONS 0069) adds the web
+    push control to the schedule states' water pages and the files it needs;
+    None (the default) builds the site without any of it.
+    """
+    cname = site_mod.custom_domain(base_url)
+    if legacy_site_out is not None and (cname is None or not write_site):
+        raise legacy_mod.LegacySiteError(
+            "--legacy-site-out needs a site build (no --no-site) for a custom "
+            f"domain (https://<host>, no path, not github.io); got {base_url!r}"
+        )
+    california = _california(
+        fixture_path=fixture_path,
+        fixture_export_path=fixture_export_path,
+        fixture_fetched_at=fixture_fetched_at,
+        run_today=run_today,
+        history_path=history_path,
+        aliases_path=aliases_path,
+        species_aliases_path=species_aliases_path,
+        schema_path=schema_path,
+        ca_last_good_path=ca_last_good_path,
+    )
+    snap = california.snap
+    generated_at = california.generated_at
 
     # The other states, then v2, built and validated before anything is
     # written, like v1. v1 above is final: nothing below changes it.
@@ -320,10 +535,12 @@ def run(
     )
     snapshot_v2_mod.validate_snapshot_v2(snap_v2, v2_schema_path)
 
-    new_history.save(
-        history_path
-    )  # raises HistoryIntegrityError; nothing written on failure
-    alias_table.save(aliases_path)
+    _write_california(
+        california,
+        history_path=history_path,
+        aliases_path=aliases_path,
+        ca_last_good_path=ca_last_good_path,
+    )
     states_run.write(state_runs)
 
     if write_site:
@@ -363,9 +580,10 @@ def run(
 
     coverage = snapshot_mod.Coverage(**snap["coverage"])
     coverage.print_report()
-    if source_log_path is not None:
-        _report_source_staleness(source_log_path, page)
-    print_unlisted_report(unlisted)
+    if isinstance(california, _California):
+        if source_log_path is not None:
+            _report_source_staleness(source_log_path, california.page)
+        print_unlisted_report(california.unlisted)
     states_run.print_report(state_runs)
     return snap
 
@@ -375,6 +593,19 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument(
         "--fixture",
         help="path to a saved schedule HTML page, instead of a live fetch (offline/dry-run/CI)",
+    )
+    parser.add_argument(
+        "--fixture-export",
+        default=None,
+        help="with --fixture, the saved Export file that holds its rows",
+    )
+    parser.add_argument(
+        "--ca-last-good",
+        type=Path,
+        default=None,
+        help="California's last good read, published as not updating when a "
+        "read is refused (ADR 0077); default: the committed file on a "
+        "live run, none with --fixture",
     )
     parser.add_argument(
         "--fixture-fetched-at",
@@ -545,6 +776,9 @@ def main(argv: list[str] | None = None) -> int:
             v2_schema_path=args.v2_schema,
             source_log_path=args.source_log,
             push=push,
+            fixture_export_path=args.fixture_export,
+            ca_last_good_path=args.ca_last_good
+            or (None if args.fixture else DEFAULT_CA_LAST_GOOD_PATH),
         )
     except (
         fetch_mod.FetchError,
@@ -559,6 +793,7 @@ def main(argv: list[str] | None = None) -> int:
         states_base.StateFetchError,
         states_store.StateHistoryError,
         legacy_mod.LegacySiteError,
+        ca_last_good_mod.LastGoodError,
     ) as exc:
         print(f"cfpa: run refused -- nothing published: {exc}", file=sys.stderr)
         return 1

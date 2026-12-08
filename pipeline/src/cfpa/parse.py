@@ -26,9 +26,11 @@ showing the full window before this parser's output is used for anything.
 
 from __future__ import annotations
 
+import csv
 import dataclasses
 import datetime as dt
 import html
+import io
 import re
 
 STOCKID_RE = re.compile(r"stockid=(\d+)")
@@ -201,6 +203,119 @@ def parse_schedule_table(html_doc: str) -> list[RawRow]:
             )
         )
     return rows
+
+
+# The Export file's header row, as captured 2026-12-07
+# (tests/fixtures/schedule-export-2026-12-07.csv).
+EXPORT_HEADERS = [
+    "WeekOfPlantStart",
+    "WeekOfPlantEnd",
+    "WeekOfPlant",
+    "Counties",
+    "DfgWaterId",
+    "Lat",
+    "Lon",
+    "WaterName",
+    "StockingWaterID",
+    "FishType",
+    "CountyName",
+    "FishSize",
+    "Program",
+]
+
+# How far inside each end of the asked-for range the rows must reach. CDFW
+# plants somewhere in California every week (all 53 weeks of the 2026-12-07
+# export had rows), and rows age off the old end a day at a time.
+EXPORT_OLD_END_SLACK = dt.timedelta(days=21)
+EXPORT_NEW_END_SLACK = dt.timedelta(days=14)
+
+
+def _export_day(text: str) -> dt.date:
+    """ "3/22/2026 12:00:00 AM" -> 2026-03-22."""
+    return dt.datetime.strptime(text, "%m/%d/%Y %I:%M:%S %p").date()
+
+
+def parse_export_csv(text: str) -> list[RawRow]:
+    """Parse every row of the page's Export file. Like the table parser it
+    returns every row or raises: never a partial list.
+
+    ``StockingWaterID`` is the id the old table carried in its map link
+    (``stockid=``), so history carries on under the same keys. ``DfgWaterId``
+    is a different number and is not used.
+    """
+    try:
+        records = list(csv.reader(io.StringIO(text, newline=""), strict=True))
+    except csv.Error as exc:
+        raise ParseError(f"the Export file is not readable CSV: {exc}") from exc
+    if not records or records[0] != EXPORT_HEADERS:
+        raise ParseError(
+            f"Export headers changed: expected {EXPORT_HEADERS}, got "
+            f"{records[0] if records else 'an empty file'}"
+        )
+    rows: list[RawRow] = []
+    for number, record in enumerate(records[1:], start=2):
+        if len(record) != len(EXPORT_HEADERS):
+            raise ParseError(
+                f"Export line {number} has {len(record)} fields, expected "
+                f"{len(EXPORT_HEADERS)}"
+            )
+        cell = dict(zip(EXPORT_HEADERS, record, strict=True))
+        try:
+            week_start = _export_day(cell["WeekOfPlantStart"])
+            week_end = _export_day(cell["WeekOfPlantEnd"])
+            stock_id = int(cell["StockingWaterID"])
+        except ValueError as exc:
+            raise ParseError(f"Export line {number} did not parse: {exc}") from exc
+        if week_end != week_start + dt.timedelta(days=6) or week_start.weekday() != 6:
+            raise ParseError(
+                f"Export line {number} is not a Sunday..Saturday week: "
+                f"{week_start} - {week_end}"
+            )
+        name = WS_RE.sub(" ", cell["WaterName"]).strip()
+        counties = tuple(c.strip() for c in cell["Counties"].split(",") if c.strip())
+        species = WS_RE.sub(" ", cell["FishType"]).strip()
+        if stock_id <= 0 or not name or not counties or not species:
+            raise ParseError(
+                f"Export line {number} has an empty or bad water, county or species"
+            )
+        rows.append(
+            RawRow(
+                week_start=week_start,
+                week_end=week_end,
+                cdfw_stock_id=stock_id,
+                water_name=name,
+                counties=counties,
+                species=species,
+            )
+        )
+    return rows
+
+
+def rows_in_window(rows: list[RawRow], start: dt.date, end: dt.date) -> list[RawRow]:
+    """Only the weeks inside the asked-for range, so an answer wider than
+    that (the page's "All Plants" is five years) never enters history."""
+    return [r for r in rows if start <= r.week_start <= end]
+
+
+def assert_export_spans_window(
+    rows: list[RawRow], window_start: dt.date, current_week: dt.date
+) -> None:
+    """Refuse an export that does not reach both ends of the range: a table
+    of only recent or only old weeks is partial, and the merge would read the
+    missing plants as removed."""
+    oldest = min((r.week_start for r in rows), default=None)
+    newest = max((r.week_start for r in rows), default=None)
+    if (
+        oldest is None
+        or newest is None
+        or oldest > window_start + EXPORT_OLD_END_SLACK
+        or newest < current_week - EXPORT_NEW_END_SLACK
+    ):
+        raise ParseError(
+            f"the Export file's weeks run from {oldest} to {newest}, short of the "
+            f"range asked for ({window_start} to the week of {current_week}) -- "
+            "refusing a partial table"
+        )
 
 
 @dataclasses.dataclass(frozen=True, slots=True)

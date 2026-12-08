@@ -11,6 +11,18 @@
   ],
   "properties": {
     "schema_version": { "const": 1 },
+    "update_status": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["updating", "last_good_fetch_at", "last_attempt_at", "notice"],
+      "properties": {
+        "updating": { "const": false },
+        "last_good_fetch_at": { "$ref": "#/$defs/datetime" },
+        "last_attempt_at": { "$ref": "#/$defs/datetime" },
+        "notice": { "type": "string", "minLength": 1, "description": "Show wherever data from this file is displayed." }
+      },
+      "description": "Present only when the pipeline could not read CDFW on this build. Everything else in the file is then from source.fetched_at: source_week and this_week name that week, which may be past. Never show it as current."
+    },
     "generated_at": { "$ref": "#/$defs/datetime", "description": "When the pipeline built this file (UTC)." },
     "source": {
       "type": "object",

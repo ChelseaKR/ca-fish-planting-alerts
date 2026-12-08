@@ -31,6 +31,15 @@ attribute unconditionally: every page the site or app shows carries
 This is the `attribution` block written into every `schema/snapshot.v1.json`
 (`attribution.text`, `attribution.url`).
 
+## Read again 2026-12-07 (before the Export button was first used)
+
+`https://wildlife.ca.gov/Conditions-of-Use` (HTTP 200;
+`wildlife.ca.gov/robots.txt` answers 404, so there are no rules): the
+Ownership clause quoted above is unchanged, and no clause restricts
+automated or commercial use. `https://nrm.dfg.ca.gov/robots.txt` still has no
+`Disallow` rule. The Export button was approved by the owner the same day
+(ADR 0077).
+
 ## Water locations
 
 `pipeline/data/water_locations.json` is written by `cfpa-geocode` (run by
@@ -96,15 +105,20 @@ before every fetch regardless (see `pipeline/src/cfpa/fetch.py`).
 ## Crawl budget (declared 2026-09-13, before the first fetch)
 
 - Source: one page, `https://nrm.dfg.ca.gov/FishPlants/PublicPlantSearch`
-  (the weekly table; `https://nrm.dfg.ca.gov/FishPlants/` 301-redirects to
-  it). No other CDFW page is crawled; the terms pages above were read once,
-  by hand, outside the pipeline.
+  (`https://nrm.dfg.ca.gov/FishPlants/` 301-redirects to it), and the file
+  its own "Export" button returns
+  (`https://nrm.dfg.ca.gov/fishplants/publicplantsearch` with the form's date
+  fields and `submit=Export`). No other CDFW page or endpoint is read; the
+  terms pages above are read by hand, outside the pipeline.
 - Budget spent so far today: **2 of at most 5** license/freshness/parse-check
   fetches, **≥ 5 s apart** (used: one redirect probe, one full fetch — see
   `pipeline/tests/fixtures/` for the saved page and headers).
-- Going forward: **one fetch per scheduled run, twice a day** (13:17 and
-  01:17 UTC; once a day until the owner approved the second run on
-  2026-11-05, about 2 MB more per day), with
+- Going forward: **two requests per scheduled run, the page and then its
+  Export file, twice a day** (13:17 and 01:17 UTC; once a day until the owner
+  approved the second run on 2026-11-05; one request a run until 2026-12-07,
+  when the page's table became empty until its script fills it, ADR 0077).
+  About 0.5 MB a run, less than the old page's 2 MB. The page's request token
+  is never sent. The page is asked for with
   `If-None-Match` / `If-Modified-Since` when the server offers validators
   (this server sends `Cache-Control: private` and no `ETag`/`Last-Modified`
   on the live page, so conditional GET may be a no-op — the pipeline still

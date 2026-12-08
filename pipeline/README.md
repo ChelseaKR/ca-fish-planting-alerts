@@ -19,15 +19,19 @@ uv run cfpa --fixture tests/fixtures/schedule-fresh-2026-09-13.html \
 uv run pytest                    # full test suite, no network
 ```
 
-A run that fails for any reason (fetch failure, stale page, table-format
-drift, a history-integrity violation, a schema violation) writes nothing new
-to `data/history.json`, `data/aliases.json`, or `site/`, and exits non-zero.
-See `.github/workflows/publish.yml` for how CI relies on that: the commit,
-Pages-artifact-upload, and deploy steps only run after a clean exit.
+A refused California read (fetch failure, stale page, format drift, a
+history-integrity violation, a schema violation) writes nothing to
+`data/history.json` or `data/aliases.json`. When `data/ca_last_good.json` is
+there (a live run), California is published from its last good read, marked as
+not updating, and the other states publish as usual (ADR 0077). Without it the
+run writes nothing and exits non-zero. See `.github/workflows/publish.yml` for
+how CI relies on that: the commit, Pages-artifact-upload, and deploy steps
+only run after a clean exit.
 
 ## Shape
 
-- `src/cfpa/fetch.py` — one HTTP GET of CDFW's schedule page, robots.txt
+- `src/cfpa/fetch.py` — CDFW's schedule page and the file its "Export"
+  button returns (ADR 0077), robots.txt
   check, and freshness detection (`assert_fresh`): the page states its own
   current week in a Time Period widget (the Sunday that starts it -- not the
   fetch day), and a page whose week is not the run date's week (+/- 1 day of
@@ -36,9 +40,12 @@ Pages-artifact-upload, and deploy steps only run after a clean exit.
   (`extract_time_period_view`) and refuses "Current-Future Plants" and "Past
   Plants": a partial table cannot show that CDFW dropped a plant
   (DECISIONS 0016).
-- `src/cfpa/parse.py` — turns the table into rows. Fails loudly (`ParseError`)
-  on any structural surprise (missing table, changed headers, wrong cell
-  count, missing `stockid=` map link) rather than emitting a partial table.
+- `src/cfpa/parse.py` — turns the Export file into rows (and the table of a
+  page saved before 2026-12-07, for tests). Fails loudly (`ParseError`) on any
+  structural surprise (changed headers, wrong field count, a file that does
+  not span the year asked for) rather than emitting a partial table.
+- `src/cfpa/ca_last_good.py`, `src/cfpa/ca_notice.py` — the fallback when
+  California cannot be read, and the notice its pages carry (ADR 0077).
 - `src/cfpa/aliases.py` — `data/aliases.json`: CDFW's own numeric `stockid`
   is the stable identity; this keeps every spelling ever seen per id, a
   curated canonical name, and a slug that never changes once assigned.

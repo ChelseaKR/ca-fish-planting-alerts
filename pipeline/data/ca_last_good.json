@@ -1,0 +1,5217 @@
+{
+ "schema": "cfpa-ca-last-good-v1",
+ "source": {
+  "url": "https://nrm.dfg.ca.gov/FishPlants/PublicPlantSearch",
+  "fetched_at": "2026-12-03T13:28:58Z",
+  "stated_today": "2026-11-29",
+  "stated_period": {
+   "start": "2025-11-29",
+   "end": "2026-12-13"
+  },
+  "content_sha256": "27af9474fd204e533902e71ff87511b91c74c2052964bdf35bbb9875a08fde83"
+ },
+ "checks": {
+  "last_attempt_at": "2026-12-03T13:28:58Z",
+  "last_attempt_ok": true
+ },
+ "plant_count": 1904,
+ "water_counties": {
+  "125": [
+   "Modoc"
+  ],
+  "158": [
+   "Modoc"
+  ],
+  "162": [
+   "Siskiyou"
+  ],
+  "175": [
+   "Del Norte"
+  ],
+  "193": [
+   "Siskiyou"
+  ],
+  "202": [
+   "Siskiyou"
+  ],
+  "219": [
+   "Siskiyou"
+  ],
+  "298": [
+   "Siskiyou"
+  ],
+  "397": [
+   "Modoc"
+  ],
+  "458": [
+   "Siskiyou"
+  ],
+  "472": [
+   "Humboldt"
+  ],
+  "485": [
+   "Humboldt"
+  ],
+  "494": [
+   "Siskiyou"
+  ],
+  "526": [
+   "Modoc"
+  ],
+  "580": [
+   "Lassen",
+   "Modoc"
+  ],
+  "602": [
+   "Shasta"
+  ],
+  "643": [
+   "Lassen"
+  ],
+  "669": [
+   "Trinity"
+  ],
+  "679": [
+   "Trinity"
+  ],
+  "689": [
+   "Shasta"
+  ],
+  "755": [
+   "Lassen"
+  ],
+  "783": [
+   "Shasta"
+  ],
+  "784": [
+   "Shasta"
+  ],
+  "848": [
+   "Lassen"
+  ],
+  "859": [
+   "Trinity"
+  ],
+  "934": [
+   "Shasta"
+  ],
+  "977": [
+   "Trinity"
+  ],
+  "997": [
+   "Shasta"
+  ],
+  "1038": [
+   "Shasta"
+  ],
+  "1062": [
+   "Trinity"
+  ],
+  "1116": [
+   "Plumas"
+  ],
+  "1134": [
+   "Lassen"
+  ],
+  "1382": [
+   "Butte"
+  ],
+  "1506": [
+   "Plumas"
+  ],
+  "1522": [
+   "Glenn"
+  ],
+  "1787": [
+   "Lake"
+  ],
+  "1904": [
+   "Yuba"
+  ],
+  "1922": [
+   "Colusa"
+  ],
+  "1926": [
+   "Nevada",
+   "Yuba"
+  ],
+  "1946": [
+   "Nevada"
+  ],
+  "2023": [
+   "Lake"
+  ],
+  "2055": [
+   "Lake"
+  ],
+  "2063": [
+   "Nevada",
+   "Placer"
+  ],
+  "2227": [
+   "Placer"
+  ],
+  "2242": [
+   "Placer"
+  ],
+  "2315": [
+   "El Dorado",
+   "Placer",
+   "Sacramento"
+  ],
+  "2373": [
+   "El Dorado"
+  ],
+  "2409": [
+   "El Dorado"
+  ],
+  "2439": [
+   "Alpine"
+  ],
+  "2455": [
+   "Napa"
+  ],
+  "2507": [
+   "Sacramento"
+  ],
+  "2753": [
+   "Sacramento"
+  ],
+  "2848": [
+   "Sonoma"
+  ],
+  "3021": [
+   "Amador"
+  ],
+  "3023": [
+   "Solano"
+  ],
+  "3028": [
+   "Sacramento"
+  ],
+  "3070": [
+   "Mono"
+  ],
+  "3458": [
+   "Solano"
+  ],
+  "3508": [
+   "Solano"
+  ],
+  "3910": [
+   "Calaveras",
+   "Tuolumne"
+  ],
+  "3994": [
+   "Tuolumne"
+  ],
+  "4018": [
+   "Alameda"
+  ],
+  "4169": [
+   "San Francisco"
+  ],
+  "4245": [
+   "Mariposa"
+  ],
+  "4250": [
+   "Stanislaus"
+  ],
+  "4320": [
+   "Alameda"
+  ],
+  "4368": [
+   "Alameda"
+  ],
+  "4413": [
+   "Alameda"
+  ],
+  "4426": [
+   "Mariposa"
+  ],
+  "4507": [
+   "Inyo"
+  ],
+  "4530": [
+   "Merced"
+  ],
+  "4630": [
+   "Madera",
+   "Mariposa"
+  ],
+  "4899": [
+   "Madera"
+  ],
+  "5629": [
+   "Fresno"
+  ],
+  "5928": [
+   "Monterey"
+  ],
+  "5970": [
+   "Inyo"
+  ],
+  "6120": [
+   "Tulare"
+  ],
+  "6285": [
+   "Tulare"
+  ],
+  "6342": [
+   "Monterey"
+  ],
+  "6526": [
+   "San Luis Obispo"
+  ],
+  "6540": [
+   "Kern"
+  ],
+  "6595": [
+   "San Luis Obispo"
+  ],
+  "6664": [
+   "San Luis Obispo"
+  ],
+  "6898": [
+   "Los Angeles"
+  ],
+  "6967": [
+   "San Bernardino"
+  ],
+  "7053": [
+   "Los Angeles"
+  ],
+  "7101": [
+   "San Bernardino"
+  ],
+  "7115": [
+   "Los Angeles"
+  ],
+  "7116": [
+   "San Bernardino"
+  ],
+  "7121": [
+   "San Bernardino"
+  ],
+  "7155": [
+   "San Bernardino"
+  ],
+  "7180": [
+   "San Bernardino"
+  ],
+  "7306": [
+   "Los Angeles"
+  ],
+  "7338": [
+   "San Bernardino"
+  ],
+  "7342": [
+   "Los Angeles"
+  ],
+  "7348": [
+   "San Bernardino"
+  ],
+  "7351": [
+   "Los Angeles"
+  ],
+  "7367": [
+   "Los Angeles"
+  ],
+  "7379": [
+   "Riverside"
+  ],
+  "7406": [
+   "Orange"
+  ],
+  "7410": [
+   "Los Angeles"
+  ],
+  "7422": [
+   "Los Angeles"
+  ],
+  "7449": [
+   "Orange"
+  ],
+  "7453": [
+   "Riverside"
+  ],
+  "7466": [
+   "Los Angeles"
+  ],
+  "7498": [
+   "Riverside"
+  ],
+  "7515": [
+   "Riverside"
+  ],
+  "7520": [
+   "Orange"
+  ],
+  "7532": [
+   "Riverside"
+  ],
+  "7564": [
+   "Riverside"
+  ],
+  "7714": [
+   "San Diego"
+  ],
+  "7796": [
+   "San Diego"
+  ],
+  "7855": [
+   "San Diego"
+  ],
+  "7887": [
+   "San Diego"
+  ],
+  "7908": [
+   "San Diego"
+  ],
+  "7994": [
+   "Modoc"
+  ],
+  "8004": [
+   "Modoc"
+  ],
+  "8630": [
+   "Modoc"
+  ],
+  "8789": [
+   "Modoc"
+  ],
+  "8879": [
+   "Siskiyou"
+  ],
+  "8944": [
+   "Siskiyou"
+  ],
+  "8956": [
+   "Modoc"
+  ],
+  "8993": [
+   "Modoc"
+  ],
+  "9470": [
+   "Modoc"
+  ],
+  "9642": [
+   "Lassen"
+  ],
+  "10356": [
+   "Lassen"
+  ],
+  "10374": [
+   "Shasta"
+  ],
+  "10726": [
+   "Lassen"
+  ],
+  "10784": [
+   "Lassen"
+  ],
+  "10951": [
+   "Lassen"
+  ],
+  "10977": [
+   "Lassen"
+  ],
+  "11687": [
+   "Plumas"
+  ],
+  "11748": [
+   "Plumas"
+  ],
+  "12063": [
+   "Plumas"
+  ],
+  "12078": [
+   "Plumas"
+  ],
+  "12092": [
+   "Plumas"
+  ],
+  "12183": [
+   "Plumas"
+  ],
+  "12260": [
+   "Sierra"
+  ],
+  "12309": [
+   "Sierra"
+  ],
+  "12343": [
+   "Sierra"
+  ],
+  "12347": [
+   "Butte",
+   "Plumas",
+   "Yuba"
+  ],
+  "12358": [
+   "Sierra"
+  ],
+  "12435": [
+   "Nevada",
+   "Sierra"
+  ],
+  "12470": [
+   "Nevada"
+  ],
+  "13199": [
+   "Nevada"
+  ],
+  "13306": [
+   "Nevada"
+  ],
+  "13355": [
+   "Nevada"
+  ],
+  "13989": [
+   "El Dorado"
+  ],
+  "14295": [
+   "El Dorado"
+  ],
+  "14296": [
+   "El Dorado"
+  ],
+  "14535": [
+   "Alpine"
+  ],
+  "14537": [
+   "El Dorado"
+  ],
+  "14544": [
+   "Alpine"
+  ],
+  "14582": [
+   "Amador"
+  ],
+  "14670": [
+   "Alpine"
+  ],
+  "14726": [
+   "Alpine"
+  ],
+  "15004": [
+   "Amador"
+  ],
+  "15155": [
+   "Alpine"
+  ],
+  "15158": [
+   "Alpine"
+  ],
+  "15216": [
+   "Alpine"
+  ],
+  "15633": [
+   "Calaveras"
+  ],
+  "15944": [
+   "Tuolumne"
+  ],
+  "16313": [
+   "Mono"
+  ],
+  "16523": [
+   "Mono"
+  ],
+  "16955": [
+   "Tuolumne"
+  ],
+  "17133": [
+   "Mono"
+  ],
+  "17148": [
+   "Mono"
+  ],
+  "17150": [
+   "Mono"
+  ],
+  "17168": [
+   "Mono"
+  ],
+  "17177": [
+   "Tuolumne"
+  ],
+  "17271": [
+   "Mono"
+  ],
+  "17316": [
+   "Mono"
+  ],
+  "17336": [
+   "Mono"
+  ],
+  "17387": [
+   "Mono"
+  ],
+  "17431": [
+   "Mono"
+  ],
+  "17432": [
+   "Mono"
+  ],
+  "17467": [
+   "Mono"
+  ],
+  "17884": [
+   "Mono"
+  ],
+  "18044": [
+   "Mono"
+  ],
+  "18076": [
+   "Mono"
+  ],
+  "18091": [
+   "Mono"
+  ],
+  "18110": [
+   "Mono"
+  ],
+  "18122": [
+   "Mono"
+  ],
+  "18767": [
+   "Inyo"
+  ],
+  "18937": [
+   "Fresno"
+  ],
+  "18988": [
+   "Fresno",
+   "Madera"
+  ],
+  "19260": [
+   "Madera"
+  ],
+  "19303": [
+   "Fresno"
+  ],
+  "19474": [
+   "Fresno"
+  ],
+  "19697": [
+   "Fresno"
+  ],
+  "19904": [
+   "Fresno"
+  ],
+  "19936": [
+   "Inyo"
+  ],
+  "19955": [
+   "Madera"
+  ],
+  "20117": [
+   "Inyo"
+  ],
+  "20257": [
+   "Inyo"
+  ],
+  "20572": [
+   "Inyo"
+  ],
+  "20744": [
+   "Madera"
+  ],
+  "20780": [
+   "Fresno"
+  ],
+  "20919": [
+   "Fresno"
+  ],
+  "21249": [
+   "Fresno"
+  ],
+  "21340": [
+   "Fresno"
+  ],
+  "21343": [
+   "Fresno"
+  ],
+  "21425": [
+   "Fresno"
+  ],
+  "21531": [
+   "Tulare"
+  ],
+  "21584": [
+   "Kern"
+  ],
+  "21619": [
+   "Tulare"
+  ],
+  "21620": [
+   "Tulare"
+  ],
+  "26531": [
+   "Modoc"
+  ],
+  "26875": [
+   "Placer"
+  ],
+  "26882": [
+   "Calaveras",
+   "Tuolumne"
+  ],
+  "27400": [
+   "El Dorado"
+  ],
+  "27404": [
+   "Nevada"
+  ],
+  "27414": [
+   "San Joaquin"
+  ],
+  "27415": [
+   "Santa Clara"
+  ],
+  "27416": [
+   "El Dorado"
+  ],
+  "27417": [
+   "Alameda"
+  ],
+  "27425": [
+   "Shasta"
+  ],
+  "27430": [
+   "Los Angeles"
+  ],
+  "27431": [
+   "Los Angeles"
+  ],
+  "27434": [
+   "Los Angeles"
+  ],
+  "27435": [
+   "Los Angeles"
+  ],
+  "27436": [
+   "Los Angeles"
+  ],
+  "27437": [
+   "Los Angeles"
+  ],
+  "27440": [
+   "Ventura"
+  ],
+  "27441": [
+   "Los Angeles"
+  ],
+  "27442": [
+   "Kern"
+  ],
+  "27443": [
+   "Orange"
+  ],
+  "27444": [
+   "Orange"
+  ],
+  "27445": [
+   "San Diego"
+  ],
+  "27449": [
+   "San Bernardino"
+  ],
+  "27450": [
+   "Orange"
+  ],
+  "27451": [
+   "San Bernardino"
+  ],
+  "27454": [
+   "Lassen"
+  ],
+  "27460": [
+   "Mendocino"
+  ],
+  "27466": [
+   "Kern"
+  ],
+  "28286": [
+   "Fresno"
+  ],
+  "28287": [
+   "Sacramento"
+  ],
+  "28289": [
+   "Contra Costa"
+  ],
+  "28294": [
+   "Sacramento"
+  ],
+  "28298": [
+   "El Dorado"
+  ],
+  "28303": [
+   "Tulare"
+  ],
+  "28309": [
+   "Sacramento"
+  ],
+  "28310": [
+   "San Luis Obispo"
+  ],
+  "28311": [
+   "Tulare"
+  ],
+  "28355": [
+   "Sacramento"
+  ],
+  "28526": [
+   "Siskiyou"
+  ],
+  "28570": [
+   "Madera"
+  ],
+  "28573": [
+   "Mendocino"
+  ],
+  "28585": [
+   "Shasta"
+  ],
+  "28597": [
+   "Tulare"
+  ],
+  "28599": [
+   "Riverside"
+  ],
+  "28608": [
+   "Sonoma"
+  ],
+  "500017": [
+   "El Dorado"
+  ],
+  "500021": [
+   "Calaveras"
+  ],
+  "500029": [
+   "Siskiyou"
+  ],
+  "500055": [
+   "Inyo"
+  ],
+  "500070": [
+   "Tehama"
+  ],
+  "500088": [
+   "Fresno"
+  ],
+  "500091": [
+   "Tuolumne"
+  ],
+  "500104": [
+   "Mariposa"
+  ],
+  "500109": [
+   "Tulare"
+  ],
+  "500110": [
+   "Inyo"
+  ],
+  "500125": [
+   "Inyo"
+  ],
+  "500126": [
+   "Inyo"
+  ],
+  "500128": [
+   "Inyo"
+  ],
+  "500199": [
+   "Shasta"
+  ],
+  "500200": [
+   "Shasta"
+  ],
+  "500201": [
+   "Shasta"
+  ],
+  "500206": [
+   "Siskiyou"
+  ],
+  "500247": [
+   "Alpine"
+  ],
+  "500248": [
+   "Alpine"
+  ],
+  "500276": [
+   "Madera"
+  ],
+  "500277": [
+   "Madera"
+  ],
+  "500285": [
+   "Lassen"
+  ],
+  "500293": [
+   "Trinity"
+  ],
+  "500294": [
+   "Siskiyou"
+  ],
+  "500306": [
+   "Mono"
+  ],
+  "500361": [
+   "Mono"
+  ],
+  "500366": [
+   "Tehama"
+  ],
+  "500368": [
+   "Tulare"
+  ],
+  "500392": [
+   "Fresno"
+  ],
+  "500415": [
+   "Tulare"
+  ],
+  "500430": [
+   "Mono"
+  ],
+  "500503": [
+   "Madera"
+  ],
+  "500522": [
+   "Tulare"
+  ],
+  "500546": [
+   "Inyo"
+  ],
+  "500555": [
+   "Mono"
+  ],
+  "500561": [
+   "Inyo"
+  ],
+  "500563": [
+   "Lassen"
+  ],
+  "500569": [
+   "Madera"
+  ],
+  "500623": [
+   "Shasta"
+  ],
+  "500624": [
+   "Shasta"
+  ],
+  "500626": [
+   "Shasta"
+  ],
+  "500644": [
+   "Tuolumne"
+  ],
+  "500709": [
+   "Inyo"
+  ],
+  "500757": [
+   "Tulare"
+  ],
+  "500759": [
+   "Kern"
+  ],
+  "500760": [
+   "Kern"
+  ],
+  "500761": [
+   "Kern"
+  ],
+  "500762": [
+   "Kern",
+   "Tulare"
+  ],
+  "500763": [
+   "Tulare"
+  ],
+  "500770": [
+   "Fresno"
+  ],
+  "500822": [
+   "Mono"
+  ],
+  "500823": [
+   "Mono"
+  ],
+  "500827": [
+   "Madera"
+  ],
+  "500850": [
+   "Mono"
+  ],
+  "500860": [
+   "Inyo"
+  ],
+  "500891": [
+   "Tuolumne"
+  ],
+  "500902": [
+   "Mono"
+  ],
+  "500910": [
+   "Alpine"
+  ],
+  "500930": [
+   "Mono"
+  ],
+  "500942": [
+   "Merced"
+  ],
+  "500943": [
+   "Mariposa"
+  ],
+  "500979": [
+   "Fresno"
+  ],
+  "500984": [
+   "Shasta"
+  ],
+  "501015": [
+   "Madera"
+  ],
+  "501051": [
+   "Inyo"
+  ],
+  "501053": [
+   "Inyo"
+  ],
+  "501054": [
+   "Mono"
+  ],
+  "501096": [
+   "Modoc"
+  ],
+  "501111": [
+   "Tuolumne"
+  ],
+  "501146": [
+   "Ventura"
+  ],
+  "501150": [
+   "Mono"
+  ],
+  "501151": [
+   "Madera"
+  ],
+  "501154": [
+   "Mono"
+  ],
+  "501155": [
+   "Mono"
+  ],
+  "501185": [
+   "Mono"
+  ],
+  "501199": [
+   "Shasta"
+  ],
+  "501200": [
+   "Siskiyou"
+  ],
+  "501205": [
+   "Mono"
+  ],
+  "501229": [
+   "Fresno"
+  ],
+  "501243": [
+   "San Bernardino"
+  ],
+  "501244": [
+   "San Bernardino"
+  ],
+  "501293": [
+   "Mono"
+  ],
+  "501302": [
+   "Alpine"
+  ],
+  "501333": [
+   "Plumas"
+  ],
+  "501359": [
+   "Alpine",
+   "Tuolumne"
+  ],
+  "501360": [
+   "Tuolumne"
+  ],
+  "501361": [
+   "Calaveras",
+   "Tuolumne"
+  ],
+  "501362": [
+   "Tuolumne"
+  ],
+  "501379": [
+   "Tulare"
+  ],
+  "501402": [
+   "Lassen"
+  ],
+  "501404": [
+   "Lassen"
+  ],
+  "501414": [
+   "Inyo"
+  ],
+  "501416": [
+   "Fresno"
+  ],
+  "501431": [
+   "Fresno"
+  ],
+  "501442": [
+   "Inyo"
+  ],
+  "501467": [
+   "Trinity"
+  ],
+  "501468": [
+   "Trinity"
+  ],
+  "501474": [
+   "Tulare"
+  ],
+  "501475": [
+   "Tulare"
+  ],
+  "501476": [
+   "Tulare"
+  ],
+  "501477": [
+   "Tulare"
+  ],
+  "501481": [
+   "Tuolumne"
+  ],
+  "501483": [
+   "Tuolumne"
+  ],
+  "501487": [
+   "Inyo"
+  ],
+  "501535": [
+   "Siskiyou"
+  ],
+  "501558": [
+   "Mono"
+  ],
+  "501559": [
+   "Mono"
+  ],
+  "501572": [
+   "Madera"
+  ],
+  "501573": [
+   "Madera"
+  ],
+  "501597": [
+   "Sierra"
+  ],
+  "501705": [
+   "Mendocino"
+  ],
+  "501743": [
+   "Trinity"
+  ],
+  "501820": [
+   "Monterey"
+  ],
+  "501874": [
+   "Siskiyou"
+  ],
+  "501935": [
+   "Lassen"
+  ],
+  "501955": [
+   "El Dorado"
+  ],
+  "502014": [
+   "Kern"
+  ],
+  "503122": [
+   "Siskiyou"
+  ],
+  "503124": [
+   "El Dorado"
+  ],
+  "703125": [
+   "Sutter"
+  ]
+ },
+ "water_options": [
+  [
+   "27401",
+   "Aerojet Pond (Sacramento)"
+  ],
+  [
+   "17556",
+   "Agnew Lake (Mono)"
+  ],
+  [
+   "500008",
+   "Alder Creek (Kern)"
+  ],
+  [
+   "17428",
+   "Alger Lake #3 (Mono)"
+  ],
+  [
+   "7422",
+   "Alondra Park Lake (Los Angeles)"
+  ],
+  [
+   "17740",
+   "Altha Lake (Madera)"
+  ],
+  [
+   "500017",
+   "American River Silver Fork (El Dorado)"
+  ],
+  [
+   "500018",
+   "American River South Fork, Coloma (El Dorado)"
+  ],
+  [
+   "501955",
+   "American River, South Fork, Camp Sacramento (El Dorado)"
+  ],
+  [
+   "503124",
+   "American River, South Fork, Chili Bar (El Dorado)"
+  ],
+  [
+   "18381",
+   "Amy Lake (Fresno)"
+  ],
+  [
+   "27425",
+   "Anderson River Park Pond (Shasta)"
+  ],
+  [
+   "500021",
+   "Angels Creek (Calaveras)"
+  ],
+  [
+   "14214",
+   "Angora Lake Lower (El Dorado)"
+  ],
+  [
+   "14223",
+   "Angora Lake Upper (El Dorado)"
+  ],
+  [
+   "15777",
+   "Anna Lake (Mono)"
+  ],
+  [
+   "18113",
+   "Anne Lake (Madera)"
+  ],
+  [
+   "18736",
+   "Anne Lake (Fresno)"
+  ],
+  [
+   "125",
+   "Annie Lake (Modoc)"
+  ],
+  [
+   "500029",
+   "Antelope Creek (Siskiyou)"
+  ],
+  [
+   "11687",
+   "Antelope Reservoir (Plumas)"
+  ],
+  [
+   "6898",
+   "Apollo Community Regional Park Lake  (Los Angeles)"
+  ],
+  [
+   "19221",
+   "Apollo Lake (Fresno)"
+  ],
+  [
+   "20894",
+   "Arctic Lake (Fresno)"
+  ],
+  [
+   "7147",
+   "Arrowbear Lake (San Bernardino)"
+  ],
+  [
+   "501933",
+   "Ash Creek Lower (Modoc)"
+  ],
+  [
+   "501935",
+   "Ash Creek Upper (Lassen)"
+  ],
+  [
+   "6526",
+   "Atascadero Lake (San Luis Obispo)"
+  ],
+  [
+   "2242",
+   "Auburn Regional Park Pond (Placer)"
+  ],
+  [
+   "19378",
+   "Avalanche Lake (Fresno)"
+  ],
+  [
+   "5629",
+   "Avocado Lake (Fresno)"
+  ],
+  [
+   "500052",
+   "Bailey Creek Upper (Shasta)"
+  ],
+  [
+   "868",
+   "Bailey Reservoir (Lassen)"
+  ],
+  [
+   "500055",
+   "Baker Creek (Inyo)"
+  ],
+  [
+   "20669",
+   "Baker Lake (Inyo)"
+  ],
+  [
+   "28387",
+   "Bakersfield Sports Show Pond (Kern)"
+  ],
+  [
+   "21620",
+   "Balch Park Lake Lower (Tulare)"
+  ],
+  [
+   "21619",
+   "Balch Park Lake Upper (Tulare)"
+  ],
+  [
+   "9254",
+   "Ballard Reservoir (Modoc)"
+  ],
+  [
+   "28512",
+   "Balsam Forebay (Fresno)"
+  ],
+  [
+   "28310",
+   "Barney Schwartz Park Lake (San Luis Obispo)"
+  ],
+  [
+   "10163",
+   "Barrett Lake (Shasta)"
+  ],
+  [
+   "202",
+   "Bass Lake (Siskiyou)"
+  ],
+  [
+   "19260",
+   "Bass Lake (Madera)"
+  ],
+  [
+   "28589",
+   "Bass Pond (Tehama)"
+  ],
+  [
+   "500070",
+   "Battle Creek South Fork (Tehama)"
+  ],
+  [
+   "783",
+   "Baum Lake (Shasta)"
+  ],
+  [
+   "526",
+   "Bayley Reservoir (Modoc)"
+  ],
+  [
+   "191",
+   "Bear Lake (Siskiyou)"
+  ],
+  [
+   "15004",
+   "Bear River Reservoir Lower (Amador)"
+  ],
+  [
+   "15685",
+   "Beardsley Reservoir (Tuolumne)"
+  ],
+  [
+   "500088",
+   "Bearskin Creek (Fresno)"
+  ],
+  [
+   "500091",
+   "Beaver Creek (Tuolumne)"
+  ],
+  [
+   "27403",
+   "Bedrock Park Pond (Butte)"
+  ],
+  [
+   "27430",
+   "Belvedere Lake (Los Angeles)"
+  ],
+  [
+   "20568",
+   "Beryl Lake (Fresno)"
+  ],
+  [
+   "10879",
+   "Betty Lake (Lassen)"
+  ],
+  [
+   "7101",
+   "Big Bear Lake (San Bernardino)"
+  ],
+  [
+   "12247",
+   "Big Bear Lake (Plumas)"
+  ],
+  [
+   "500102",
+   "Big Creek, Huntington (Fresno)"
+  ],
+  [
+   "500103",
+   "Big Creek, Kings (Fresno)"
+  ],
+  [
+   "500104",
+   "Big Creek, Madera (Mariposa)"
+  ],
+  [
+   "501831",
+   "Big Grizzly Creek (Plumas)"
+  ],
+  [
+   "16855",
+   "Big Lake (Tuolumne)"
+  ],
+  [
+   "500109",
+   "Big Meadows Creek (Tulare)"
+  ],
+  [
+   "500110",
+   "Big Pine Creek (Inyo)"
+  ],
+  [
+   "20897",
+   "Big Pine Lake #1 (Inyo)"
+  ],
+  [
+   "18663",
+   "Bighorn Lake (Fresno)"
+  ],
+  [
+   "10664",
+   "Bimber Lake (Lassen)"
+  ],
+  [
+   "21166",
+   "Birch Lake (Inyo)"
+  ],
+  [
+   "500125",
+   "Bishop Creek Lower (Inyo)"
+  ],
+  [
+   "19936",
+   "Bishop Creek, Intake II (Inyo)"
+  ],
+  [
+   "500126",
+   "Bishop Creek, Middle Fork (Inyo)"
+  ],
+  [
+   "500128",
+   "Bishop Creek, South Fork (Inyo)"
+  ],
+  [
+   "16539",
+   "Black Bear Lake (Tuolumne)"
+  ],
+  [
+   "607",
+   "Black Lake (Humboldt)"
+  ],
+  [
+   "10693",
+   "Black Lake (Lassen)"
+  ],
+  [
+   "21340",
+   "Black Rock Reservoir (Fresno)"
+  ],
+  [
+   "27420",
+   "Blair Lake (Nevada)"
+  ],
+  [
+   "501",
+   "Blue Lake (Humboldt)"
+  ],
+  [
+   "9642",
+   "Blue Lake (Lassen)"
+  ],
+  [
+   "17860",
+   "Blue Lake (Madera)"
+  ],
+  [
+   "14726",
+   "Blue Lake Lower (Alpine)"
+  ],
+  [
+   "2023",
+   "Blue Lake Upper (Lake)"
+  ],
+  [
+   "14670",
+   "Blue Lake Upper (Alpine)"
+  ],
+  [
+   "246",
+   "Blue Pond (Siskiyou)"
+  ],
+  [
+   "12499",
+   "Boca Reservoir (Nevada, Sierra)"
+  ],
+  [
+   "28599",
+   "Bogart Park Pond (Riverside)"
+  ],
+  [
+   "3844",
+   "Bon Tempe Lake (Marin)"
+  ],
+  [
+   "500158",
+   "Bone Creek (Tulare)"
+  ],
+  [
+   "12494",
+   "Bowman Reservoir (Nevada)"
+  ],
+  [
+   "18516",
+   "Brave Lake (Fresno)"
+  ],
+  [
+   "3070",
+   "Bridgeport Reservoir (Mono)"
+  ],
+  [
+   "8630",
+   "Briles Reservoir (Modoc)"
+  ],
+  [
+   "27442",
+   "Brite Valley Reservoir (Kern)"
+  ],
+  [
+   "28526",
+   "Broodfish Waters (Siskiyou)"
+  ],
+  [
+   "20597",
+   "Brown Lake (Inyo)"
+  ],
+  [
+   "28282",
+   "Browns Pond (Modoc)"
+  ],
+  [
+   "145",
+   "Buck Lake (Siskiyou)"
+  ],
+  [
+   "16500",
+   "Buck Lake Lower (Tuolumne)"
+  ],
+  [
+   "16361",
+   "Buck Lake Upper (Tuolumne)"
+  ],
+  [
+   "500181",
+   "Buckeye Creek (Mono)"
+  ],
+  [
+   "848",
+   "Buckhorn Reservoir (Lassen)"
+  ],
+  [
+   "12092",
+   "Bucks Lake (Plumas)"
+  ],
+  [
+   "20800",
+   "Bull Frog Lake (Fresno)"
+  ],
+  [
+   "12493",
+   "Bullards Bar Reservoir (Yuba)"
+  ],
+  [
+   "12615",
+   "Bullpen Lake (Nevada)"
+  ],
+  [
+   "8944",
+   "Bullseye Lake (Siskiyou)"
+  ],
+  [
+   "500199",
+   "Burney Creek Lower (Shasta)"
+  ],
+  [
+   "500200",
+   "Burney Creek Middle (Shasta)"
+  ],
+  [
+   "500201",
+   "Burney Creek Upper (Shasta)"
+  ],
+  [
+   "14525",
+   "Burnside Lake (Alpine)"
+  ],
+  [
+   "1170",
+   "Butt Valley Reservoir (Plumas)"
+  ],
+  [
+   "500206",
+   "Butte Creek (Siskiyou)"
+  ],
+  [
+   "500207",
+   "Butte Creek, Big (Butte)"
+  ],
+  [
+   "6933",
+   "Cachuma Lake (Santa Barbara)"
+  ],
+  [
+   "7532",
+   "Cahuilla Park Lake (Riverside)"
+  ],
+  [
+   "3209",
+   "Camanche Reservoir (Amador, Calaveras, San Joaquin)"
+  ],
+  [
+   "16392",
+   "Camp Lake (Tuolumne)"
+  ],
+  [
+   "27427",
+   "Camp Tehama Pond (Tehama)"
+  ],
+  [
+   "27423",
+   "Campbell Perc Pond (Santa Clara)"
+  ],
+  [
+   "14535",
+   "Caples Lake (Alpine)"
+  ],
+  [
+   "28594",
+   "Carbon Canyon Reservoir (Orange)"
+  ],
+  [
+   "10726",
+   "Caribou Lake (Lassen)"
+  ],
+  [
+   "12786",
+   "Carr Lake (Nevada)"
+  ],
+  [
+   "27443",
+   "Carr Park Lake (Orange)"
+  ],
+  [
+   "679",
+   "Carrville Pond (Trinity)"
+  ],
+  [
+   "500247",
+   "Carson River East Fork (Alpine)"
+  ],
+  [
+   "500248",
+   "Carson River West Fork (Alpine)"
+  ],
+  [
+   "7054",
+   "Casitas Lake (Ventura)"
+  ],
+  [
+   "6953",
+   "Castaic Lake (Los Angeles)"
+  ],
+  [
+   "6872",
+   "Cat Fish Lake (Kern)"
+  ],
+  [
+   "7994",
+   "Cave Lake (Modoc)"
+  ],
+  [
+   "500261",
+   "Cedar Creek (Kern)"
+  ],
+  [
+   "27444",
+   "Centennial Lake (Orange)"
+  ],
+  [
+   "27431",
+   "Cerritos Lake (Los Angeles)"
+  ],
+  [
+   "4168",
+   "Chabot Reservoir (Alameda)"
+  ],
+  [
+   "20805",
+   "Chagrin Lake (Fresno)"
+  ],
+  [
+   "21296",
+   "Chain Lake Upper (Fresno)"
+  ],
+  [
+   "17177",
+   "Cherry Valley Reservoir (Tuolumne)"
+  ],
+  [
+   "18949",
+   "Chickenfoot Lake (Inyo)"
+  ],
+  [
+   "500276",
+   "Chiquito Creek West Fork (Madera)"
+  ],
+  [
+   "500277",
+   "Chiquito Creek, Lower (Madera)"
+  ],
+  [
+   "7908",
+   "Chollas Park Lake (San Diego)"
+  ],
+  [
+   "500284",
+   "Clark Creek Lower (Shasta)"
+  ],
+  [
+   "500285",
+   "Clear Creek (Lassen)"
+  ],
+  [
+   "500286",
+   "Clear Creek, above Whiskeytown Lake (Shasta)"
+  ],
+  [
+   "16834",
+   "Clear Lake (Tuolumne)"
+  ],
+  [
+   "297",
+   "Cliff Lake (Siskiyou)"
+  ],
+  [
+   "28569",
+   "Clover Creek Pond (Shasta)"
+  ],
+  [
+   "14462",
+   "Cody Lake (El Dorado)"
+  ],
+  [
+   "500293",
+   "Coffee Creek (Trinity)"
+  ],
+  [
+   "500294",
+   "Cold Creek (Siskiyou)"
+  ],
+  [
+   "28579",
+   "Cold Springs Lake (Modoc)"
+  ],
+  [
+   "27398",
+   "Coldstream Creek Pond (Placer)"
+  ],
+  [
+   "13355",
+   "Coldstream Pond, Donner Lake Park (Nevada)"
+  ],
+  [
+   "1904",
+   "Collins Lake (Yuba)"
+  ],
+  [
+   "3827",
+   "Contra Loma Reservoir (Contra Costa)"
+  ],
+  [
+   "500306",
+   "Convict Creek (Mono)"
+  ],
+  [
+   "18122",
+   "Convict Lake (Mono)"
+  ],
+  [
+   "18130",
+   "Cora Lake, Middle (Madera)"
+  ],
+  [
+   "19595",
+   "Corbett Lake (Fresno)"
+  ],
+  [
+   "20744",
+   "Corrine Lake (Madera)"
+  ],
+  [
+   "500316",
+   "Cottonwood Creek (Inyo)"
+  ],
+  [
+   "27424",
+   "Cottonwood Lake (Santa Clara)"
+  ],
+  [
+   "20919",
+   "Courtright Reservoir (Fresno)"
+  ],
+  [
+   "20484",
+   "Coyote Lake (Fresno)"
+  ],
+  [
+   "18720",
+   "Coyote Lake, Margaret (Fresno)"
+  ],
+  [
+   "28590",
+   "Coyote Pond (Tehama)"
+  ],
+  [
+   "10356",
+   "Crater Lake (Lassen)"
+  ],
+  [
+   "17884",
+   "Crowley Lake (Mono)"
+  ],
+  [
+   "21258",
+   "Crown Lake (Fresno)"
+  ],
+  [
+   "7083",
+   "Crystal Lake (Los Angeles)"
+  ],
+  [
+   "11829",
+   "Crystal Lake (Plumas)"
+  ],
+  [
+   "7338",
+   "Cucamonga Guasti Park Lake (San Bernardino)"
+  ],
+  [
+   "27432",
+   "Cuddy Creek Pond (Kern)"
+  ],
+  [
+   "12626",
+   "Culbertson Lake (Nevada)"
+  ],
+  [
+   "27413",
+   "Cunningham Lake (Santa Clara)"
+  ],
+  [
+   "7796",
+   "Cuyamaca Lake (San Diego)"
+  ],
+  [
+   "10885",
+   "Cypress Lake (Lassen)"
+  ],
+  [
+   "17356",
+   "Dana Lake #4 (Mono)"
+  ],
+  [
+   "14460",
+   "Dardanelles Lake (El Dorado)"
+  ],
+  [
+   "14296",
+   "Dark Lake (El Dorado)"
+  ],
+  [
+   "500361",
+   "Deadman Creek (Mono)"
+  ],
+  [
+   "12348",
+   "Deadman Lake (Sierra)"
+  ],
+  [
+   "500366",
+   "Deer Creek (Tehama)"
+  ],
+  [
+   "500368",
+   "Deer Creek (Tulare)"
+  ],
+  [
+   "1958",
+   "Deer Creek Reservoir (Nevada)"
+  ],
+  [
+   "12329",
+   "Deer Lake,  Big (Sierra)"
+  ],
+  [
+   "12290",
+   "Deer Lake, Little (Sierra)"
+  ],
+  [
+   "28311",
+   "Del Lago Park Lake (Tulare)"
+  ],
+  [
+   "6325",
+   "Del Venturi Pond (Monterey)"
+  ],
+  [
+   "538",
+   "Delta Reservoir (Modoc)"
+  ],
+  [
+   "1371",
+   "Desabla Reservoir (Butte)"
+  ],
+  [
+   "153",
+   "Devils Punchbowl Lake (Siskiyou)"
+  ],
+  [
+   "8208",
+   "Diamond Reservoir (Modoc)"
+  ],
+  [
+   "27433",
+   "Diamond Valley Reservoir (Riverside)"
+  ],
+  [
+   "5970",
+   "Diaz Lake (Inyo)"
+  ],
+  [
+   "500392",
+   "Dinkey Creek (Fresno)"
+  ],
+  [
+   "20752",
+   "Dinkey Lake Second (Fresno)"
+  ],
+  [
+   "27445",
+   "Doane Pond (San Diego)"
+  ],
+  [
+   "755",
+   "Dodge Reservoir (Lassen)"
+  ],
+  [
+   "4234",
+   "Don Castro Reservoir (Alameda)"
+  ],
+  [
+   "3994",
+   "Don Pedro Reservoir (Tuolumne)"
+  ],
+  [
+   "13306",
+   "Donner Lake (Nevada)"
+  ],
+  [
+   "18287",
+   "Dorothy Lake (Mono)"
+  ],
+  [
+   "27434",
+   "Downey Wilderness Park Lake (Los Angeles)"
+  ],
+  [
+   "175",
+   "Dry Lake (Del Norte)"
+  ],
+  [
+   "500415",
+   "Dry Meadow Creek (Tulare)"
+  ],
+  [
+   "8993",
+   "Duncan Reservoir (Modoc)"
+  ],
+  [
+   "10186",
+   "Durbin Lake (Shasta)"
+  ],
+  [
+   "19910",
+   "Dutch Lake (Fresno)"
+  ],
+  [
+   "1056",
+   "Dymesich Pond (Shasta)"
+  ],
+  [
+   "27364",
+   "Eagle Lake (Lassen)"
+  ],
+  [
+   "17095",
+   "East Lake (Mono)"
+  ],
+  [
+   "20566",
+   "East Lake (Fresno)"
+  ],
+  [
+   "500430",
+   "East Walker River (Mono)"
+  ],
+  [
+   "4630",
+   "Eastman Lake (Madera, Mariposa)"
+  ],
+  [
+   "11436",
+   "Echo Lake (Plumas)"
+  ],
+  [
+   "12518",
+   "Echo Lake (Nevada)"
+  ],
+  [
+   "20779",
+   "Echo Lake (Inyo)"
+  ],
+  [
+   "14320",
+   "Echo Lake, Lower (El Dorado)"
+  ],
+  [
+   "28584",
+   "Echo Lake, Upper  (El Dorado)"
+  ],
+  [
+   "7342",
+   "Echo Park Lake (Los Angeles)"
+  ],
+  [
+   "18937",
+   "Edison Lake (Fresno)"
+  ],
+  [
+   "10096",
+   "Eiler Lake (Shasta)"
+  ],
+  [
+   "7449",
+   "Eisenhower Park Lake (Orange)"
+  ],
+  [
+   "7826",
+   "El Capitan Lake (San Diego)"
+  ],
+  [
+   "27686",
+   "El Capitan Lake (Siskiyou)"
+  ],
+  [
+   "28386",
+   "El Dorado County Fairgrounds Pond (El Dorado)"
+  ],
+  [
+   "2409",
+   "El Dorado Forebay (El Dorado)"
+  ],
+  [
+   "7466",
+   "El Dorado Park Lakes (Los Angeles)"
+  ],
+  [
+   "5928",
+   "El Estero Lake (Monterey)"
+  ],
+  [
+   "10666",
+   "Eleanor Lake (Lassen)"
+  ],
+  [
+   "6922",
+   "Elizabeth Lake (Los Angeles)"
+  ],
+  [
+   "28309",
+   "Elk Grove Park Pond (Sacramento)"
+  ],
+  [
+   "17316",
+   "Ellery Lake (Mono)"
+  ],
+  [
+   "10791",
+   "Emerald Lake (Lassen)"
+  ],
+  [
+   "9494",
+   "Emerson Lake North (Modoc)"
+  ],
+  [
+   "9506",
+   "Emerson Lake South (Modoc)"
+  ],
+  [
+   "12176",
+   "Eureka Lake (Plumas)"
+  ],
+  [
+   "7372",
+   "Evans Lake (Riverside)"
+  ],
+  [
+   "11322",
+   "Evelyn Lake 1 (Lassen)"
+  ],
+  [
+   "10211",
+   "Everett Lake (Shasta)"
+  ],
+  [
+   "14756",
+   "Evergreen Lake (Alpine)"
+  ],
+  [
+   "977",
+   "Ewing Gulch Reservoir (Trinity)"
+  ],
+  [
+   "717",
+   "Fall River Lake (Shasta)"
+  ],
+  [
+   "14003",
+   "Fallen Leaf Lake (El Dorado)"
+  ],
+  [
+   "12577",
+   "Faucherie Lake (Nevada)"
+  ],
+  [
+   "500491",
+   "Feather River Middle Fork, Graeagle (Plumas)"
+  ],
+  [
+   "503112",
+   "Feather River Middle Fork, Portola (Plumas)"
+  ],
+  [
+   "500492",
+   "Feather River North Fork, Almanor (Plumas)"
+  ],
+  [
+   "500493",
+   "Feather River North Fork, Belden (Plumas)"
+  ],
+  [
+   "501778",
+   "Feather River, East Branch North Fork (Plumas)"
+  ],
+  [
+   "158",
+   "Fee Reservoir (Modoc)"
+  ],
+  [
+   "12780",
+   "Feeley Lake (Nevada)"
+  ],
+  [
+   "502244",
+   "Feliz Creek (Mendocino)"
+  ],
+  [
+   "18177",
+   "Fernandez Lake Middle (Madera)"
+  ],
+  [
+   "2373",
+   "Finnon Reservoir (El Dorado)"
+  ],
+  [
+   "500503",
+   "Fish Creek (Madera)"
+  ],
+  [
+   "485",
+   "Fish Lake (Humboldt)"
+  ],
+  [
+   "20799",
+   "Fleming Lake (Fresno)"
+  ],
+  [
+   "19697",
+   "Florence Lake (Fresno)"
+  ],
+  [
+   "28313",
+   "Florin Creek Park Pond (Sacramento)"
+  ],
+  [
+   "2315",
+   "Folsom Lake (El Dorado, Placer, Sacramento)"
+  ],
+  [
+   "28608",
+   "Foothill Regional Park Pond B (Sonoma)"
+  ],
+  [
+   "7348",
+   "Ford Park Ponds (San Bernardino)"
+  ],
+  [
+   "12820",
+   "Fordyce Lake (Nevada)"
+  ],
+  [
+   "18833",
+   "Fourth Recess Lake (Fresno)"
+  ],
+  [
+   "18855",
+   "Francis Lake (Inyo)"
+  ],
+  [
+   "500522",
+   "Freeman Creek (Tulare)"
+  ],
+  [
+   "15657",
+   "Fremont Lake (Mono)"
+  ],
+  [
+   "12587",
+   "French Lake (Nevada)"
+  ],
+  [
+   "13667",
+   "French Meadows Reservoir (Placer)"
+  ],
+  [
+   "12063",
+   "Frenchman Reservoir (Plumas)"
+  ],
+  [
+   "472",
+   "Freshwater Lagoon (Humboldt)"
+  ],
+  [
+   "28285",
+   "Fresno City Sports Complex Lake (Fresno)"
+  ],
+  [
+   "28286",
+   "Fresno City Woodward Park Lake (Fresno)"
+  ],
+  [
+   "5453",
+   "Fresno Sportmens Club Pond (Fresno)"
+  ],
+  [
+   "14560",
+   "Frog Lake (Alpine)"
+  ],
+  [
+   "18772",
+   "Frog Lake, Margaret (Fresno)"
+  ],
+  [
+   "13199",
+   "Fuller Lake (Nevada)"
+  ],
+  [
+   "20327",
+   "Funnel Lake (Inyo)"
+  ],
+  [
+   "17732",
+   "Garnet Lake (Madera)"
+  ],
+  [
+   "10747",
+   "Gem Lake (Lassen)"
+  ],
+  [
+   "16439",
+   "Gem Lake (Tuolumne)"
+  ],
+  [
+   "17552",
+   "Gem Lake (Mono)"
+  ],
+  [
+   "18110",
+   "George Lake (Mono)"
+  ],
+  [
+   "19598",
+   "George Lake (Fresno)"
+  ],
+  [
+   "500546",
+   "Georges Creek (Inyo)"
+  ],
+  [
+   "2457",
+   "Gibson Ranch Park Pond (Sacramento)"
+  ],
+  [
+   "17856",
+   "Gladys Lake (Madera)"
+  ],
+  [
+   "500555",
+   "Glass Creek (Mono)"
+  ],
+  [
+   "7155",
+   "Glen Helen Park Lake (San Bernardino)"
+  ],
+  [
+   "20161",
+   "Goethe Lake (Lower) (Fresno)"
+  ],
+  [
+   "20184",
+   "Goethe Lake (Upper) (Fresno)"
+  ],
+  [
+   "12260",
+   "Gold Lake (Sierra)"
+  ],
+  [
+   "500561",
+   "Goodale Creek (Inyo)"
+  ],
+  [
+   "500563",
+   "Goodrich Creek Lower (Lassen)"
+  ],
+  [
+   "19387",
+   "Gordon Lake (Fresno)"
+  ],
+  [
+   "1034",
+   "Grace Lake (Shasta)"
+  ],
+  [
+   "1506",
+   "Graeagle Mill Pond (Plumas)"
+  ],
+  [
+   "500569",
+   "Granite Creek (West Fork) (Madera)"
+  ],
+  [
+   "14728",
+   "Granite Lake (Alpine)"
+  ],
+  [
+   "28287",
+   "Granite Park Pond (Sacramento)"
+  ],
+  [
+   "17387",
+   "Grant Lake (Mono)"
+  ],
+  [
+   "20593",
+   "Green Lake (Inyo)"
+  ],
+  [
+   "7121",
+   "Green Valley Lake (San Bernardino)"
+  ],
+  [
+   "193",
+   "Greenhorn Reservoir (Siskiyou)"
+  ],
+  [
+   "27446",
+   "Greer Park Lake (Orange)"
+  ],
+  [
+   "7116",
+   "Gregory Lake (San Bernardino)"
+  ],
+  [
+   "16004",
+   "Grizzley Peak Lake East (Tuolumne)"
+  ],
+  [
+   "18591",
+   "Grizzly Lake (Madera)"
+  ],
+  [
+   "16564",
+   "Grouse Lake (Tuolumne)"
+  ],
+  [
+   "17467",
+   "Gull Lake (Mono)"
+  ],
+  [
+   "2507",
+   "Hagan Community Park Pond (Sacramento)"
+  ],
+  [
+   "2227",
+   "Halsey Forebay (Placer)"
+  ],
+  [
+   "500612",
+   "Hamilton Branch Creek (Lassen)"
+  ],
+  [
+   "500613",
+   "Hamilton Branch Creek (Plumas)"
+  ],
+  [
+   "1235",
+   "Hammerhorn Lake (Mendocino)"
+  ],
+  [
+   "7115",
+   "Hansen Dam Lake (Los Angeles)"
+  ],
+  [
+   "15752",
+   "Harding Lake (Lower Long Lake) (Mono)"
+  ],
+  [
+   "1926",
+   "Harry L Englebright Lake (Nevada, Yuba)"
+  ],
+  [
+   "6539",
+   "Hart Park Lake (Kern)"
+  ],
+  [
+   "19408",
+   "Harvey Lake (Fresno)"
+  ],
+  [
+   "500623",
+   "Hat Creek Middle (Shasta)"
+  ],
+  [
+   "500624",
+   "Hat Creek Upper (Shasta)"
+  ],
+  [
+   "27458",
+   "Hatchery Ponds (Siskiyou)"
+  ],
+  [
+   "500626",
+   "Hatchet Creek (Shasta)"
+  ],
+  [
+   "12264",
+   "Hawley lake (Sierra)"
+  ],
+  [
+   "11404",
+   "Heart Lake (Shasta)"
+  ],
+  [
+   "28288",
+   "Heather Farms Pond (Contra Costa)"
+  ],
+  [
+   "21531",
+   "Hedrick Pond (Redwood Lake) (Tulare)"
+  ],
+  [
+   "2593",
+   "Heenan Lake (Alpine)"
+  ],
+  [
+   "13681",
+   "Hellhole Reservoir (Placer)"
+  ],
+  [
+   "4899",
+   "Hensley Lake (Madera)"
+  ],
+  [
+   "500644",
+   "Herring Creek (Tuolumne)"
+  ],
+  [
+   "11345",
+   "Hidden Lake #1 (Lassen)"
+  ],
+  [
+   "11324",
+   "Hidden Lake #2 (Lassen)"
+  ],
+  [
+   "11323",
+   "Hidden Lake #3 (Lassen)"
+  ],
+  [
+   "11281",
+   "Hidden Lake #4 (Lassen)"
+  ],
+  [
+   "11256",
+   "Hidden Lake #5 (Lassen)"
+  ],
+  [
+   "19965",
+   "Hidden Lake, Florence (Fresno)"
+  ],
+  [
+   "28586",
+   "Hidden Valley Park Pond (Kings)"
+  ],
+  [
+   "28289",
+   "Hidden Valley Pond (Contra Costa)"
+  ],
+  [
+   "20873",
+   "Hobler Lake (Fresno)"
+  ],
+  [
+   "675",
+   "Holbrook Reservoir (Lassen)"
+  ],
+  [
+   "27435",
+   "Hollenbeck Park Lake (Los Angeles)"
+  ],
+  [
+   "19469",
+   "Hooper Lake (Fresno)"
+  ],
+  [
+   "28588",
+   "Horse Creek Dam Pond (Riverside)"
+  ],
+  [
+   "4368",
+   "Horseshoe Lake (Alameda)"
+  ],
+  [
+   "500692",
+   "Hot Creek (Mono)"
+  ],
+  [
+   "10773",
+   "Hourglass Lake (Lassen)"
+  ],
+  [
+   "1323",
+   "Howard Lake (Mendocino)"
+  ],
+  [
+   "28355",
+   "Howe Community Park Lake (Sacramento)"
+  ],
+  [
+   "10213",
+   "Hufford Lake (Shasta)"
+  ],
+  [
+   "21425",
+   "Hume Lake (Fresno)"
+  ],
+  [
+   "19904",
+   "Huntington Lake (Fresno)"
+  ],
+  [
+   "7520",
+   "Huntington Park Lake (Orange)"
+  ],
+  [
+   "16866",
+   "Hyatt Lake (Tuolumne)"
+  ],
+  [
+   "14386",
+   "Icehouse Reservoir (El Dorado)"
+  ],
+  [
+   "500709",
+   "Independence Creek (Inyo)"
+  ],
+  [
+   "2439",
+   "Indian Creek Reservoir (Alpine)"
+  ],
+  [
+   "7",
+   "Indian Tom Lake (Siskiyou)"
+  ],
+  [
+   "2055",
+   "Indian Valley Reservoir (Lake)"
+  ],
+  [
+   "689",
+   "Iron Canyon Reservoir (Shasta)"
+  ],
+  [
+   "17961",
+   "Isberg Lake Lower (Madera)"
+  ],
+  [
+   "171",
+   "Island Lake (Del Norte)"
+  ],
+  [
+   "20776",
+   "Island Lake (Fresno)"
+  ],
+  [
+   "12782",
+   "Island Lake Big (Nevada)"
+  ],
+  [
+   "12813",
+   "Island Lake Little (Nevada)"
+  ],
+  [
+   "19087",
+   "Italy Lake (Fresno)"
+  ],
+  [
+   "28581",
+   "IWA Wister Pond (Imperial)"
+  ],
+  [
+   "18370",
+   "Jackass Lake Lower (Madera)"
+  ],
+  [
+   "18377",
+   "Jackass Lake Middle (Madera)"
+  ],
+  [
+   "7053",
+   "Jackson Lake (Los Angeles)"
+  ],
+  [
+   "12435",
+   "Jackson Meadows Reservoir (Nevada, Sierra)"
+  ],
+  [
+   "500728",
+   "Jamison Creek (Plumas)"
+  ],
+  [
+   "27400",
+   "Jenkinson Lake (El Dorado)"
+  ],
+  [
+   "7180",
+   "Jenks Lake (San Bernardino)"
+  ],
+  [
+   "21447",
+   "Jennie Lake (Tulare)"
+  ],
+  [
+   "10711",
+   "Jewel Lake (Lassen)"
+  ],
+  [
+   "16426",
+   "Jewelry Lake (Tuolumne)"
+  ],
+  [
+   "4323",
+   "Joe Crane Lake (Madera)"
+  ],
+  [
+   "28305",
+   "John Anson Ford Park Lake (Los Angeles)"
+  ],
+  [
+   "162",
+   "Juanita Lake (Siskiyou)"
+  ],
+  [
+   "18492",
+   "Junction Lake (Madera)"
+  ],
+  [
+   "15559",
+   "Junction Reservoir (Mono)"
+  ],
+  [
+   "17431",
+   "June Lake (Mono)"
+  ],
+  [
+   "14035",
+   "Kalmia Lake (El Dorado)"
+  ],
+  [
+   "458",
+   "Kangaroo Lake (Siskiyou)"
+  ],
+  [
+   "28585",
+   "Kapusta Pond (Shasta)"
+  ],
+  [
+   "6120",
+   "Kaweah Reservoir (Tulare)"
+  ],
+  [
+   "92",
+   "Kelly Lake (Siskiyou)"
+  ],
+  [
+   "27436",
+   "Kenneth Hahn Lake (Los Angeles)"
+  ],
+  [
+   "500757",
+   "Kern River South Fork (Tulare)"
+  ],
+  [
+   "500758",
+   "Kern River, Section 0 (Kern)"
+  ],
+  [
+   "500759",
+   "Kern River, Section 1 (Kern)"
+  ],
+  [
+   "500760",
+   "Kern River, Section 2 (Kern)"
+  ],
+  [
+   "502014",
+   "Kern River, Section 3 (Kern)"
+  ],
+  [
+   "500761",
+   "Kern River, Section 4 (Kern)"
+  ],
+  [
+   "500762",
+   "Kern River, Section 5 (Kern, Tulare)"
+  ],
+  [
+   "500763",
+   "Kern River, Section 6 (Tulare)"
+  ],
+  [
+   "500765",
+   "Keswick Canal (Shasta)"
+  ],
+  [
+   "930",
+   "Kilarc Reservoir (Shasta)"
+  ],
+  [
+   "500770",
+   "Kings River, Below Pine Flat Dam (Fresno)"
+  ],
+  [
+   "501721",
+   "Kings River, Upper (Fresno)"
+  ],
+  [
+   "15006",
+   "Kinney Reservoir (Alpine)"
+  ],
+  [
+   "14537",
+   "Kirkwood Lake (El Dorado)"
+  ],
+  [
+   "15553",
+   "Kirmen Lake (Mono)"
+  ],
+  [
+   "702240",
+   "Kiwanis Fish Derby Pond (Yuba)"
+  ],
+  [
+   "7410",
+   "La Mirada Lake (Los Angeles)"
+  ],
+  [
+   "3982",
+   "Lafayette Reservoir (Contra Costa)"
+  ],
+  [
+   "3023",
+   "Lagoon Valley (Solano)"
+  ],
+  [
+   "7406",
+   "Laguna Lake (Orange)"
+  ],
+  [
+   "3868",
+   "Lagunitas Lake (Marin)"
+  ],
+  [
+   "1116",
+   "Lake Almanor (Plumas)"
+  ],
+  [
+   "15216",
+   "Lake Alpine (Alpine)"
+  ],
+  [
+   "3079",
+   "Lake Amador (Amador)"
+  ],
+  [
+   "28603",
+   "Lake Benoist (Sonoma)"
+  ],
+  [
+   "2455",
+   "Lake Berryessa (Napa)"
+  ],
+  [
+   "3458",
+   "Lake Chabot (Solano)"
+  ],
+  [
+   "12078",
+   "Lake Davis (Plumas)"
+  ],
+  [
+   "4320",
+   "Lake Del Valle (Alameda)"
+  ],
+  [
+   "4425",
+   "Lake Elizabeth (Alameda)"
+  ],
+  [
+   "7525",
+   "Lake Elsinore (Riverside)"
+  ],
+  [
+   "27460",
+   "Lake Emily (Mendocino)"
+  ],
+  [
+   "7453",
+   "Lake Fulmor (Riverside)"
+  ],
+  [
+   "7515",
+   "Lake Hemet (Riverside)"
+  ],
+  [
+   "2801",
+   "Lake Hennessey (Napa)"
+  ],
+  [
+   "3508",
+   "Lake Herman (Solano)"
+  ],
+  [
+   "21584",
+   "Lake Isabella (Kern)"
+  ],
+  [
+   "7855",
+   "Lake Jennings (San Diego)"
+  ],
+  [
+   "7027",
+   "Lake Los Carneros (Santa Barbara)"
+  ],
+  [
+   "1954",
+   "Lake Mendocino (Mendocino)"
+  ],
+  [
+   "7844",
+   "Lake Miramar (San Diego)"
+  ],
+  [
+   "7887",
+   "Lake Murray (San Diego)"
+  ],
+  [
+   "12438",
+   "Lake of the Woods (Sierra)"
+  ],
+  [
+   "28297",
+   "Lake Refugio (Contra Costa)"
+  ],
+  [
+   "20257",
+   "Lake Sabrina (Inyo)"
+  ],
+  [
+   "6342",
+   "Lake San Antonio (Monterey)"
+  ],
+  [
+   "298",
+   "Lake Shastina (Siskiyou)"
+  ],
+  [
+   "7230",
+   "Lake Sherwood (Ventura)"
+  ],
+  [
+   "28602",
+   "Lake Solano Park Fishing Pond (Solano)"
+  ],
+  [
+   "13165",
+   "Lake Sterling (Nevada)"
+  ],
+  [
+   "3021",
+   "Lake Tabeaud (Amador)"
+  ],
+  [
+   "26526",
+   "Lake Tahoe (El Dorado, Placer)"
+  ],
+  [
+   "13421",
+   "Lake Valley Reservoir (Placer)"
+  ],
+  [
+   "7714",
+   "Lake Wohlford (San Diego)"
+  ],
+  [
+   "4413",
+   "Lakeshore Park Pond (Alameda)"
+  ],
+  [
+   "26693",
+   "Lane Lake (Mono)"
+  ],
+  [
+   "27428",
+   "Lassen Pines Pond (Shasta)"
+  ],
+  [
+   "17780",
+   "Laura Lake (Madera)"
+  ],
+  [
+   "18171",
+   "Laurel Lake #1 (Mono)"
+  ],
+  [
+   "18178",
+   "Laurel Lake #2 (Mono)"
+  ],
+  [
+   "15628",
+   "Leavitt Lake (Mono)"
+  ],
+  [
+   "500822",
+   "Lee Vining Creek (Mono)"
+  ],
+  [
+   "500823",
+   "Lee Vining Creek South Fork (Mono)"
+  ],
+  [
+   "7367",
+   "Legg Lakes (Los Angeles)"
+  ],
+  [
+   "28527",
+   "Lely Aquatic Park Pond (Glenn)"
+  ],
+  [
+   "1922",
+   "Letts Lake (Colusa)"
+  ],
+  [
+   "500827",
+   "Lewis Creek (Madera)"
+  ],
+  [
+   "859",
+   "Lewiston Lake (Trinity)"
+  ],
+  [
+   "28572",
+   "Libby Water (Calaveras)"
+  ],
+  [
+   "18221",
+   "Lillian Lake (Madera)"
+  ],
+  [
+   "8004",
+   "Lily Lake (Modoc)"
+  ],
+  [
+   "27437",
+   "Lincoln Park Lake (Los Angeles)"
+  ],
+  [
+   "27447",
+   "Lindo Lake (San Diego)"
+  ],
+  [
+   "12671",
+   "Lindsey Lake Lower (Nevada)"
+  ],
+  [
+   "12654",
+   "Lindsey Lake Upper (Nevada)"
+  ],
+  [
+   "12183",
+   "Little Grass Valley Reservoir (Plumas)"
+  ],
+  [
+   "7498",
+   "Little Lake (Riverside)"
+  ],
+  [
+   "501622",
+   "Little Truckee River Hwy 89 (Sierra)"
+  ],
+  [
+   "502239",
+   "Little Truckee River, Perazzo Meadows (Sierra)"
+  ],
+  [
+   "17377",
+   "Little Walker Lake (Mono)"
+  ],
+  [
+   "500850",
+   "Little Walker River (Mono)"
+  ],
+  [
+   "13500",
+   "Loch Leven Lakes (lower) (Placer)"
+  ],
+  [
+   "13534",
+   "Loch Leven Lakes (upper) (Placer)"
+  ],
+  [
+   "4913",
+   "Loch Lomond (Santa Cruz)"
+  ],
+  [
+   "500860",
+   "Lone Pine Creek (Inyo)"
+  ],
+  [
+   "21464",
+   "Lone Pine Lake (Inyo)"
+  ],
+  [
+   "58",
+   "Lonesome Lake (Siskiyou)"
+  ],
+  [
+   "11151",
+   "Long Lake (Lassen)"
+  ],
+  [
+   "27396",
+   "Long Lake (Tehama)"
+  ],
+  [
+   "12795",
+   "Long Lake, Grouse Ridge (Nevada)"
+  ],
+  [
+   "26567",
+   "Long Lake, Highway 44 (Lassen)"
+  ],
+  [
+   "13750",
+   "Loon Lake (El Dorado)"
+  ],
+  [
+   "6664",
+   "Lopez Lake (San Luis Obispo)"
+  ],
+  [
+   "5284",
+   "Los Banos Reservoir (Merced)"
+  ],
+  [
+   "27407",
+   "Los Vaqueros Reservoir (Contra Costa)"
+  ],
+  [
+   "13753",
+   "Lost Lake (El Dorado)"
+  ],
+  [
+   "15404",
+   "Lost Lake (Alpine)"
+  ],
+  [
+   "14635",
+   "Lost Lakes (Lower) (Alpine)"
+  ],
+  [
+   "14648",
+   "Lost Lakes (Upper) (Alpine)"
+  ],
+  [
+   "189",
+   "Lower Bear Lake (Siskiyou)"
+  ],
+  [
+   "12098",
+   "Lower Bucks Lake (Plumas)"
+  ],
+  [
+   "13212",
+   "Lower Lola Montez Lake (Nevada)"
+  ],
+  [
+   "7921",
+   "Lower Otay Lake (San Diego)"
+  ],
+  [
+   "28298",
+   "Lumsden Pond (El Dorado)"
+  ],
+  [
+   "17168",
+   "Lundy Lake (Mono)"
+  ],
+  [
+   "500891",
+   "Lyons Canal (Columbia Ditch) (Tuolumne)"
+  ],
+  [
+   "27404",
+   "Lyons Lake (Nevada)"
+  ],
+  [
+   "16955",
+   "Lyons Reservoir (Tuolumne)"
+  ],
+  [
+   "500894",
+   "Lytle Creek Middle Fork (San Bernardino)"
+  ],
+  [
+   "500895",
+   "Lytle Creek North Fork (San Bernardino)"
+  ],
+  [
+   "7351",
+   "MacArthur Park Lake (Los Angeles)"
+  ],
+  [
+   "10217",
+   "Magee Lake (Shasta)"
+  ],
+  [
+   "27438",
+   "Magic Johnson Lake (Los Angeles)"
+  ],
+  [
+   "18076",
+   "Mamie Lake (Mono)"
+  ],
+  [
+   "500902",
+   "Mammoth Creek (Mono)"
+  ],
+  [
+   "18988",
+   "Mammoth Pool Lake (Fresno, Madera)"
+  ],
+  [
+   "310",
+   "Man Eaten Lake (Siskiyou)"
+  ],
+  [
+   "19955",
+   "Manzanita Lake (Madera)"
+  ],
+  [
+   "500910",
+   "Markleeville Creek (Alpine)"
+  ],
+  [
+   "13318",
+   "Martis Creek Reservoir (Nevada, Placer)"
+  ],
+  [
+   "18091",
+   "Mary Lake (Mono)"
+  ],
+  [
+   "2753",
+   "Mather Lake (Sacramento)"
+  ],
+  [
+   "18086",
+   "McCleod Lake (Mono)"
+  ],
+  [
+   "602",
+   "McCloud Reservoir (Shasta)"
+  ],
+  [
+   "501874",
+   "McCloud River, Fowlers, Lower Falls (Siskiyou)"
+  ],
+  [
+   "500924",
+   "McCloud River, Lakin Dam (Siskiyou)"
+  ],
+  [
+   "4245",
+   "McClure Reservoir (Mariposa)"
+  ],
+  [
+   "10977",
+   "McCoy Flat Reservoir (Lassen)"
+  ],
+  [
+   "997",
+   "McCumber Reservoir (Shasta)"
+  ],
+  [
+   "500930",
+   "McGee Creek (Mono)"
+  ],
+  [
+   "4426",
+   "McSwain Reservoir (Mariposa)"
+  ],
+  [
+   "12636",
+   "Meadow Lake (Nevada)"
+  ],
+  [
+   "14808",
+   "Meadow Lake (Alpine)"
+  ],
+  [
+   "28525",
+   "Meadow Vista Park Pond (Placer)"
+  ],
+  [
+   "8879",
+   "Medicine Lake (Siskiyou)"
+  ],
+  [
+   "8878",
+   "Medicine Lake Little (Siskiyou)"
+  ],
+  [
+   "4169",
+   "Merced Lake North (San Francisco)"
+  ],
+  [
+   "4171",
+   "Merced Lake South (San Francisco)"
+  ],
+  [
+   "500942",
+   "Merced River, Section I (Merced)"
+  ],
+  [
+   "500943",
+   "Merced River, Section ll (Mariposa)"
+  ],
+  [
+   "1817",
+   "Mile Pond (Butte)"
+  ],
+  [
+   "27448",
+   "Mile Square Park Lake (Orange)"
+  ],
+  [
+   "12862",
+   "Milk Lake (Nevada)"
+  ],
+  [
+   "500950",
+   "Mill Creek (Mono)"
+  ],
+  [
+   "27461",
+   "Mill Creek Lake (Mendocino)"
+  ],
+  [
+   "617",
+   "Mill Creek Lake Lower (Humboldt)"
+  ],
+  [
+   "500959",
+   "Miller Canyon Creek (San Bernardino)"
+  ],
+  [
+   "6540",
+   "Ming Lake (Kern)"
+  ],
+  [
+   "18714",
+   "Minnie Lake (Fresno)"
+  ],
+  [
+   "20282",
+   "Mirror Lake (Fresno)"
+  ],
+  [
+   "500968",
+   "Moccasin Creek (Tuolumne)"
+  ],
+  [
+   "4250",
+   "Modesto Reservoir (Stanislaus)"
+  ],
+  [
+   "28530",
+   "Modesto VFW Park Pond (Stanislaus)"
+  ],
+  [
+   "6967",
+   "Mojave Narrows Regional Park Lake (San Bernardino)"
+  ],
+  [
+   "500978",
+   "Molybdenite Creek (Mono)"
+  ],
+  [
+   "500979",
+   "Mono Creek (Fresno)"
+  ],
+  [
+   "500984",
+   "Montgomery Creek (Shasta)"
+  ],
+  [
+   "18183",
+   "Monument Lake (Madera)"
+  ],
+  [
+   "28597",
+   "Mooney Grove Park Pond (Tulare)"
+  ],
+  [
+   "7914",
+   "Morena Reservoir (San Diego)"
+  ],
+  [
+   "15155",
+   "Mosquito Lake, Lower (Alpine)"
+  ],
+  [
+   "15158",
+   "Mosquito Lake, Upper (Alpine)"
+  ],
+  [
+   "28536",
+   "Mount Whitney Hatchery Display Pond (Inyo)"
+  ],
+  [
+   "1134",
+   "Mountain Meadows Reservoir (Lassen)"
+  ],
+  [
+   "28573",
+   "Moura Pond (Mendocino)"
+  ],
+  [
+   "20073",
+   "Muriel Lake (Fresno)"
+  ],
+  [
+   "28303",
+   "Murry Park Pond (Tulare)"
+  ],
+  [
+   "199",
+   "Muslatt Lake (Del Norte)"
+  ],
+  [
+   "20729",
+   "Mystery Lake (Fresno)"
+  ],
+  [
+   "501820",
+   "Nacimiento River, Upper (Monterey)"
+  ],
+  [
+   "501015",
+   "Nelder Creek (Madera)"
+  ],
+  [
+   "652",
+   "Nelson Corral Lake (Lassen)"
+  ],
+  [
+   "20969",
+   "Nelson Lake Lower (Fresno)"
+  ],
+  [
+   "26882",
+   "New Melones Reservoir (Calaveras, Tuolumne)"
+  ],
+  [
+   "501024",
+   "Nobe Young Creek (Tulare)"
+  ],
+  [
+   "1038",
+   "Nora Lake (Shasta)"
+  ],
+  [
+   "18376",
+   "Norris Lake (Madera)"
+  ],
+  [
+   "10374",
+   "North Battle Creek Reservoir (Shasta)"
+  ],
+  [
+   "20117",
+   "North Lake (Inyo)"
+  ],
+  [
+   "28595",
+   "North Natomas Regional Park Pond (Sacramento)"
+  ],
+  [
+   "27397",
+   "North Yolla Bolly Lake (Tehama)"
+  ],
+  [
+   "13987",
+   "Number 3 Lake (El Dorado)"
+  ],
+  [
+   "27414",
+   "Oak Grove Park Lake (San Joaquin)"
+  ],
+  [
+   "17213",
+   "Odell Lake (Mono)"
+  ],
+  [
+   "27408",
+   "Okizu Camp Ponds (Butte)"
+  ],
+  [
+   "314",
+   "Oogaromtock Lake (Siskiyou)"
+  ],
+  [
+   "19253",
+   "Orchid Lake (Fresno)"
+  ],
+  [
+   "26575",
+   "Oroville Lake (Butte)"
+  ],
+  [
+   "28605",
+   "Oroville Wildlife Area Finger Pond A (Butte)"
+  ],
+  [
+   "28606",
+   "Oroville Wildlife Area Finger Pond C (Butte)"
+  ],
+  [
+   "219",
+   "Orr Lake (Siskiyou)"
+  ],
+  [
+   "501051",
+   "Owens River, below Tinnemaha (Inyo)"
+  ],
+  [
+   "501053",
+   "Owens River, Section 2 (Inyo)"
+  ],
+  [
+   "501054",
+   "Owens River, Section 3 (Mono)"
+  ],
+  [
+   "12343",
+   "Packer Lake (Sierra)"
+  ],
+  [
+   "20116",
+   "Paine Lake (Fresno)"
+  ],
+  [
+   "27409",
+   "Paradise Pond (Butte)"
+  ],
+  [
+   "1382",
+   "Paradise Reservoir (Butte)"
+  ],
+  [
+   "3124",
+   "Pardee Reservoir (Amador, Calaveras)"
+  ],
+  [
+   "9269",
+   "Patterson Lake (Modoc)"
+  ],
+  [
+   "27439",
+   "Peck Road Park Lake (Los Angeles)"
+  ],
+  [
+   "501070",
+   "Peppermint Creek (Tulare)"
+  ],
+  [
+   "501071",
+   "Peppermint Creek, Lower (Tulare)"
+  ],
+  [
+   "501072",
+   "Peppermint Creek, Upper (Tulare)"
+  ],
+  [
+   "7415",
+   "Perris Lake (Riverside)"
+  ],
+  [
+   "11851",
+   "Philbrook Reservoir (Butte)"
+  ],
+  [
+   "1787",
+   "Pillsbury Reservoir (Lake)"
+  ],
+  [
+   "9337",
+   "Pine Creek Basin Lake #1 (Modoc)"
+  ],
+  [
+   "9328",
+   "Pine Creek Basin Lake #2 (Modoc)"
+  ],
+  [
+   "397",
+   "Pine Creek Reservoir (Modoc)"
+  ],
+  [
+   "21343",
+   "Pine Flat Reservoir (Fresno)"
+  ],
+  [
+   "15944",
+   "Pinecrest Lake (Tuolumne)"
+  ],
+  [
+   "5321",
+   "Pinto Lake (Santa Cruz)"
+  ],
+  [
+   "501096",
+   "Pit River South Fork (Modoc)"
+  ],
+  [
+   "16441",
+   "Piute Lake (Tuolumne)"
+  ],
+  [
+   "1522",
+   "Plaskett Meadows Pond (Glenn)"
+  ],
+  [
+   "28578",
+   "Plaza Park Pond (Tulare)"
+  ],
+  [
+   "4507",
+   "Pleasant Valley Reservoir (Inyo)"
+  ],
+  [
+   "501103",
+   "Plum Creek (Tehama)"
+  ],
+  [
+   "703123",
+   "Plumas-Sierra County Fair Temporary Pond (Plumas)"
+  ],
+  [
+   "19303",
+   "Portal Forebay (Fresno)"
+  ],
+  [
+   "11237",
+   "Posey Lake (Lassen)"
+  ],
+  [
+   "501111",
+   "Powerhouse Stream (Tuolumne)"
+  ],
+  [
+   "27449",
+   "Prado Park Lake (San Bernardino)"
+  ],
+  [
+   "12920",
+   "Prosser Reservoir (Nevada)"
+  ],
+  [
+   "19310",
+   "Pryor Lake (Fresno)"
+  ],
+  [
+   "7306",
+   "Puddingstone Lake (Los Angeles)"
+  ],
+  [
+   "18344",
+   "Purple Lake (Fresno)"
+  ],
+  [
+   "6918",
+   "Pyramid Lake (Los Angeles)"
+  ],
+  [
+   "20762",
+   "Rae Lake (Fresno)"
+  ],
+  [
+   "27410",
+   "Railroad Days Pool (Plumas)"
+  ],
+  [
+   "18186",
+   "Rainbow Lake (Madera)"
+  ],
+  [
+   "9470",
+   "Rainbow Pond (Modoc)"
+  ],
+  [
+   "27450",
+   "Ralph Clark Regional Park Lake (Orange)"
+  ],
+  [
+   "2848",
+   "Ralphine Lake (Sonoma)"
+  ],
+  [
+   "501128",
+   "Rancheria Creek (Fresno)"
+  ],
+  [
+   "7379",
+   "Rancho Jurupa Park Pond (Riverside)"
+  ],
+  [
+   "3028",
+   "Rancho Seco Lake (Sacramento)"
+  ],
+  [
+   "27440",
+   "Rancho Simi Park Lake (Ventura)"
+  ],
+  [
+   "131",
+   "Raspberry Lake (Siskiyou)"
+  ],
+  [
+   "14778",
+   "Raymond Lake (Alpine)"
+  ],
+  [
+   "14544",
+   "Red Lake (Alpine)"
+  ],
+  [
+   "17153",
+   "Red Lake (Mono)"
+  ],
+  [
+   "20425",
+   "Red Lake (Fresno)"
+  ],
+  [
+   "21272",
+   "Red Lake (Inyo)"
+  ],
+  [
+   "20701",
+   "Redinger Lake (Fresno, Madera)"
+  ],
+  [
+   "17992",
+   "Reds Lake (Madera)"
+  ],
+  [
+   "28292",
+   "Reseda Park Lake (Los Angeles)"
+  ],
+  [
+   "8789",
+   "Reservoir \"C\" (Modoc)"
+  ],
+  [
+   "26531",
+   "Reservoir \"F\" (Modoc)"
+  ],
+  [
+   "501146",
+   "Reyes Creek (Ventura)"
+  ],
+  [
+   "10823",
+   "Rim Lake (Lassen)"
+  ],
+  [
+   "1000000",
+   "Rio Vista Derby Pond (Solano)"
+  ],
+  [
+   "27406",
+   "Rios Pond (Calaveras)"
+  ],
+  [
+   "703124",
+   "River Bend Elementary School Derby Temporary Pond (Yuba)"
+  ],
+  [
+   "27466",
+   "River Walk Lake (Kern)"
+  ],
+  [
+   "501150",
+   "Robinson Creek (Mono)"
+  ],
+  [
+   "501151",
+   "Rock Creek (Madera)"
+  ],
+  [
+   "18767",
+   "Rock Creek Lake (Inyo)"
+  ],
+  [
+   "501154",
+   "Rock Creek, Section 1 (Mono)"
+  ],
+  [
+   "501155",
+   "Rock Creek, Section 2 (Mono)"
+  ],
+  [
+   "15265",
+   "Rock Lake (Alpine)"
+  ],
+  [
+   "12569",
+   "Rock Lake Lower (Nevada)"
+  ],
+  [
+   "12561",
+   "Rock Lake Upper (Nevada)"
+  ],
+  [
+   "13780",
+   "Rockbound Lake (El Dorado)"
+  ],
+  [
+   "17887",
+   "Rockbound Lake (Madera)"
+  ],
+  [
+   "20326",
+   "Rocky Bottom Lake (Inyo)"
+  ],
+  [
+   "2063",
+   "Rollins Reservoir (Nevada, Placer)"
+  ],
+  [
+   "15601",
+   "Roosevelt Lake (Mono)"
+  ],
+  [
+   "17843",
+   "Rosalie Lake (Madera)"
+  ],
+  [
+   "16695",
+   "Rosasco Lake (Tuolumne)"
+  ],
+  [
+   "27454",
+   "Round Corral Reservoir (Lassen)"
+  ],
+  [
+   "14469",
+   "Round Lake (Alpine, El Dorado)"
+  ],
+  [
+   "14589",
+   "Round Top Lake (Alpine)"
+  ],
+  [
+   "11748",
+   "Round Valley Reservoir (Plumas)"
+  ],
+  [
+   "503128",
+   "Rowdy Creek (downstream of Rowdy Creek Rd Crossing) (Del Norte)"
+  ],
+  [
+   "13831",
+   "Rubicon Reservoir (El Dorado)"
+  ],
+  [
+   "17709",
+   "Ruby Lake (Madera)"
+  ],
+  [
+   "501185",
+   "Rush Creek (Mono)"
+  ],
+  [
+   "501705",
+   "Russian River, Upper East Branch (Mendocino)"
+  ],
+  [
+   "501627",
+   "Russian River, West Branch (Mendocino)"
+  ],
+  [
+   "1062",
+   "Ruth Reservoir (Trinity)"
+  ],
+  [
+   "501199",
+   "Sacramento River (Shasta)"
+  ],
+  [
+   "501200",
+   "Sacramento River (Siskiyou)"
+  ],
+  [
+   "501203",
+   "Sacramento River South Fork (Siskiyou)"
+  ],
+  [
+   "501205",
+   "Saddlebag Creek (Lee Vining Creek) (Mono)"
+  ],
+  [
+   "17271",
+   "Saddlebag Lake (Mono)"
+  ],
+  [
+   "20871",
+   "Saddlerock Lake (Inyo)"
+  ],
+  [
+   "12326",
+   "Salmon Lake, Lower (Sierra)"
+  ],
+  [
+   "12309",
+   "Salmon Lake, Upper (Sierra)"
+  ],
+  [
+   "502250",
+   "Salsipuedes Creek (Monterey)"
+  ],
+  [
+   "501230",
+   "San Joaquin River, below Friant Dam (Fresno, Madera)"
+  ],
+  [
+   "501228",
+   "San Joaquin River, Middle Fork (Madera)"
+  ],
+  [
+   "501229",
+   "San Joaquin River, South Fork (Fresno)"
+  ],
+  [
+   "3884",
+   "San Pablo Reservoir (Contra Costa)"
+  ],
+  [
+   "7841",
+   "San Vicente Reservoir (San Diego)"
+  ],
+  [
+   "27415",
+   "Sandy Wool Lake (Santa Clara)"
+  ],
+  [
+   "109",
+   "Sanger Lake (Del Norte)"
+  ],
+  [
+   "501243",
+   "Santa Ana River (San Bernardino)"
+  ],
+  [
+   "501244",
+   "Santa Ana River South Fork (San Bernardino)"
+  ],
+  [
+   "27441",
+   "Santa Fe Reservoir (Los Angeles)"
+  ],
+  [
+   "6595",
+   "Santa Margarita Lake (San Luis Obispo)"
+  ],
+  [
+   "12358",
+   "Sardine Lake Lower (Sierra)"
+  ],
+  [
+   "12360",
+   "Sardine Lake Upper (Sierra)"
+  ],
+  [
+   "12521",
+   "Sawmill Lake (Nevada)"
+  ],
+  [
+   "21371",
+   "Sawmill Lake (Inyo)"
+  ],
+  [
+   "27416",
+   "Sawmill Pond (El Dorado)"
+  ],
+  [
+   "12351",
+   "Saxonia Lake (Sierra)"
+  ],
+  [
+   "2958",
+   "Schaads Reservoir (Calaveras)"
+  ],
+  [
+   "18392",
+   "Scoop Lake (Fresno)"
+  ],
+  [
+   "1946",
+   "Scotts Flat Reservoir (Nevada)"
+  ],
+  [
+   "14456",
+   "Scotts Lake (Alpine)"
+  ],
+  [
+   "28296",
+   "Scottsdale Pond (Marin)"
+  ],
+  [
+   "7236",
+   "Seccombe Park Lake (San Bernardino)"
+  ],
+  [
+   "15588",
+   "Secret Lake (Mono)"
+  ],
+  [
+   "18816",
+   "Secret Lake (Inyo)"
+  ],
+  [
+   "18640",
+   "Sedge Lake, Margaret (Fresno)"
+  ],
+  [
+   "28598",
+   "Sequoia Park Pond (Humboldt)"
+  ],
+  [
+   "27417",
+   "Shadow Cliff Lake (Alameda)"
+  ],
+  [
+   "17809",
+   "Shadow Lake (Madera)"
+  ],
+  [
+   "703126",
+   "Shasta County Fairgrounds Sportsman Pond (Shasta)"
+  ],
+  [
+   "784",
+   "Shasta Lake (Shasta)"
+  ],
+  [
+   "20780",
+   "Shaver Lake (Fresno)"
+  ],
+  [
+   "18860",
+   "Shelf Lake (Fresno)"
+  ],
+  [
+   "501291",
+   "Shepherd Creek (Inyo)"
+  ],
+  [
+   "501293",
+   "Sherwin Creek (Mono)"
+  ],
+  [
+   "10951",
+   "Shotoverin Lake (Lassen)"
+  ],
+  [
+   "14485",
+   "Shower Lake (El Dorado)"
+  ],
+  [
+   "15094",
+   "Shriner Lake (Amador)"
+  ],
+  [
+   "501302",
+   "Silver Creek (Alpine)"
+  ],
+  [
+   "10784",
+   "Silver Lake (Lassen)"
+  ],
+  [
+   "14582",
+   "Silver Lake (Amador)"
+  ],
+  [
+   "17432",
+   "Silver Lake (Mono)"
+  ],
+  [
+   "7084",
+   "Silverwood Lake (San Bernardino)"
+  ],
+  [
+   "28592",
+   "Siskiyou County Fairgrounds Pond (Siskiyou)"
+  ],
+  [
+   "494",
+   "Siskiyou Lake (Siskiyou)"
+  ],
+  [
+   "7564",
+   "Skinner Lake (Riverside)"
+  ],
+  [
+   "12347",
+   "Sly Creek Reservoir (Butte, Plumas, Yuba)"
+  ],
+  [
+   "643",
+   "Smith Flat Reservoir (Lassen)"
+  ],
+  [
+   "12187",
+   "Smith Lake (Plumas)"
+  ],
+  [
+   "501321",
+   "Smithneck Creek (Sierra)"
+  ],
+  [
+   "12293",
+   "Snag Lake (Sierra)"
+  ],
+  [
+   "9332",
+   "Snake Lake (Modoc)"
+  ],
+  [
+   "12030",
+   "Snake Lake (Plumas)"
+  ],
+  [
+   "18034",
+   "Sotcher Lake (Madera)"
+  ],
+  [
+   "20572",
+   "South Lake (Inyo)"
+  ],
+  [
+   "20735",
+   "South Lake (Fresno)"
+  ],
+  [
+   "28294",
+   "Southside Park Pond (Sacramento)"
+  ],
+  [
+   "501333",
+   "Spanish Creek (Plumas)"
+  ],
+  [
+   "13198",
+   "Spaulding Reservoir (Nevada)"
+  ],
+  [
+   "501110",
+   "Spear Creek (aka Poso Creek) (Tulare)"
+  ],
+  [
+   "12227",
+   "Spencer Lakes, Upper (Sierra)"
+  ],
+  [
+   "21600",
+   "Spicer Meadows Reservoir (Tuolumne, Alpine)"
+  ],
+  [
+   "19044",
+   "Spire Lake (Inyo)"
+  ],
+  [
+   "19059",
+   "Split Lake (Inyo)"
+  ],
+  [
+   "11885",
+   "Spring Valley Lake (Plumas)"
+  ],
+  [
+   "28307",
+   "Spring Valley Pond (Santa Clara)"
+  ],
+  [
+   "27395",
+   "Square Lake (Tehama)"
+  ],
+  [
+   "501351",
+   "Squaw Creek (Siskiyou)"
+  ],
+  [
+   "12444",
+   "Stampede Reservoir (Sierra)"
+  ],
+  [
+   "18475",
+   "Stanford Lake (Mono)"
+  ],
+  [
+   "501359",
+   "Stanislaus River Clarks Fork (Alpine, Tuolumne)"
+  ],
+  [
+   "501360",
+   "Stanislaus River Middle Fork (Tuolumne)"
+  ],
+  [
+   "501361",
+   "Stanislaus River North Fork (Calaveras, Tuolumne)"
+  ],
+  [
+   "501362",
+   "Stanislaus River South Fork (Tuolumne)"
+  ],
+  [
+   "11513",
+   "Star Lake (Plumas)"
+  ],
+  [
+   "19605",
+   "Star Lake (Fresno)"
+  ],
+  [
+   "18408",
+   "Star Lake, Lower (Madera)"
+  ],
+  [
+   "17903",
+   "Starkweather Lake (Madera)"
+  ],
+  [
+   "703066",
+   "Steehead Festival Children's temporary pond (Sonoma)"
+  ],
+  [
+   "19419",
+   "Steelhead Lake (Fresno)"
+  ],
+  [
+   "17219",
+   "Steelhead Lake, Mill Creek (Mono)"
+  ],
+  [
+   "501379",
+   "Stony Creek (Tulare)"
+  ],
+  [
+   "8956",
+   "Stough Reservoir (Modoc)"
+  ],
+  [
+   "501383",
+   "Strawberry Creek (Riverside)"
+  ],
+  [
+   "20336",
+   "Strawberry Lake (Fresno)"
+  ],
+  [
+   "14044",
+   "Stumpy Meadows Reservoir (El Dorado)"
+  ],
+  [
+   "6285",
+   "Success Reservoir (Tulare)"
+  ],
+  [
+   "26875",
+   "Sugar Pine Reservoir (Placer)"
+  ],
+  [
+   "7605",
+   "Sulphur Creek Reservoir (Orange)"
+  ],
+  [
+   "20330",
+   "Summit Lake (Fresno)"
+  ],
+  [
+   "20841",
+   "Summit Lake (Inyo)"
+  ],
+  [
+   "7874",
+   "Sunbeam Lake (Imperial)"
+  ],
+  [
+   "11337",
+   "Sundae Lake (Lassen)"
+  ],
+  [
+   "501402",
+   "Susan River Lower (Lassen)"
+  ],
+  [
+   "501403",
+   "Susan River Middle (Lassen)"
+  ],
+  [
+   "501404",
+   "Susan River Upper (Lassen)"
+  ],
+  [
+   "20743",
+   "Swede Lake (Fresno)"
+  ],
+  [
+   "28570",
+   "Sycamore Island Pond (Madera)"
+  ],
+  [
+   "501411",
+   "Symmes Creek (Inyo)"
+  ],
+  [
+   "501414",
+   "Taboose Creek (Inyo)"
+  ],
+  [
+   "501416",
+   "Tamarack Creek (Fresno)"
+  ],
+  [
+   "501426",
+   "Taylor Creek (El Dorado)"
+  ],
+  [
+   "4018",
+   "Temescal Lake (Alameda)"
+  ],
+  [
+   "501431",
+   "Tenmile Creek, Upper (Fresno)"
+  ],
+  [
+   "1743",
+   "Thermalito Afterbay (Butte)"
+  ],
+  [
+   "1721",
+   "Thermalito Forebay (Butte)"
+  ],
+  [
+   "28531",
+   "Thomas Ranch Pond (Tuolumne)"
+  ],
+  [
+   "12041",
+   "Three Lakes, Middle (Plumas)"
+  ],
+  [
+   "12043",
+   "Three Lakes, Upper (Plumas)"
+  ],
+  [
+   "15287",
+   "Three Quarter Lake (Alpine)"
+  ],
+  [
+   "501442",
+   "Tinnemaha Creek (Inyo)"
+  ],
+  [
+   "17336",
+   "Tioga Lake (Mono)"
+  ],
+  [
+   "20656",
+   "Tocher Lake (Fresno)"
+  ],
+  [
+   "12556",
+   "Tollhouse Lake (Nevada)"
+  ],
+  [
+   "19302",
+   "Tooth Lake (Fresno)"
+  ],
+  [
+   "2532",
+   "Topaz Lake (Mono)"
+  ],
+  [
+   "17226",
+   "Towser Lake (Mono)"
+  ],
+  [
+   "501455",
+   "Trabuco Creek (Orange)"
+  ],
+  [
+   "11003",
+   "Trail Lake (Lassen)"
+  ],
+  [
+   "10472",
+   "Triangle Lake (Lassen)"
+  ],
+  [
+   "7408",
+   "Tri-city Lake (Orange)"
+  ],
+  [
+   "669",
+   "Trinity Lake (Clair Engle Lake) (Trinity)"
+  ],
+  [
+   "501743",
+   "Trinity River East Fork (Trinity)"
+  ],
+  [
+   "501467",
+   "Trinity River Stuart Fork (Trinity)"
+  ],
+  [
+   "501468",
+   "Trinity River, above Clair Engle Lake (Trinity)"
+  ],
+  [
+   "207",
+   "Trout Lake (Siskiyou)"
+  ],
+  [
+   "501470",
+   "Truckee River (Placer)"
+  ],
+  [
+   "17133",
+   "Trumbull Lake (Mono)"
+  ],
+  [
+   "27465",
+   "Truxtun Lake (Kern)"
+  ],
+  [
+   "702029",
+   "Tryon Park Pool (Calaveras)"
+  ],
+  [
+   "501474",
+   "Tule River Middle Fork (Tulare)"
+  ],
+  [
+   "501475",
+   "Tule River North Fork, Middle Fork #1 (Tulare)"
+  ],
+  [
+   "501476",
+   "Tule River South Fork, Middle Fork #2 (Tulare)"
+  ],
+  [
+   "501477",
+   "Tule River South Fork, Middle Fork #3 (Tulare)"
+  ],
+  [
+   "3910",
+   "Tulloch Lake (Calaveras, Tuolumne)"
+  ],
+  [
+   "28329",
+   "Tuolumne County Fair Pool (Tuolumne)"
+  ],
+  [
+   "501481",
+   "Tuolumne River Middle Fork (Tuolumne)"
+  ],
+  [
+   "501482",
+   "Tuolumne River North Fork (Tuolumne)"
+  ],
+  [
+   "501483",
+   "Tuolumne River South Fork (Tuolumne)"
+  ],
+  [
+   "4321",
+   "Turlock Reservoir (Stanislaus)"
+  ],
+  [
+   "10620",
+   "Turnaround Lake (Lassen)"
+  ],
+  [
+   "501487",
+   "Tuttle Creek (Inyo)"
+  ],
+  [
+   "21049",
+   "Twin Buck Lake, East (Fresno)"
+  ],
+  [
+   "21058",
+   "Twin Buck Lake, West (Fresno)"
+  ],
+  [
+   "10533",
+   "Twin Lake (Lassen)"
+  ],
+  [
+   "14780",
+   "Twin Lake (Alpine)"
+  ],
+  [
+   "16313",
+   "Twin Lake Lower, Bridgeport (Mono)"
+  ],
+  [
+   "19583",
+   "Twin Lake Lower, Kaiser (Fresno)"
+  ],
+  [
+   "16523",
+   "Twin Lake Upper, Bridgeport (Mono)"
+  ],
+  [
+   "18044",
+   "Twin Lakes, Mammoth (Mono)"
+  ],
+  [
+   "20557",
+   "Tyee Lake #6 (Inyo)"
+  ],
+  [
+   "15311",
+   "Union Reservoir (Alpine)"
+  ],
+  [
+   "14059",
+   "Union Valley Reservoir (El Dorado)"
+  ],
+  [
+   "15763",
+   "Upper Long Lake (Mono)"
+  ],
+  [
+   "503122",
+   "Upper McCloud River (Siskiyou)"
+  ],
+  [
+   "15743",
+   "Upper Relief Valley Lakes, North (Tuolumne)"
+  ],
+  [
+   "15772",
+   "Upper Relief Valley Lakes, South (Tuolumne)"
+  ],
+  [
+   "18288",
+   "Vandeberg Lake (Madera)"
+  ],
+  [
+   "4631",
+   "Vasona Reservoir (Santa Clara)"
+  ],
+  [
+   "19266",
+   "Vee Lake (Fresno)"
+  ],
+  [
+   "18814",
+   "Vengeance Lake (Fresno)"
+  ],
+  [
+   "28587",
+   "Veterans Pond (Calaveras)"
+  ],
+  [
+   "12688",
+   "View Lake (Lindsey Lakes) (Nevada)"
+  ],
+  [
+   "501529",
+   "Virginia Creek (Mono)"
+  ],
+  [
+   "18396",
+   "Virginia Lake (Fresno)"
+  ],
+  [
+   "17148",
+   "Virginia Lake Lower (Mono)"
+  ],
+  [
+   "17150",
+   "Virginia Lake Upper (Mono)"
+  ],
+  [
+   "12364",
+   "Volcano Lake (Sierra)"
+  ],
+  [
+   "12210",
+   "Wades Lake (Plumas)"
+  ],
+  [
+   "501535",
+   "Wagon Creek (Siskiyou)"
+  ],
+  [
+   "19477",
+   "Walling Lake (Fresno)"
+  ],
+  [
+   "13989",
+   "Walton Pond (El Dorado)"
+  ],
+  [
+   "19474",
+   "Ward Lake (Fresno)"
+  ],
+  [
+   "12847",
+   "Warren Lake (Nevada)"
+  ],
+  [
+   "28607",
+   "Water Dog Lake (San Mateo)"
+  ],
+  [
+   "15775",
+   "Waterhouse Lake (Tuolumne)"
+  ],
+  [
+   "27421",
+   "Waterloo Gun & Bocci Club Pool (San Joaquin)"
+  ],
+  [
+   "12470",
+   "Weaver Lake (Nevada)"
+  ],
+  [
+   "21445",
+   "Weaver Lake (Tulare)"
+  ],
+  [
+   "12451",
+   "Webber Lake (Sierra)"
+  ],
+  [
+   "7766",
+   "Weist Lake (Imperial)"
+  ],
+  [
+   "20365",
+   "West Lake (Fresno)"
+  ],
+  [
+   "580",
+   "West Valley Reservoir (Lassen, Modoc)"
+  ],
+  [
+   "501558",
+   "West Walker River, Section 2 (Mono)"
+  ],
+  [
+   "501559",
+   "West Walker River, Section 3 (Mono)"
+  ],
+  [
+   "934",
+   "Whiskeytown Lake (Shasta)"
+  ],
+  [
+   "15633",
+   "White Pines Lake (Calaveras)"
+  ],
+  [
+   "501565",
+   "White River (Tulare)"
+  ],
+  [
+   "28295",
+   "William Land Park Pond (Sacramento)"
+  ],
+  [
+   "501572",
+   "Willow Creek North Fork (Madera)"
+  ],
+  [
+   "501573",
+   "Willow Creek, South Fork (Madera)"
+  ],
+  [
+   "2601",
+   "Willow Hills Reservoir (Sacramento)"
+  ],
+  [
+   "2275",
+   "Wise Forebay (Placer)"
+  ],
+  [
+   "21249",
+   "Wishon Reservoir (Fresno)"
+  ],
+  [
+   "14562",
+   "Woods Lake (Alpine)"
+  ],
+  [
+   "18204",
+   "Woods Lakes (upper) (Mono)"
+  ],
+  [
+   "4014",
+   "Woodward Reservoir (Stanislaus)"
+  ],
+  [
+   "6416",
+   "Woollomes Lake (Kern)"
+  ],
+  [
+   "14295",
+   "Wrights Lake (El Dorado)"
+  ],
+  [
+   "16870",
+   "Yellowhammer Lake (Tuolumne)"
+  ],
+  [
+   "28571",
+   "Yolo Portable Pond (Yolo)"
+  ],
+  [
+   "701930",
+   "Yolo Wildlife Area Demonstration Pond (Yolo)"
+  ],
+  [
+   "28516",
+   "Yolo Wildlife Duck Pond (Yolo)"
+  ],
+  [
+   "7423",
+   "Yorba Linda Regional Park Lake (Orange)"
+  ],
+  [
+   "4530",
+   "Yosemite Lake (Merced)"
+  ],
+  [
+   "12366",
+   "Young America Lake (Sierra)"
+  ],
+  [
+   "501597",
+   "Yuba River North Fork (Sierra)"
+  ],
+  [
+   "501739",
+   "Yuba River North Fork, Downieville (Sierra)"
+  ],
+  [
+   "703125",
+   "Yuba-Sutter Fairground temporary pond (Sutter)"
+  ],
+  [
+   "27451",
+   "Yucaipa Lake (San Bernardino)"
+  ]
+ ],
+ "county_options": [
+  [
+   "1",
+   "Alameda"
+  ],
+  [
+   "2",
+   "Alpine"
+  ],
+  [
+   "3",
+   "Amador"
+  ],
+  [
+   "4",
+   "Butte"
+  ],
+  [
+   "5",
+   "Calaveras"
+  ],
+  [
+   "6",
+   "Colusa"
+  ],
+  [
+   "7",
+   "Contra Costa"
+  ],
+  [
+   "8",
+   "Del Norte"
+  ],
+  [
+   "9",
+   "El Dorado"
+  ],
+  [
+   "10",
+   "Fresno"
+  ],
+  [
+   "11",
+   "Glenn"
+  ],
+  [
+   "12",
+   "Humboldt"
+  ],
+  [
+   "13",
+   "Imperial"
+  ],
+  [
+   "14",
+   "Inyo"
+  ],
+  [
+   "15",
+   "Kern"
+  ],
+  [
+   "16",
+   "Kings"
+  ],
+  [
+   "17",
+   "Lake"
+  ],
+  [
+   "18",
+   "Lassen"
+  ],
+  [
+   "19",
+   "Los Angeles"
+  ],
+  [
+   "20",
+   "Madera"
+  ],
+  [
+   "21",
+   "Marin"
+  ],
+  [
+   "22",
+   "Mariposa"
+  ],
+  [
+   "23",
+   "Mendocino"
+  ],
+  [
+   "24",
+   "Merced"
+  ],
+  [
+   "25",
+   "Modoc"
+  ],
+  [
+   "26",
+   "Mono"
+  ],
+  [
+   "27",
+   "Monterey"
+  ],
+  [
+   "28",
+   "Napa"
+  ],
+  [
+   "29",
+   "Nevada"
+  ],
+  [
+   "30",
+   "Orange"
+  ],
+  [
+   "31",
+   "Placer"
+  ],
+  [
+   "32",
+   "Plumas"
+  ],
+  [
+   "33",
+   "Riverside"
+  ],
+  [
+   "34",
+   "Sacramento"
+  ],
+  [
+   "35",
+   "San Benito"
+  ],
+  [
+   "36",
+   "San Bernardino"
+  ],
+  [
+   "37",
+   "San Diego"
+  ],
+  [
+   "38",
+   "San Francisco"
+  ],
+  [
+   "39",
+   "San Joaquin"
+  ],
+  [
+   "40",
+   "San Luis Obispo"
+  ],
+  [
+   "41",
+   "San Mateo"
+  ],
+  [
+   "42",
+   "Santa Barbara"
+  ],
+  [
+   "43",
+   "Santa Clara"
+  ],
+  [
+   "44",
+   "Santa Cruz"
+  ],
+  [
+   "45",
+   "Shasta"
+  ],
+  [
+   "46",
+   "Sierra"
+  ],
+  [
+   "47",
+   "Siskiyou"
+  ],
+  [
+   "48",
+   "Solano"
+  ],
+  [
+   "49",
+   "Sonoma"
+  ],
+  [
+   "50",
+   "Stanislaus"
+  ],
+  [
+   "51",
+   "Sutter"
+  ],
+  [
+   "52",
+   "Tehama"
+  ],
+  [
+   "53",
+   "Trinity"
+  ],
+  [
+   "54",
+   "Tulare"
+  ],
+  [
+   "55",
+   "Tuolumne"
+  ],
+  [
+   "56",
+   "Ventura"
+  ],
+  [
+   "57",
+   "Yolo"
+  ],
+  [
+   "58",
+   "Yuba"
+  ]
+ ],
+ "region_county_options": [
+  [
+   "1",
+   "R3"
+  ],
+  [
+   "2",
+   "R2"
+  ],
+  [
+   "3",
+   "R2"
+  ],
+  [
+   "4",
+   "R2"
+  ],
+  [
+   "5",
+   "R2"
+  ],
+  [
+   "6",
+   "R2"
+  ],
+  [
+   "7",
+   "R3"
+  ],
+  [
+   "8",
+   "R1"
+  ],
+  [
+   "9",
+   "R2"
+  ],
+  [
+   "10",
+   "R4"
+  ],
+  [
+   "11",
+   "R2"
+  ],
+  [
+   "12",
+   "R1"
+  ],
+  [
+   "13",
+   "R6"
+  ],
+  [
+   "14",
+   "R6"
+  ],
+  [
+   "15",
+   "R4"
+  ],
+  [
+   "16",
+   "R4"
+  ],
+  [
+   "17",
+   "R2"
+  ],
+  [
+   "18",
+   "R1"
+  ],
+  [
+   "19",
+   "R5"
+  ],
+  [
+   "20",
+   "R4"
+  ],
+  [
+   "21",
+   "R3"
+  ],
+  [
+   "22",
+   "R4"
+  ],
+  [
+   "23",
+   "R1"
+  ],
+  [
+   "24",
+   "R4"
+  ],
+  [
+   "25",
+   "R1"
+  ],
+  [
+   "26",
+   "R6"
+  ],
+  [
+   "27",
+   "R4"
+  ],
+  [
+   "28",
+   "R3"
+  ],
+  [
+   "29",
+   "R2"
+  ],
+  [
+   "30",
+   "R5"
+  ],
+  [
+   "31",
+   "R2"
+  ],
+  [
+   "32",
+   "R2"
+  ],
+  [
+   "33",
+   "R6"
+  ],
+  [
+   "34",
+   "R2"
+  ],
+  [
+   "34",
+   "R3"
+  ],
+  [
+   "35",
+   "R4"
+  ],
+  [
+   "36",
+   "R6"
+  ],
+  [
+   "37",
+   "R5"
+  ],
+  [
+   "38",
+   "R3"
+  ],
+  [
+   "39",
+   "R2"
+  ],
+  [
+   "39",
+   "R3"
+  ],
+  [
+   "40",
+   "R4"
+  ],
+  [
+   "41",
+   "R3"
+  ],
+  [
+   "42",
+   "R5"
+  ],
+  [
+   "43",
+   "R3"
+  ],
+  [
+   "44",
+   "R3"
+  ],
+  [
+   "45",
+   "R1"
+  ],
+  [
+   "46",
+   "R2"
+  ],
+  [
+   "47",
+   "R1"
+  ],
+  [
+   "48",
+   "R3"
+  ],
+  [
+   "49",
+   "R3"
+  ],
+  [
+   "50",
+   "R4"
+  ],
+  [
+   "51",
+   "R2"
+  ],
+  [
+   "52",
+   "R1"
+  ],
+  [
+   "53",
+   "R1"
+  ],
+  [
+   "54",
+   "R4"
+  ],
+  [
+   "55",
+   "R4"
+  ],
+  [
+   "56",
+   "R5"
+  ],
+  [
+   "57",
+   "R2"
+  ],
+  [
+   "57",
+   "R3"
+  ],
+  [
+   "58",
+   "R2"
+  ]
+ ]
+}

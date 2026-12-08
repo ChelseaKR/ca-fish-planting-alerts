@@ -206,16 +206,14 @@ def test_the_live_fetch_path_refuses_a_partial_view_too():
             version="test", run_today=dt.date(2026, 9, 14), client=client
         )
 
-    ok = httpx.Client(
-        transport=httpx.MockTransport(
-            lambda r: httpx.Response(
-                200,
-                text="User-agent: *\nAllow: /\n"
-                if r.url.path == "/robots.txt"
-                else _read(FRESH),
-            )
-        )
-    )
+    def full(request: httpx.Request) -> httpx.Response:
+        if request.url.path == "/robots.txt":
+            return httpx.Response(200, text="User-agent: *\nAllow: /\n")
+        if request.url.params.get("submit") == "Export":
+            return httpx.Response(200, text="", headers={"content-type": "text/csv"})
+        return httpx.Response(200, text=_read(FRESH))
+
+    ok = httpx.Client(transport=httpx.MockTransport(full))
     page = fetch.fetch_schedule(
         version="test", run_today=dt.date(2026, 9, 13), client=ok
     )

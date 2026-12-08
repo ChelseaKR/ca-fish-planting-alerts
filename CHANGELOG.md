@@ -11,6 +11,14 @@ This repository was republished with a new history on 2026-09-18
 
 ## [Unreleased]
 
+### Fixed
+
+- California reads again after CDFW changed its schedule page: the rows now
+  come from the page's own "Export" button (ADR 0077).
+- A California read that is refused no longer stops the other states. The
+  site publishes California's last good data, dated and marked as not
+  updating, and `publish-health` fails until it reads again.
+
 ### Added
 
 - Docs: an Accessibility Conformance Report for the website against WCAG

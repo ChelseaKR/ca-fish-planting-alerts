@@ -154,8 +154,8 @@ def test_negative_control_a_changed_page_never_reaches_the_threshold(
         assert changed != page.content_sha256
         orig = fetch_mod.load_fixture
 
-        def patched(path, *, fetched_at=None, _h=changed, _orig=orig):
-            p = _orig(path, fetched_at=fetched_at)
+        def patched(path, *, _h=changed, _orig=orig, **kwargs):
+            p = _orig(path, **kwargs)
             import dataclasses
 
             return dataclasses.replace(p, content_sha256=_h)

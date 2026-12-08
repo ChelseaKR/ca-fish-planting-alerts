@@ -1,4 +1,13 @@
 {
   "schema": "cfpa-species-aliases-v1",
-  "species": []
+  "species": [
+    {
+      "canonical_name": "Trout",
+      "slug": "trout",
+      "aliases": [
+        "Rainbow Trout",
+        "Trout"
+      ]
+    }
+  ]
 }

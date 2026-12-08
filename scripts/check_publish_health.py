@@ -176,6 +176,24 @@ def evaluate(snapshot: object, now: dt.datetime) -> list[Finding]:
 
 
 def _check_ca(state: dict[str, Any], built: dt.datetime) -> list[Finding]:
+    checks = state.get("checks")
+    not_read: list[Finding] = []
+    # ADR 0077: a refused California read publishes the last good data
+    # on a green run, so this is where it turns red.
+    if isinstance(checks, dict) and checks.get("last_attempt_ok") is False:
+        success = _parse_time(checks.get("last_success_at"))
+        since = success.date().isoformat() if success else "an unknown date"
+        not_read.append(
+            Finding(
+                "ca-not-updating",
+                "California is not updating: the last publish could not read "
+                f"CDFW, and its data is from {since}.",
+            )
+        )
+    return not_read + _check_ca_week(state, built)
+
+
+def _check_ca_week(state: dict[str, Any], built: dt.datetime) -> list[Finding]:
     week = state.get("current_week")
     start = _parse_date(week.get("start") if isinstance(week, dict) else None)
     if start is None:

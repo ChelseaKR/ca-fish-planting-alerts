@@ -2,19 +2,19 @@
  "schema": "cfpa-ca-last-good-v1",
  "source": {
   "url": "https://nrm.dfg.ca.gov/FishPlants/PublicPlantSearch",
-  "fetched_at": "2026-12-03T13:28:58Z",
-  "stated_today": "2026-11-29",
+  "fetched_at": "2026-12-09T01:19:02Z",
+  "stated_today": "2026-12-06",
   "stated_period": {
-   "start": "2025-11-29",
-   "end": "2026-12-13"
+   "start": "2025-12-06",
+   "end": "2026-12-20"
   },
-  "content_sha256": "27af9474fd204e533902e71ff87511b91c74c2052964bdf35bbb9875a08fde83"
+  "content_sha256": "ccf7335b39c8e4e4df0e26c5a5132c6a40dad4f24bd3fe64b07d30852da69b1b"
  },
  "checks": {
-  "last_attempt_at": "2026-12-03T13:28:58Z",
+  "last_attempt_at": "2026-12-09T01:19:02Z",
   "last_attempt_ok": true
  },
- "plant_count": 1904,
+ "plant_count": 1917,
  "water_counties": {
   "125": [
    "Modoc"
@@ -744,6 +744,9 @@
   ],
   "28294": [
    "Sacramento"
+  ],
+  "28296": [
+   "Marin"
   ],
   "28298": [
    "El Dorado"

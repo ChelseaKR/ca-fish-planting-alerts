@@ -2270,6 +2270,15 @@
       "reviewed": false
     },
     {
+      "cdfw_stock_id": 28296,
+      "canonical_name": "Scottsdale Pond",
+      "slug": "scottsdale-pond",
+      "aliases": [
+        "Scottsdale Pond"
+      ],
+      "reviewed": false
+    },
+    {
       "cdfw_stock_id": 28298,
       "canonical_name": "Lumsden Pond",
       "slug": "lumsden-pond",

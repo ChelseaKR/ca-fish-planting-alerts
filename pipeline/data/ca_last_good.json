@@ -2,7 +2,7 @@
  "schema": "cfpa-ca-last-good-v1",
  "source": {
   "url": "https://nrm.dfg.ca.gov/FishPlants/PublicPlantSearch",
-  "fetched_at": "2026-12-09T01:19:02Z",
+  "fetched_at": "2026-12-09T13:26:27Z",
   "stated_today": "2026-12-06",
   "stated_period": {
    "start": "2025-12-06",
@@ -11,7 +11,7 @@
   "content_sha256": "ccf7335b39c8e4e4df0e26c5a5132c6a40dad4f24bd3fe64b07d30852da69b1b"
  },
  "checks": {
-  "last_attempt_at": "2026-12-09T01:19:02Z",
+  "last_attempt_at": "2026-12-09T13:26:27Z",
   "last_attempt_ok": true
  },
  "plant_count": 1917,

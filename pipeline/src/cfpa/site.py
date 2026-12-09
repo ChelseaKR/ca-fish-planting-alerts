@@ -364,7 +364,7 @@ AFFILIATE_LINK_REL = "sponsored nofollow noopener"
 GEAR_CATEGORIES: tuple[tuple[str, str], ...] = (
     ("Trout rod and reel combo", "trout rod and reel combo"),
     ("Trout lure and tackle assortment", "trout lure tackle assortment"),
-    ("Fishing waders", "fishing waders"),
+    ("Trout dough bait", "trout dough bait"),
     ("Landing net for trout", "trout landing net"),
 )
 # A water page picks four that fit the water, by the agency's own name for it

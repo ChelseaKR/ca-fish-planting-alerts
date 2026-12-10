@@ -11,6 +11,14 @@ This repository was republished with a new history on 2026-09-18
 
 ## [Unreleased]
 
+### Changed
+
+- Site: the general four gear searches offer "Trout dough bait" in place of
+  "Fishing waders" (ADR 0078). They show on the home page, `/county/`, county
+  pages and water pages whose name says neither still nor moving water,
+  in every state that carries the block. River and creek pages keep waders.
+  Tag and disclosure are unchanged.
+
 ### Fixed
 
 - California reads again after CDFW changed its schedule page: the rows now

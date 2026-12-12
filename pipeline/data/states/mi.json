@@ -2,8 +2,8 @@
   "schema": "cfpa-state-history-v1",
   "state": "MI",
   "checks": {
-    "last_attempt_at": "2026-12-12T01:26:29Z",
-    "last_success_at": "2026-12-12T01:26:29Z",
+    "last_attempt_at": "2026-12-12T13:23:38Z",
+    "last_success_at": "2026-12-12T13:23:38Z",
     "last_attempt_ok": true,
     "last_error": null,
     "content_sha256": "8a140c1426884a7805492d5ba93da8f790d8598afd27ed24ae666118571cf643",

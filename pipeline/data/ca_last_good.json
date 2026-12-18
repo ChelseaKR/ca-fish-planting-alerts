@@ -2,19 +2,19 @@
  "schema": "cfpa-ca-last-good-v1",
  "source": {
   "url": "https://nrm.dfg.ca.gov/FishPlants/PublicPlantSearch",
-  "fetched_at": "2026-12-17T13:24:34Z",
+  "fetched_at": "2026-12-18T01:20:10Z",
   "stated_today": "2026-12-13",
   "stated_period": {
    "start": "2025-12-13",
    "end": "2026-12-27"
   },
-  "content_sha256": "e62fbb11c4b8b198db48c8f17a06521f762fab0a7ac6bdb547f97f8bb5ce87b6"
+  "content_sha256": "0147cdb4d9af25c3e6141c6968642c72a9d98339f5d30bb0375edd6ac580f0de"
  },
  "checks": {
-  "last_attempt_at": "2026-12-17T13:24:34Z",
+  "last_attempt_at": "2026-12-18T01:20:10Z",
   "last_attempt_ok": true
  },
- "plant_count": 1921,
+ "plant_count": 1922,
  "water_counties": {
   "125": [
    "Modoc"

@@ -96,10 +96,10 @@ tier are in `docs/ROADMAP.md`.
 | Release & Versioning | Applies — gap tracked in #3 (no release pipeline, tags or deployed-version stamp) |
 | Observability | Applies — gap tracked in #7 (Tier B site, Tier C pipeline and app; no field Core Web Vitals, no JSON log mode) |
 | Performance | Applies — Lighthouse CI budgets and a committed baseline over the built site (`perf/`); k6 N/A: static hosting, no server route of ours |
-| Accessibility | Applies — website ACR against WCAG 2.2 A and AA in [`docs/a11y/ACR.md`](docs/a11y/ACR.md); gap tracked in #5 (automated gates on every page; screen-reader walkthrough, statement and a VoiceOver pass on the app still open) |
+| Accessibility | Applies — website ACR against WCAG 2.2 A and AA in [`docs/a11y/ACR.md`](docs/a11y/ACR.md); draft accessibility statement in [`docs/a11y/STATEMENT.md`](docs/a11y/STATEMENT.md), not yet approved or published; gap tracked in #5 (automated gates on every page; screen-reader walkthrough, the published statement and a VoiceOver pass on the app still open) |
 | Internationalization | Applies — gap tracked in #6 (English-only; declared in `docs/I18N.md`) |
 | AI Evaluation | N/A — no model, prompt or retrieval surface in the pipeline, the site or the app |
-| Documentation | Applies — gap tracked in #2 (CITATION.cff and a security reporting address need owner decisions) |
+| Documentation | Applies — [`CITATION.cff`](CITATION.cff) (Elastic-2.0, declares v1.0.0); security reports go through GitHub private vulnerability reporting or the support page's address ([`SECURITY.md`](SECURITY.md)) |
 | Quality & Metrics | Applies — `DEFINITION_OF_DONE.md` and the metrics ledger in `docs/ROADMAP.md` |
 | AI Development Measurement | Applies — delivery metrics are mined from this repository's history by the standards repository's `automation/delivery_metrics.py`; observe-only, never a gate here |
 | Incident Response | Applies — gap tracked in #4 (`incident` and `sevN` labels not created yet) |

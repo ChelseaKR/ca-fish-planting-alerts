@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Trout Truck"
+abstract: >-
+  Trout stocking schedules, state by state. Trout Truck shows what each
+  state's wildlife agency publishes about trout stocking, at the agency's own
+  precision, and keeps each water's history after the agency's own page moves
+  on. The stocking data belongs to each state's agency.
+type: software
+authors:
+  - family-names: Kelly-Reif
+    given-names: Chelsea
+repository-code: "https://github.com/ChelseaKR/ca-fish-planting-alerts"
+url: "https://trouttruck.com"
+license: Elastic-2.0
+version: 1.0.0
+date-released: "2026-10-02"
+keywords:
+  - trout
+  - fish stocking
+  - fishing
+  - open data
+  - calendar feeds

@@ -29,6 +29,12 @@ This repository was republished with a new history on 2026-09-18
 
 ### Added
 
+- Docs: `CITATION.cff` (CFF 1.2.0, Elastic-2.0, declaring the tagged
+  v1.0.0) (#2).
+- Docs: a draft accessibility statement for the website
+  (`docs/a11y/STATEMENT.md`), built only from the ACR and the automated
+  site checks. It is marked DRAFT, is not linked from the site, and makes
+  no conformance claim (#5).
 - Site: California water pages answer the visit in the first screen
   (DECISIONS 0054). The status block opens with one sentence saying whether
   the water is on CDFW's schedule this week, when it is next, or when it was

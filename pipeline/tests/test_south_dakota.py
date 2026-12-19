@@ -173,11 +173,22 @@ def test_the_registry_and_the_daily_run_only_know_south_dakota_behind_the_flag()
     assert states.enabled_states(both) == ("TN", "MI", "MA", "NY", "OR", "SD")
 
 
-def test_the_publish_workflow_does_not_mention_south_dakota():
+def test_the_publish_workflow_turns_south_dakota_on_and_commits_its_history():
     text = (ROOT / ".github" / "workflows" / "publish.yml").read_text(encoding="utf-8")
-    assert "sd.json" not in text
-    assert sd.ENV_FLAG not in text
+    # Workflow-level, so the build fetches it and the freshness job checks it.
+    assert f'\nenv:\n  {sd.ENV_FLAG}: "1"\n' in text
+    assert "pipeline/data/states/sd.json" in text
     assert "states/tn.json" in text  # the control: the check can see a state
+    assert "CFPA_ENABLE_OREGON" not in text  # Oregon stays off
+
+
+def test_the_committed_south_dakota_history_reads_as_south_dakota():
+    from cfpa.states.store import StateHistory
+
+    path = ROOT / "pipeline" / "data" / "states" / "sd.json"
+    history = StateHistory.load(path, "SD")
+    assert len(history.records) >= sd.SOURCE.min_rows
+    assert history.checks.last_success_at is not None
 
 
 # ---- builds
@@ -247,6 +258,15 @@ def test_with_the_flag_on_and_a_fetch_the_pages_say_stocked_and_credit_gfp(
     assert (out / "sd" / "water" / "rapid-creek-section-6-pennington-county").is_dir()
     assert f"{BASE_URL}/sd/" in (out / "sitemap.xml").read_text()
     assert (tmp_path / "on" / "states" / "sd.json").is_file()
+    # Website only (docs/adr/0080): the snapshot the apps read leaves it out,
+    # and keeps the other states.
+    import json
+
+    app = json.loads((out / "snapshot" / "v2.json").read_text(encoding="utf-8"))
+    assert "SD" not in {s["code"] for s in app["states"]}
+    assert not [w for w in app["waters"] if w["state"] == "SD"]
+    assert not [e for e in app["this_week"] if e["water_id"].startswith("sd-")]
+    assert "CA" in {s["code"] for s in app["states"]}
     # The control: the same build without the fetch has none of it.
     monkeypatch.delitem(SOURCES, "SD")
     assert not (_build(tmp_path / "off", ("TN",)) / "sd").exists()
@@ -446,3 +466,25 @@ def test_the_licence_is_recorded_as_unknown_with_the_evidence_quoted():
     assert "for personal or informational use" in lic.terms_quote
     assert "personal or informational use" in sd.SOURCE.license_summary
     assert sd.SOURCE.semantics == "report"
+    assert sd.SOURCE.in_apps is False  # accepted for the website only
+
+
+def test_for_apps_is_the_same_object_when_no_state_is_website_only(
+    monkeypatch: pytest.MonkeyPatch,
+):
+    from cfpa import snapshot_v2
+
+    snap = {"states": [{"code": "CA"}], "waters": [], "this_week": []}
+    monkeypatch.delitem(SOURCES, "SD", raising=False)
+    assert snapshot_v2.for_apps(snap) is snap
+    monkeypatch.setitem(SOURCES, "SD", sd.SOURCE)
+    sd_snap = {
+        "states": [{"code": "CA"}, {"code": "SD"}],
+        "waters": [{"id": "sd-x", "state": "SD"}, {"id": "cdfw-1", "state": "CA"}],
+        "this_week": [{"water_id": "sd-x"}, {"water_id": "cdfw-1"}],
+    }
+    assert snapshot_v2.for_apps(sd_snap) == {
+        "states": [{"code": "CA"}],
+        "waters": [{"id": "cdfw-1", "state": "CA"}],
+        "this_week": [{"water_id": "cdfw-1"}],
+    }

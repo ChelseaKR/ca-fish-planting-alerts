@@ -315,6 +315,11 @@ class StateSource:
     # own here; it is about the read working, never about how new the
     # agency's records are.
     max_read_age_days: int | None = None
+    # Whether the state goes into ``snapshot/v2.json``, the file the iOS and
+    # Android apps read. False keeps a state on the website only, for a
+    # source whose terms the owner accepted for the website and nothing else
+    # (South Dakota, docs/adr/0080). The site's own pages still show it.
+    in_apps: bool = True
 
     @property
     def removal_inference(self) -> bool:

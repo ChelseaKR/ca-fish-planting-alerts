@@ -27,6 +27,14 @@ on:
 permissions:
   contents: read
 
+# South Dakota (docs/adr/0080). The owner accepted SD GFP's terms for the
+# website on 2026-12-19, and a hosted runner read the report list and PDF on
+# 2026-12-19 (run 50512715354: robots 404, both 200 through Cloudflare, 213
+# trout records). Set for every job, so the build fetches South Dakota and the
+# freshness job watches it. Removing this line turns South Dakota off.
+env:
+  CFPA_ENABLE_SOUTH_DAKOTA: "1"
+
 # One run at a time, because each run commits to main and deploys Pages.
 # cancel-in-progress: false keeps a running run from being killed. GitHub
 # still holds only ONE pending run per group, and a third arrival evicts the
@@ -176,7 +184,7 @@ jobs:
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add pipeline/data/history.json pipeline/data/aliases.json pipeline/data/ca_last_good.json pipeline/data/states/tn.json pipeline/data/states/mi.json pipeline/data/states/ma.json pipeline/data/states/ny.json
+          git add pipeline/data/history.json pipeline/data/aliases.json pipeline/data/ca_last_good.json pipeline/data/states/tn.json pipeline/data/states/mi.json pipeline/data/states/ma.json pipeline/data/states/ny.json pipeline/data/states/sd.json
           if git diff --cached --quiet; then
             echo "no change to history or aliases this run"
           else

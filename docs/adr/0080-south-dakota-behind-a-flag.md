@@ -73,3 +73,19 @@ refuses the run.
 - GFP's names are kept as written, so a few waters appear twice under two
   spellings ("Jackon Blvd Pond" and "Jackson Blvd Pond", "Major" and "Major
   Lake"). Merging them would be a guess; an alias list could come later.
+
+## Turned on (second change, 2026-12-19)
+
+A temporary branch-only workflow read the report list and the 2026 report
+from a GitHub-hosted runner on 2026-12-19 (run 50512715354): robots.txt 404,
+the list and the PDF both 200 through Cloudflare with no challenge, 640 rows,
+213 trout records in 85 waters. The workflow and its branch were deleted.
+`publish.yml` now sets `CFPA_ENABLE_SOUTH_DAKOTA: "1"` for every job, so the
+build fetches South Dakota and the freshness job watches it, and it commits
+`pipeline/data/states/sd.json`, first written by one read on 2026-12-19.
+Merging that change publishes South Dakota on the website.
+
+Website only: `StateSource.in_apps` is False for South Dakota, so
+`snapshot/v2.json`, the file the iOS and Android apps read, leaves it out
+(`cfpa.snapshot_v2.for_apps`). The site's pages are built from the whole
+snapshot. With no website-only state the file is unchanged.

@@ -1,0 +1,3891 @@
+{
+  "schema": "cfpa-state-history-v1",
+  "state": "SD",
+  "checks": {
+    "last_attempt_at": "2026-12-19T16:44:41Z",
+    "last_success_at": "2026-12-19T16:44:41Z",
+    "last_attempt_ok": true,
+    "last_error": null,
+    "content_sha256": "d3ffc791c7a7b1b900e8d38e6aa824dd8a3611db8afe6a21d22fa8f78467fe29",
+    "last_modified": null
+  },
+  "waters": [
+    {
+      "id": "sd-bennett-allen-dam",
+      "slug": "allen-dam-bennett-county",
+      "name": "Allen Dam",
+      "counties": [
+        "Bennett"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-bennett-cedar-creek-dam-1",
+      "slug": "cedar-creek-dam-1-bennett-county",
+      "name": "Cedar Creek Dam #1",
+      "counties": [
+        "Bennett"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-bennett-cedar-creek-dam-2",
+      "slug": "cedar-creek-dam-2-bennett-county",
+      "name": "Cedar Creek Dam #2",
+      "counties": [
+        "Bennett"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-brookings-dakota-nature-park-east",
+      "slug": "dakota-nature-park-east-brookings-county",
+      "name": "Dakota Nature Park East",
+      "counties": [
+        "Brookings"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-brookings-indian-hills-urban-fishing-pond",
+      "slug": "indian-hills-urban-fishing-pond-brookings-county",
+      "name": "Indian Hills Urban Fishing Pond",
+      "counties": [
+        "Brookings"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-brown-wylie-park",
+      "slug": "wylie-park-brown-county",
+      "name": "Wylie Park",
+      "counties": [
+        "Brown"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-charles-mix-dante",
+      "slug": "dante-charles-mix-county",
+      "name": "Dante",
+      "counties": [
+        "Charles Mix"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-codington-lions-cfp",
+      "slug": "lions-cfp-codington-county",
+      "name": "Lions CFP",
+      "counties": [
+        "Codington"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-codington-redlin-south-cfp",
+      "slug": "redlin-south-cfp-codington-county",
+      "name": "Redlin South CFP",
+      "counties": [
+        "Codington"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-custer-bismark",
+      "slug": "bismark-custer-county",
+      "name": "Bismark",
+      "counties": [
+        "Custer"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-custer-center",
+      "slug": "center-custer-county",
+      "name": "Center",
+      "counties": [
+        "Custer"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-custer-cow-camp-pond",
+      "slug": "cow-camp-pond-custer-county",
+      "name": "Cow Camp Pond",
+      "counties": [
+        "Custer"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-custer-fishermans-flat",
+      "slug": "fishermans-flat-custer-county",
+      "name": "Fishermans Flat",
+      "counties": [
+        "Custer"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-custer-french-creek",
+      "slug": "french-creek-custer-county",
+      "name": "French Creek",
+      "counties": [
+        "Custer"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-custer-grace-coolidge-creek",
+      "slug": "grace-coolidge-creek-custer-county",
+      "name": "Grace Coolidge Creek",
+      "counties": [
+        "Custer"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-custer-grace-coolidge-dams",
+      "slug": "grace-coolidge-dams-custer-county",
+      "name": "Grace Coolidge Dams",
+      "counties": [
+        "Custer"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-custer-lakota",
+      "slug": "lakota-custer-county",
+      "name": "Lakota",
+      "counties": [
+        "Custer"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-custer-legion",
+      "slug": "legion-custer-county",
+      "name": "Legion",
+      "counties": [
+        "Custer"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-custer-mortenson-dreamcatcher-pond",
+      "slug": "mortenson-dreamcatcher-pond-custer-county",
+      "name": "Mortenson - Dreamcatcher Pond",
+      "counties": [
+        "Custer"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-custer-powerline-draw",
+      "slug": "powerline-draw-custer-county",
+      "name": "Powerline Draw",
+      "counties": [
+        "Custer"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-custer-robbers-roost",
+      "slug": "robbers-roost-custer-county",
+      "name": "Robbers Roost",
+      "counties": [
+        "Custer"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-custer-spokane-fish-management-agreement",
+      "slug": "spokane-fish-management-agreement-custer-county",
+      "name": "Spokane Fish Management Agreement",
+      "counties": [
+        "Custer"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-custer-sylvan",
+      "slug": "sylvan-custer-county",
+      "name": "Sylvan",
+      "counties": [
+        "Custer"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-dewey-little-moreau-2",
+      "slug": "little-moreau-2-dewey-county",
+      "name": "Little Moreau #2",
+      "counties": [
+        "Dewey"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-douglas-armour-kids-fishing-pond",
+      "slug": "armour-kids-fishing-pond-douglas-county",
+      "name": "Armour Kids Fishing Pond",
+      "counties": [
+        "Douglas"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-fall-river-coldbrook",
+      "slug": "coldbrook-fall-river-county",
+      "name": "Coldbrook",
+      "counties": [
+        "Fall River"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-fall-river-cottonwood-springs",
+      "slug": "cottonwood-springs-fall-river-county",
+      "name": "Cottonwood Springs",
+      "counties": [
+        "Fall River"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-fall-river-edgemont-airport-south-pond",
+      "slug": "edgemont-airport-south-pond-fall-river-county",
+      "name": "Edgemont Airport South Pond",
+      "counties": [
+        "Fall River"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-fall-river-edgemont-city-pond",
+      "slug": "edgemont-city-pond-fall-river-county",
+      "name": "Edgemont City Pond",
+      "counties": [
+        "Fall River"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-grant-flynn-pond",
+      "slug": "flynn-pond-grant-county",
+      "name": "Flynn Pond",
+      "counties": [
+        "Grant"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-grant-hunter-s-quarry",
+      "slug": "hunter-s-quarry-grant-county",
+      "name": "Hunter’s Quarry",
+      "counties": [
+        "Grant"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-hand-dakotah",
+      "slug": "dakotah-hand-county",
+      "name": "Dakotah",
+      "counties": [
+        "Hand"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-hanson-miller-fma",
+      "slug": "miller-fma-hanson-county",
+      "name": "Miller FMA",
+      "counties": [
+        "Hanson"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-hughes-capitol-lake",
+      "slug": "capitol-lake-hughes-county",
+      "name": "Capitol Lake",
+      "counties": [
+        "Hughes"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-hughes-mikkelson-pond",
+      "slug": "mikkelson-pond-hughes-county",
+      "name": "Mikkelson Pond",
+      "counties": [
+        "Hughes"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-lake-madison-cfp",
+      "slug": "madison-cfp-lake-county",
+      "name": "Madison CFP",
+      "counties": [
+        "Lake"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-lawrence-cox",
+      "slug": "cox-lawrence-county",
+      "name": "Cox",
+      "counties": [
+        "Lawrence"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-lawrence-dalton",
+      "slug": "dalton-lawrence-county",
+      "name": "Dalton",
+      "counties": [
+        "Lawrence"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-lawrence-frawley-pond",
+      "slug": "frawley-pond-lawrence-county",
+      "name": "Frawley Pond",
+      "counties": [
+        "Lawrence"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-lawrence-iron-creek-lake",
+      "slug": "iron-creek-lake-lawrence-county",
+      "name": "Iron Creek Lake",
+      "counties": [
+        "Lawrence"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-lawrence-mirror-lower",
+      "slug": "mirror-lower-lawrence-county",
+      "name": "Mirror Lower",
+      "counties": [
+        "Lawrence"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-lawrence-mirror-upper",
+      "slug": "mirror-upper-lawrence-county",
+      "name": "Mirror Upper",
+      "counties": [
+        "Lawrence"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-lawrence-reausaw",
+      "slug": "reausaw-lawrence-county",
+      "name": "Reausaw",
+      "counties": [
+        "Lawrence"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-lawrence-roubaix",
+      "slug": "roubaix-lawrence-county",
+      "name": "Roubaix",
+      "counties": [
+        "Lawrence"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-lawrence-strawberry-hill-pond",
+      "slug": "strawberry-hill-pond-lawrence-county",
+      "name": "Strawberry Hill Pond",
+      "counties": [
+        "Lawrence"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-lincoln-lake-ole-harrisburg",
+      "slug": "lake-ole-harrisburg-lincoln-county",
+      "name": "Lake Ole – Harrisburg",
+      "counties": [
+        "Lincoln"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-lincoln-rollings-gpa",
+      "slug": "rollings-gpa-lincoln-county",
+      "name": "Rollings GPA",
+      "counties": [
+        "Lincoln"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-lincoln-tea-south-cfp",
+      "slug": "tea-south-cfp-lincoln-county",
+      "name": "Tea South CFP",
+      "counties": [
+        "Lincoln"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-lincoln-tea-south-community-fishing-pond",
+      "slug": "tea-south-community-fishing-pond-lincoln-county",
+      "name": "Tea South Community Fishing Pond",
+      "counties": [
+        "Lincoln"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-lincoln-worthing-cfp",
+      "slug": "worthing-cfp-lincoln-county",
+      "name": "Worthing CFP",
+      "counties": [
+        "Lincoln"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-mcpherson-pudwill-cfp",
+      "slug": "pudwill-cfp-mcpherson-county",
+      "name": "Pudwill CFP",
+      "counties": [
+        "McPherson"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-meade-sturgis-city-pond",
+      "slug": "sturgis-city-pond-meade-county",
+      "name": "Sturgis City Pond",
+      "counties": [
+        "Meade"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-minnehaha-covell-lake",
+      "slug": "covell-lake-minnehaha-county",
+      "name": "Covell Lake",
+      "counties": [
+        "Minnehaha"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-minnehaha-family-park",
+      "slug": "family-park-minnehaha-county",
+      "name": "Family Park",
+      "counties": [
+        "Minnehaha"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-minnehaha-family-park-urban-fishing-pond",
+      "slug": "family-park-urban-fishing-pond-minnehaha-county",
+      "name": "Family Park Urban Fishing Pond",
+      "counties": [
+        "Minnehaha"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-minnehaha-outdoor-campus-east-pond",
+      "slug": "outdoor-campus-east-pond-minnehaha-county",
+      "name": "Outdoor Campus East Pond",
+      "counties": [
+        "Minnehaha"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-pennington-battle-creek-reach-3",
+      "slug": "battle-creek-reach-3-pennington-county",
+      "name": "Battle Creek - Reach 3",
+      "counties": [
+        "Pennington"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-pennington-boxelder-city-pond",
+      "slug": "boxelder-city-pond-pennington-county",
+      "name": "Boxelder City Pond",
+      "counties": [
+        "Pennington"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-pennington-canyon",
+      "slug": "canyon-pennington-county",
+      "name": "Canyon",
+      "counties": [
+        "Pennington"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-pennington-canyon-lake",
+      "slug": "canyon-lake-pennington-county",
+      "name": "Canyon Lake",
+      "counties": [
+        "Pennington"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-pennington-canyon-lake-park-ponds",
+      "slug": "canyon-lake-park-ponds-pennington-county",
+      "name": "Canyon Lake Park Ponds",
+      "counties": [
+        "Pennington"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-pennington-canyon-park-ponds",
+      "slug": "canyon-park-ponds-pennington-county",
+      "name": "Canyon Park Ponds",
+      "counties": [
+        "Pennington"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-pennington-deerfield",
+      "slug": "deerfield-pennington-county",
+      "name": "Deerfield",
+      "counties": [
+        "Pennington"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-pennington-horsethief",
+      "slug": "horsethief-pennington-county",
+      "name": "Horsethief",
+      "counties": [
+        "Pennington"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-pennington-jackon-blvd-pond",
+      "slug": "jackon-blvd-pond-pennington-county",
+      "name": "Jackon Blvd Pond",
+      "counties": [
+        "Pennington"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-pennington-jackson-blvd-pond",
+      "slug": "jackson-blvd-pond-pennington-county",
+      "name": "Jackson Blvd Pond",
+      "counties": [
+        "Pennington"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-pennington-longview-pond",
+      "slug": "longview-pond-pennington-county",
+      "name": "Longview Pond",
+      "counties": [
+        "Pennington"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-pennington-major",
+      "slug": "major-pennington-county",
+      "name": "Major",
+      "counties": [
+        "Pennington"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-pennington-major-lake",
+      "slug": "major-lake-pennington-county",
+      "name": "Major Lake",
+      "counties": [
+        "Pennington"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-pennington-medicine-mountain-boy-scout-camp",
+      "slug": "medicine-mountain-boy-scout-camp-pennington-county",
+      "name": "Medicine Mountain Boy Scout Camp",
+      "counties": [
+        "Pennington"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-pennington-memorial-pond",
+      "slug": "memorial-pond-pennington-county",
+      "name": "Memorial Pond",
+      "counties": [
+        "Pennington"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-pennington-mitchell",
+      "slug": "mitchell-pennington-county",
+      "name": "Mitchell",
+      "counties": [
+        "Pennington"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-pennington-newton-fork-dam",
+      "slug": "newton-fork-dam-pennington-county",
+      "name": "Newton Fork Dam",
+      "counties": [
+        "Pennington"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-pennington-outdoor-campus-west-display-pond",
+      "slug": "outdoor-campus-west-display-pond-pennington-county",
+      "name": "Outdoor Campus West Display Pond",
+      "counties": [
+        "Pennington"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-pennington-pactola-reservoir",
+      "slug": "pactola-reservoir-pennington-county",
+      "name": "Pactola Reservoir",
+      "counties": [
+        "Pennington"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-pennington-rapid-creek-section-3",
+      "slug": "rapid-creek-section-3-pennington-county",
+      "name": "Rapid Creek - Section 3",
+      "counties": [
+        "Pennington"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-pennington-rapid-creek-section-6",
+      "slug": "rapid-creek-section-6-pennington-county",
+      "name": "Rapid Creek - Section 6",
+      "counties": [
+        "Pennington"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-pennington-sheridan",
+      "slug": "sheridan-pennington-county",
+      "name": "Sheridan",
+      "counties": [
+        "Pennington"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-pennington-slate-creek-dam",
+      "slug": "slate-creek-dam-pennington-county",
+      "name": "Slate Creek Dam",
+      "counties": [
+        "Pennington"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-pennington-spring-creek-section-3",
+      "slug": "spring-creek-section-3-pennington-county",
+      "name": "Spring Creek - Section 3",
+      "counties": [
+        "Pennington"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-pennington-sunday-gulch-pond",
+      "slug": "sunday-gulch-pond-pennington-county",
+      "name": "Sunday Gulch Pond",
+      "counties": [
+        "Pennington"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-perkins-us-forest-service-pasture-9",
+      "slug": "us-forest-service-pasture-9-perkins-county",
+      "name": "US Forest Service Pasture 9",
+      "counties": [
+        "Perkins"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-sanborn-prior-lake-cfp",
+      "slug": "prior-lake-cfp-sanborn-county",
+      "name": "Prior Lake CFP",
+      "counties": [
+        "Sanborn"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-sully-morris-milt-farm-pond",
+      "slug": "morris-milt-farm-pond-sully-county",
+      "name": "Morris, Milt Farm Pond",
+      "counties": [
+        "Sully"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    },
+    {
+      "id": "sd-tripp-winner-city-pond",
+      "slug": "winner-city-pond-tripp-county",
+      "name": "Winner City Pond",
+      "counties": [
+        "Tripp"
+      ],
+      "towns": [],
+      "region": null,
+      "source_id": null,
+      "source_url": "https://apps.sd.gov/GF56FisheriesReports/",
+      "months_note": null
+    }
+  ],
+  "aliases": {},
+  "records": [
+    {
+      "water_id": "sd-bennett-allen-dam",
+      "period": {
+        "precision": "day",
+        "start": "2026-03-04",
+        "end": "2026-03-04"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 250,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-bennett-cedar-creek-dam-1",
+      "period": {
+        "precision": "day",
+        "start": "2026-02-26",
+        "end": "2026-02-26"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 390,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-bennett-cedar-creek-dam-1",
+      "period": {
+        "precision": "day",
+        "start": "2026-03-04",
+        "end": "2026-03-04"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 110,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-bennett-cedar-creek-dam-1",
+      "period": {
+        "precision": "day",
+        "start": "2026-10-22",
+        "end": "2026-10-22"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 1000,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-bennett-cedar-creek-dam-2",
+      "period": {
+        "precision": "day",
+        "start": "2026-02-25",
+        "end": "2026-02-25"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 350,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-brookings-dakota-nature-park-east",
+      "period": {
+        "precision": "day",
+        "start": "2026-10-08",
+        "end": "2026-10-08"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 1072,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-brookings-indian-hills-urban-fishing-pond",
+      "period": {
+        "precision": "day",
+        "start": "2026-05-11",
+        "end": "2026-05-11"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 736,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-brown-wylie-park",
+      "period": {
+        "precision": "day",
+        "start": "2026-03-26",
+        "end": "2026-03-26"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 1566,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-brown-wylie-park",
+      "period": {
+        "precision": "day",
+        "start": "2026-03-30",
+        "end": "2026-03-30"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 44,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-brown-wylie-park",
+      "period": {
+        "precision": "day",
+        "start": "2026-04-01",
+        "end": "2026-04-01"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 550,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-brown-wylie-park",
+      "period": {
+        "precision": "day",
+        "start": "2026-09-29",
+        "end": "2026-09-29"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 1050,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-brown-wylie-park",
+      "period": {
+        "precision": "day",
+        "start": "2026-10-14",
+        "end": "2026-10-14"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 1176,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-charles-mix-dante",
+      "period": {
+        "precision": "day",
+        "start": "2026-10-14",
+        "end": "2026-10-14"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 900,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-codington-lions-cfp",
+      "period": {
+        "precision": "day",
+        "start": "2026-03-26",
+        "end": "2026-03-26"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 1170,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-codington-lions-cfp",
+      "period": {
+        "precision": "day",
+        "start": "2026-03-30",
+        "end": "2026-03-30"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 37,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-codington-lions-cfp",
+      "period": {
+        "precision": "day",
+        "start": "2026-04-01",
+        "end": "2026-04-01"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 272,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-codington-lions-cfp",
+      "period": {
+        "precision": "day",
+        "start": "2026-09-29",
+        "end": "2026-09-29"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 900,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-codington-redlin-south-cfp",
+      "period": {
+        "precision": "day",
+        "start": "2026-03-31",
+        "end": "2026-03-31"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 705,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-custer-bismark",
+      "period": {
+        "precision": "day",
+        "start": "2026-03-17",
+        "end": "2026-03-17"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 500,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-custer-bismark",
+      "period": {
+        "precision": "day",
+        "start": "2026-04-01",
+        "end": "2026-04-01"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 500,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-custer-bismark",
+      "period": {
+        "precision": "day",
+        "start": "2026-04-30",
+        "end": "2026-04-30"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 750,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-custer-bismark",
+      "period": {
+        "precision": "day",
+        "start": "2026-06-01",
+        "end": "2026-06-01"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 750,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-custer-bismark",
+      "period": {
+        "precision": "day",
+        "start": "2026-09-17",
+        "end": "2026-09-17"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 750,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-custer-bismark",
+      "period": {
+        "precision": "day",
+        "start": "2026-09-18",
+        "end": "2026-09-18"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 250,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-custer-center",
+      "period": {
+        "precision": "day",
+        "start": "2026-04-01",
+        "end": "2026-04-01"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 1400,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-custer-center",
+      "period": {
+        "precision": "day",
+        "start": "2026-04-07",
+        "end": "2026-04-07"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 643,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-custer-center",
+      "period": {
+        "precision": "day",
+        "start": "2026-04-08",
+        "end": "2026-04-08"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 1357,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-custer-center",
+      "period": {
+        "precision": "day",
+        "start": "2026-06-09",
+        "end": "2026-06-09"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 1100,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-custer-center",
+      "period": {
+        "precision": "day",
+        "start": "2026-09-10",
+        "end": "2026-09-10"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 870,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-custer-center",
+      "period": {
+        "precision": "day",
+        "start": "2026-09-11",
+        "end": "2026-09-11"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 288,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-custer-center",
+      "period": {
+        "precision": "day",
+        "start": "2026-09-15",
+        "end": "2026-09-15"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 1706,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-custer-center",
+      "period": {
+        "precision": "day",
+        "start": "2026-09-16",
+        "end": "2026-09-16"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 576,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-custer-center",
+      "period": {
+        "precision": "day",
+        "start": "2026-09-17",
+        "end": "2026-09-17"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 288,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-custer-center",
+      "period": {
+        "precision": "day",
+        "start": "2026-09-18",
+        "end": "2026-09-18"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 1056,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-custer-center",
+      "period": {
+        "precision": "day",
+        "start": "2026-09-21",
+        "end": "2026-09-21"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 288,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-custer-center",
+      "period": {
+        "precision": "day",
+        "start": "2026-09-22",
+        "end": "2026-09-22"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 288,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-custer-cow-camp-pond",
+      "period": {
+        "precision": "day",
+        "start": "2026-11-06",
+        "end": "2026-11-06"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 125,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-custer-fishermans-flat",
+      "period": {
+        "precision": "day",
+        "start": "2026-11-06",
+        "end": "2026-11-06"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 125,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-custer-french-creek",
+      "period": {
+        "precision": "day",
+        "start": "2026-04-13",
+        "end": "2026-04-13"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 800,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-custer-french-creek",
+      "period": {
+        "precision": "day",
+        "start": "2026-05-27",
+        "end": "2026-05-27"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 400,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-custer-grace-coolidge-creek",
+      "period": {
+        "precision": "day",
+        "start": "2026-05-06",
+        "end": "2026-05-06"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 700,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-custer-grace-coolidge-creek",
+      "period": {
+        "precision": "day",
+        "start": "2026-06-01",
+        "end": "2026-06-01"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 800,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-custer-grace-coolidge-creek",
+      "period": {
+        "precision": "day",
+        "start": "2026-09-22",
+        "end": "2026-09-22"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 600,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-custer-grace-coolidge-dams",
+      "period": {
+        "precision": "day",
+        "start": "2026-05-06",
+        "end": "2026-05-06"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 700,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-custer-grace-coolidge-dams",
+      "period": {
+        "precision": "day",
+        "start": "2026-06-23",
+        "end": "2026-06-23"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 800,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-custer-grace-coolidge-dams",
+      "period": {
+        "precision": "day",
+        "start": "2026-09-16",
+        "end": "2026-09-16"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 600,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-custer-lakota",
+      "period": {
+        "precision": "day",
+        "start": "2026-04-01",
+        "end": "2026-04-01"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 700,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-custer-lakota",
+      "period": {
+        "precision": "day",
+        "start": "2026-09-25",
+        "end": "2026-09-25"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 700,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-custer-legion",
+      "period": {
+        "precision": "day",
+        "start": "2026-03-17",
+        "end": "2026-03-17"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 400,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-custer-legion",
+      "period": {
+        "precision": "day",
+        "start": "2026-04-13",
+        "end": "2026-04-13"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 400,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-custer-legion",
+      "period": {
+        "precision": "day",
+        "start": "2026-05-22",
+        "end": "2026-05-22"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 400,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-custer-legion",
+      "period": {
+        "precision": "day",
+        "start": "2026-09-24",
+        "end": "2026-09-24"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 800,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-custer-mortenson-dreamcatcher-pond",
+      "period": {
+        "precision": "day",
+        "start": "2026-04-01",
+        "end": "2026-04-01"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 300,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-custer-powerline-draw",
+      "period": {
+        "precision": "day",
+        "start": "2026-11-06",
+        "end": "2026-11-06"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 125,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-custer-robbers-roost",
+      "period": {
+        "precision": "day",
+        "start": "2026-11-06",
+        "end": "2026-11-06"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 125,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-custer-spokane-fish-management-agreement",
+      "period": {
+        "precision": "day",
+        "start": "2026-05-27",
+        "end": "2026-05-27"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 100,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-custer-sylvan",
+      "period": {
+        "precision": "day",
+        "start": "2026-04-01",
+        "end": "2026-04-01"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 1200,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-custer-sylvan",
+      "period": {
+        "precision": "day",
+        "start": "2026-04-07",
+        "end": "2026-04-07"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 656,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-custer-sylvan",
+      "period": {
+        "precision": "day",
+        "start": "2026-04-08",
+        "end": "2026-04-08"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 544,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-custer-sylvan",
+      "period": {
+        "precision": "day",
+        "start": "2026-05-21",
+        "end": "2026-05-21"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 1200,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-custer-sylvan",
+      "period": {
+        "precision": "day",
+        "start": "2026-06-15",
+        "end": "2026-06-15"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 1200,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-custer-sylvan",
+      "period": {
+        "precision": "day",
+        "start": "2026-09-09",
+        "end": "2026-09-09"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 1600,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-custer-sylvan",
+      "period": {
+        "precision": "day",
+        "start": "2026-09-10",
+        "end": "2026-09-10"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 800,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-dewey-little-moreau-2",
+      "period": {
+        "precision": "day",
+        "start": "2026-10-14",
+        "end": "2026-10-14"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 960,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-douglas-armour-kids-fishing-pond",
+      "period": {
+        "precision": "day",
+        "start": "2026-10-14",
+        "end": "2026-10-14"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 980,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-fall-river-coldbrook",
+      "period": {
+        "precision": "day",
+        "start": "2026-03-23",
+        "end": "2026-03-23"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 1000,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-fall-river-coldbrook",
+      "period": {
+        "precision": "day",
+        "start": "2026-05-22",
+        "end": "2026-05-22"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 500,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-fall-river-coldbrook",
+      "period": {
+        "precision": "day",
+        "start": "2026-06-26",
+        "end": "2026-06-26"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 1000,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-fall-river-coldbrook",
+      "period": {
+        "precision": "day",
+        "start": "2026-10-08",
+        "end": "2026-10-08"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 500,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-fall-river-cottonwood-springs",
+      "period": {
+        "precision": "day",
+        "start": "2026-03-23",
+        "end": "2026-03-23"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 500,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-fall-river-cottonwood-springs",
+      "period": {
+        "precision": "day",
+        "start": "2026-06-26",
+        "end": "2026-06-26"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 500,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-fall-river-cottonwood-springs",
+      "period": {
+        "precision": "day",
+        "start": "2026-10-08",
+        "end": "2026-10-08"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 500,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-fall-river-edgemont-airport-south-pond",
+      "period": {
+        "precision": "day",
+        "start": "2026-04-01",
+        "end": "2026-04-01"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 200,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-fall-river-edgemont-airport-south-pond",
+      "period": {
+        "precision": "day",
+        "start": "2026-06-26",
+        "end": "2026-06-26"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 400,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-fall-river-edgemont-city-pond",
+      "period": {
+        "precision": "day",
+        "start": "2026-04-01",
+        "end": "2026-04-01"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 200,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-fall-river-edgemont-city-pond",
+      "period": {
+        "precision": "day",
+        "start": "2026-06-26",
+        "end": "2026-06-26"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 200,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-grant-flynn-pond",
+      "period": {
+        "precision": "day",
+        "start": "2026-03-31",
+        "end": "2026-03-31"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 705,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-grant-hunter-s-quarry",
+      "period": {
+        "precision": "day",
+        "start": "2026-04-01",
+        "end": "2026-04-01"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 497,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-hand-dakotah",
+      "period": {
+        "precision": "day",
+        "start": "2026-10-07",
+        "end": "2026-10-07"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 600,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-hanson-miller-fma",
+      "period": {
+        "precision": "day",
+        "start": "2026-10-06",
+        "end": "2026-10-06"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 1001,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-hughes-capitol-lake",
+      "period": {
+        "precision": "day",
+        "start": "2026-10-13",
+        "end": "2026-10-13"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 1356,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-hughes-capitol-lake",
+      "period": {
+        "precision": "day",
+        "start": "2026-10-14",
+        "end": "2026-10-14"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 234,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-hughes-mikkelson-pond",
+      "period": {
+        "precision": "day",
+        "start": "2026-10-12",
+        "end": "2026-10-12"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 678,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-lake-madison-cfp",
+      "period": {
+        "precision": "day",
+        "start": "2026-10-07",
+        "end": "2026-10-07"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 500,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-lawrence-cox",
+      "period": {
+        "precision": "day",
+        "start": "2026-01-27",
+        "end": "2026-01-27"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 327,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-lawrence-cox",
+      "period": {
+        "precision": "day",
+        "start": "2026-03-09",
+        "end": "2026-03-09"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 375,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-lawrence-cox",
+      "period": {
+        "precision": "day",
+        "start": "2026-04-09",
+        "end": "2026-04-09"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 420,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-lawrence-cox",
+      "period": {
+        "precision": "day",
+        "start": "2026-08-05",
+        "end": "2026-08-05"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 623,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-lawrence-cox",
+      "period": {
+        "precision": "day",
+        "start": "2026-09-22",
+        "end": "2026-09-22"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 288,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-lawrence-dalton",
+      "period": {
+        "precision": "day",
+        "start": "2026-04-08",
+        "end": "2026-04-08"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 600,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-lawrence-dalton",
+      "period": {
+        "precision": "day",
+        "start": "2026-07-10",
+        "end": "2026-07-10"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 450,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-lawrence-frawley-pond",
+      "period": {
+        "precision": "day",
+        "start": "2026-11-09",
+        "end": "2026-11-09"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 250,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-lawrence-iron-creek-lake",
+      "period": {
+        "precision": "day",
+        "start": "2026-04-07",
+        "end": "2026-04-07"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 600,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-lawrence-iron-creek-lake",
+      "period": {
+        "precision": "day",
+        "start": "2026-04-08",
+        "end": "2026-04-08"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 1488,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-lawrence-iron-creek-lake",
+      "period": {
+        "precision": "day",
+        "start": "2026-04-09",
+        "end": "2026-04-09"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 600,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-lawrence-iron-creek-lake",
+      "period": {
+        "precision": "day",
+        "start": "2026-04-10",
+        "end": "2026-04-10"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 1760,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-lawrence-iron-creek-lake",
+      "period": {
+        "precision": "day",
+        "start": "2026-09-15",
+        "end": "2026-09-15"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 1056,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-lawrence-mirror-lower",
+      "period": {
+        "precision": "day",
+        "start": "2026-02-12",
+        "end": "2026-02-12"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 361,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-lawrence-mirror-lower",
+      "period": {
+        "precision": "day",
+        "start": "2026-03-09",
+        "end": "2026-03-09"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 330,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-lawrence-mirror-lower",
+      "period": {
+        "precision": "day",
+        "start": "2026-04-09",
+        "end": "2026-04-09"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 558,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-lawrence-mirror-lower",
+      "period": {
+        "precision": "day",
+        "start": "2026-06-01",
+        "end": "2026-06-01"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 16,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-lawrence-mirror-lower",
+      "period": {
+        "precision": "day",
+        "start": "2026-09-09",
+        "end": "2026-09-09"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 472,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-lawrence-mirror-upper",
+      "period": {
+        "precision": "day",
+        "start": "2026-02-12",
+        "end": "2026-02-12"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 399,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-lawrence-mirror-upper",
+      "period": {
+        "precision": "day",
+        "start": "2026-03-09",
+        "end": "2026-03-09"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 330,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-lawrence-mirror-upper",
+      "period": {
+        "precision": "day",
+        "start": "2026-04-09",
+        "end": "2026-04-09"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 558,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-lawrence-mirror-upper",
+      "period": {
+        "precision": "day",
+        "start": "2026-08-05",
+        "end": "2026-08-05"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 656,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-lawrence-mirror-upper",
+      "period": {
+        "precision": "day",
+        "start": "2026-09-14",
+        "end": "2026-09-14"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 288,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-lawrence-reausaw",
+      "period": {
+        "precision": "day",
+        "start": "2026-04-14",
+        "end": "2026-04-14"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 1500,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-lawrence-reausaw",
+      "period": {
+        "precision": "day",
+        "start": "2026-09-21",
+        "end": "2026-09-21"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 500,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-lawrence-roubaix",
+      "period": {
+        "precision": "day",
+        "start": "2026-04-14",
+        "end": "2026-04-14"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 2500,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-lawrence-roubaix",
+      "period": {
+        "precision": "day",
+        "start": "2026-10-02",
+        "end": "2026-10-02"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 800,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-lawrence-strawberry-hill-pond",
+      "period": {
+        "precision": "day",
+        "start": "2026-04-09",
+        "end": "2026-04-09"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 330,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-lincoln-lake-ole-harrisburg",
+      "period": {
+        "precision": "day",
+        "start": "2026-10-07",
+        "end": "2026-10-07"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 500,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-lincoln-rollings-gpa",
+      "period": {
+        "precision": "day",
+        "start": "2026-10-14",
+        "end": "2026-10-14"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 814,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-lincoln-tea-south-cfp",
+      "period": {
+        "precision": "day",
+        "start": "2026-10-14",
+        "end": "2026-10-14"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 678,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-lincoln-tea-south-community-fishing-pond",
+      "period": {
+        "precision": "day",
+        "start": "2026-04-09",
+        "end": "2026-04-09"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 500,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-lincoln-worthing-cfp",
+      "period": {
+        "precision": "day",
+        "start": "2026-10-14",
+        "end": "2026-10-14"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 226,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-mcpherson-pudwill-cfp",
+      "period": {
+        "precision": "day",
+        "start": "2026-04-08",
+        "end": "2026-04-08"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 469,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-meade-sturgis-city-pond",
+      "period": {
+        "precision": "day",
+        "start": "2026-03-09",
+        "end": "2026-03-09"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 375,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-meade-sturgis-city-pond",
+      "period": {
+        "precision": "day",
+        "start": "2026-04-09",
+        "end": "2026-04-09"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 330,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-minnehaha-covell-lake",
+      "period": {
+        "precision": "day",
+        "start": "2026-10-05",
+        "end": "2026-10-05"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 1380,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-minnehaha-covell-lake",
+      "period": {
+        "precision": "day",
+        "start": "2026-10-12",
+        "end": "2026-10-12"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 814,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-minnehaha-family-park",
+      "period": {
+        "precision": "day",
+        "start": "2026-10-05",
+        "end": "2026-10-05"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 1840,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-minnehaha-family-park",
+      "period": {
+        "precision": "day",
+        "start": "2026-10-06",
+        "end": "2026-10-06"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 1840,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-minnehaha-family-park-urban-fishing-pond",
+      "period": {
+        "precision": "day",
+        "start": "2026-03-26",
+        "end": "2026-03-26"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 2405,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-minnehaha-family-park-urban-fishing-pond",
+      "period": {
+        "precision": "day",
+        "start": "2026-04-09",
+        "end": "2026-04-09"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 1595,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-minnehaha-outdoor-campus-east-pond",
+      "period": {
+        "precision": "day",
+        "start": "2026-10-12",
+        "end": "2026-10-12"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 904,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-pennington-battle-creek-reach-3",
+      "period": {
+        "precision": "day",
+        "start": "2026-04-22",
+        "end": "2026-04-22"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 200,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-pennington-boxelder-city-pond",
+      "period": {
+        "precision": "day",
+        "start": "2026-09-17",
+        "end": "2026-09-17"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 50,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-pennington-canyon",
+      "period": {
+        "precision": "day",
+        "start": "2026-02-27",
+        "end": "2026-02-27"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 1400,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-pennington-canyon",
+      "period": {
+        "precision": "day",
+        "start": "2026-03-19",
+        "end": "2026-03-19"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 600,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-pennington-canyon",
+      "period": {
+        "precision": "day",
+        "start": "2026-04-22",
+        "end": "2026-04-22"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 300,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-pennington-canyon",
+      "period": {
+        "precision": "day",
+        "start": "2026-05-29",
+        "end": "2026-05-29"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 700,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-pennington-canyon",
+      "period": {
+        "precision": "day",
+        "start": "2026-06-15",
+        "end": "2026-06-15"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 1300,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-pennington-canyon-lake",
+      "period": {
+        "precision": "day",
+        "start": "2026-09-21",
+        "end": "2026-09-21"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 700,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-pennington-canyon-lake",
+      "period": {
+        "precision": "day",
+        "start": "2026-09-28",
+        "end": "2026-09-28"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 1000,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-pennington-canyon-lake-park-ponds",
+      "period": {
+        "precision": "day",
+        "start": "2026-06-15",
+        "end": "2026-06-15"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 300,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-pennington-canyon-lake-park-ponds",
+      "period": {
+        "precision": "day",
+        "start": "2026-09-21",
+        "end": "2026-09-21"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 200,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-pennington-canyon-lake-park-ponds",
+      "period": {
+        "precision": "day",
+        "start": "2026-09-28",
+        "end": "2026-09-28"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 200,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-pennington-canyon-park-ponds",
+      "period": {
+        "precision": "day",
+        "start": "2026-02-27",
+        "end": "2026-02-27"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 400,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-pennington-canyon-park-ponds",
+      "period": {
+        "precision": "day",
+        "start": "2026-03-19",
+        "end": "2026-03-19"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 300,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-pennington-canyon-park-ponds",
+      "period": {
+        "precision": "day",
+        "start": "2026-04-28",
+        "end": "2026-04-28"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 300,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-pennington-canyon-park-ponds",
+      "period": {
+        "precision": "day",
+        "start": "2026-05-29",
+        "end": "2026-05-29"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 300,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-pennington-deerfield",
+      "period": {
+        "precision": "day",
+        "start": "2026-04-20",
+        "end": "2026-04-20"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 2333,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-pennington-deerfield",
+      "period": {
+        "precision": "day",
+        "start": "2026-04-21",
+        "end": "2026-04-21"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 1167,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-pennington-deerfield",
+      "period": {
+        "precision": "day",
+        "start": "2026-08-27",
+        "end": "2026-08-27"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 1408,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-pennington-deerfield",
+      "period": {
+        "precision": "day",
+        "start": "2026-08-28",
+        "end": "2026-08-28"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 1408,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-pennington-deerfield",
+      "period": {
+        "precision": "day",
+        "start": "2026-09-09",
+        "end": "2026-09-09"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 1276,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-pennington-horsethief",
+      "period": {
+        "precision": "day",
+        "start": "2026-03-18",
+        "end": "2026-03-18"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 1500,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-pennington-horsethief",
+      "period": {
+        "precision": "day",
+        "start": "2026-04-09",
+        "end": "2026-04-09"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 1500,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-pennington-horsethief",
+      "period": {
+        "precision": "day",
+        "start": "2026-06-15",
+        "end": "2026-06-15"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 1500,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-pennington-jackon-blvd-pond",
+      "period": {
+        "precision": "day",
+        "start": "2026-03-19",
+        "end": "2026-03-19"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 200,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-pennington-jackon-blvd-pond",
+      "period": {
+        "precision": "day",
+        "start": "2026-04-08",
+        "end": "2026-04-08"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 273,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-pennington-jackson-blvd-pond",
+      "period": {
+        "precision": "day",
+        "start": "2026-09-17",
+        "end": "2026-09-17"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 30,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-pennington-longview-pond",
+      "period": {
+        "precision": "day",
+        "start": "2026-11-09",
+        "end": "2026-11-09"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 250,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-pennington-major",
+      "period": {
+        "precision": "day",
+        "start": "2026-03-23",
+        "end": "2026-03-23"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 500,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-pennington-major",
+      "period": {
+        "precision": "day",
+        "start": "2026-05-12",
+        "end": "2026-05-12"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 400,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-pennington-major-lake",
+      "period": {
+        "precision": "day",
+        "start": "2026-09-15",
+        "end": "2026-09-15"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 200,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-pennington-medicine-mountain-boy-scout-camp",
+      "period": {
+        "precision": "day",
+        "start": "2026-04-15",
+        "end": "2026-04-15"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 200,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-pennington-medicine-mountain-boy-scout-camp",
+      "period": {
+        "precision": "day",
+        "start": "2026-06-10",
+        "end": "2026-06-10"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 350,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-pennington-medicine-mountain-boy-scout-camp",
+      "period": {
+        "precision": "day",
+        "start": "2026-09-18",
+        "end": "2026-09-18"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 200,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-pennington-memorial-pond",
+      "period": {
+        "precision": "day",
+        "start": "2026-03-19",
+        "end": "2026-03-19"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 330,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-pennington-memorial-pond",
+      "period": {
+        "precision": "day",
+        "start": "2026-04-08",
+        "end": "2026-04-08"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 400,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-pennington-memorial-pond",
+      "period": {
+        "precision": "day",
+        "start": "2026-09-21",
+        "end": "2026-09-21"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 400,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-pennington-mitchell",
+      "period": {
+        "precision": "day",
+        "start": "2026-03-23",
+        "end": "2026-03-23"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 200,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-pennington-mitchell",
+      "period": {
+        "precision": "day",
+        "start": "2026-05-12",
+        "end": "2026-05-12"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 200,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-pennington-mitchell",
+      "period": {
+        "precision": "day",
+        "start": "2026-09-15",
+        "end": "2026-09-15"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 200,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-pennington-newton-fork-dam",
+      "period": {
+        "precision": "day",
+        "start": "2026-03-23",
+        "end": "2026-03-23"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 150,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-pennington-newton-fork-dam",
+      "period": {
+        "precision": "day",
+        "start": "2026-05-12",
+        "end": "2026-05-12"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 300,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-pennington-newton-fork-dam",
+      "period": {
+        "precision": "day",
+        "start": "2026-09-15",
+        "end": "2026-09-15"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 150,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-pennington-outdoor-campus-west-display-pond",
+      "period": {
+        "precision": "day",
+        "start": "2026-03-19",
+        "end": "2026-03-19"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 150,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-pennington-outdoor-campus-west-display-pond",
+      "period": {
+        "precision": "day",
+        "start": "2026-04-08",
+        "end": "2026-04-08"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 191,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-pennington-outdoor-campus-west-display-pond",
+      "period": {
+        "precision": "day",
+        "start": "2026-05-07",
+        "end": "2026-05-07"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 100,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-pennington-outdoor-campus-west-display-pond",
+      "period": {
+        "precision": "day",
+        "start": "2026-05-29",
+        "end": "2026-05-29"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 150,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-pennington-outdoor-campus-west-display-pond",
+      "period": {
+        "precision": "day",
+        "start": "2026-06-15",
+        "end": "2026-06-15"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 300,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-pennington-outdoor-campus-west-display-pond",
+      "period": {
+        "precision": "day",
+        "start": "2026-09-03",
+        "end": "2026-09-03"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 150,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-pennington-outdoor-campus-west-display-pond",
+      "period": {
+        "precision": "day",
+        "start": "2026-09-17",
+        "end": "2026-09-17"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 150,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-pennington-outdoor-campus-west-display-pond",
+      "period": {
+        "precision": "day",
+        "start": "2026-09-28",
+        "end": "2026-09-28"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 150,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-pennington-outdoor-campus-west-display-pond",
+      "period": {
+        "precision": "day",
+        "start": "2026-10-26",
+        "end": "2026-10-26"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 150,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-pennington-pactola-reservoir",
+      "period": {
+        "precision": "day",
+        "start": "2026-03-09",
+        "end": "2026-03-09"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 2756,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-pennington-pactola-reservoir",
+      "period": {
+        "precision": "day",
+        "start": "2026-04-02",
+        "end": "2026-04-02"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 496,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-pennington-pactola-reservoir",
+      "period": {
+        "precision": "day",
+        "start": "2026-04-07",
+        "end": "2026-04-07"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 440,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-pennington-pactola-reservoir",
+      "period": {
+        "precision": "day",
+        "start": "2026-04-09",
+        "end": "2026-04-09"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 500,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-pennington-pactola-reservoir",
+      "period": {
+        "precision": "day",
+        "start": "2026-04-14",
+        "end": "2026-04-14"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 520,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-pennington-pactola-reservoir",
+      "period": {
+        "precision": "day",
+        "start": "2026-04-21",
+        "end": "2026-04-21"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 440,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-pennington-pactola-reservoir",
+      "period": {
+        "precision": "day",
+        "start": "2026-08-31",
+        "end": "2026-08-31"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 880,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-pennington-pactola-reservoir",
+      "period": {
+        "precision": "day",
+        "start": "2026-09-01",
+        "end": "2026-09-01"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 880,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-pennington-pactola-reservoir",
+      "period": {
+        "precision": "day",
+        "start": "2026-09-02",
+        "end": "2026-09-02"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 880,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-pennington-pactola-reservoir",
+      "period": {
+        "precision": "day",
+        "start": "2026-09-03",
+        "end": "2026-09-03"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 912,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-pennington-pactola-reservoir",
+      "period": {
+        "precision": "day",
+        "start": "2026-09-04",
+        "end": "2026-09-04"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 944,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-pennington-pactola-reservoir",
+      "period": {
+        "precision": "day",
+        "start": "2026-09-08",
+        "end": "2026-09-08"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 472,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-pennington-pactola-reservoir",
+      "period": {
+        "precision": "day",
+        "start": "2026-09-09",
+        "end": "2026-09-09"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 472,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-pennington-rapid-creek-section-3",
+      "period": {
+        "precision": "day",
+        "start": "2026-04-08",
+        "end": "2026-04-08"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 150,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-pennington-rapid-creek-section-3",
+      "period": {
+        "precision": "day",
+        "start": "2026-05-07",
+        "end": "2026-05-07"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 200,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-pennington-rapid-creek-section-3",
+      "period": {
+        "precision": "day",
+        "start": "2026-09-17",
+        "end": "2026-09-17"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 300,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-pennington-rapid-creek-section-6",
+      "period": {
+        "precision": "day",
+        "start": "2026-04-08",
+        "end": "2026-04-08"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 250,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-pennington-rapid-creek-section-6",
+      "period": {
+        "precision": "day",
+        "start": "2026-05-07",
+        "end": "2026-05-07"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 250,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-pennington-sheridan",
+      "period": {
+        "precision": "day",
+        "start": "2026-04-08",
+        "end": "2026-04-08"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 1488,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-pennington-sheridan",
+      "period": {
+        "precision": "day",
+        "start": "2026-04-13",
+        "end": "2026-04-13"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 1760,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-pennington-sheridan",
+      "period": {
+        "precision": "day",
+        "start": "2026-04-15",
+        "end": "2026-04-15"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 1760,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-pennington-sheridan",
+      "period": {
+        "precision": "day",
+        "start": "2026-10-15",
+        "end": "2026-10-15"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 5114,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-pennington-slate-creek-dam",
+      "period": {
+        "precision": "day",
+        "start": "2026-05-27",
+        "end": "2026-05-27"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 250,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-pennington-spring-creek-section-3",
+      "period": {
+        "precision": "day",
+        "start": "2026-03-24",
+        "end": "2026-03-24"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 800,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-pennington-spring-creek-section-3",
+      "period": {
+        "precision": "day",
+        "start": "2026-04-15",
+        "end": "2026-04-15"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 200,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-pennington-sunday-gulch-pond",
+      "period": {
+        "precision": "day",
+        "start": "2026-04-15",
+        "end": "2026-04-15"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 400,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-pennington-sunday-gulch-pond",
+      "period": {
+        "precision": "day",
+        "start": "2026-05-27",
+        "end": "2026-05-27"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 400,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-pennington-sunday-gulch-pond",
+      "period": {
+        "precision": "day",
+        "start": "2026-06-10",
+        "end": "2026-06-10"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 500,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-pennington-sunday-gulch-pond",
+      "period": {
+        "precision": "day",
+        "start": "2026-09-11",
+        "end": "2026-09-11"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 1000,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-perkins-us-forest-service-pasture-9",
+      "period": {
+        "precision": "day",
+        "start": "2026-04-13",
+        "end": "2026-04-13"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 600,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-perkins-us-forest-service-pasture-9",
+      "period": {
+        "precision": "day",
+        "start": "2026-10-09",
+        "end": "2026-10-09"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 600,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-sanborn-prior-lake-cfp",
+      "period": {
+        "precision": "day",
+        "start": "2026-10-07",
+        "end": "2026-10-07"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 500,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-sully-morris-milt-farm-pond",
+      "period": {
+        "precision": "day",
+        "start": "2026-10-12",
+        "end": "2026-10-12"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 678,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    },
+    {
+      "water_id": "sd-tripp-winner-city-pond",
+      "period": {
+        "precision": "day",
+        "start": "2026-10-20",
+        "end": "2026-10-20"
+      },
+      "species": "Rainbow Trout",
+      "status": "reported",
+      "count": 300,
+      "first_observed_at": "2026-12-19T16:44:41Z",
+      "last_observed_at": "2026-12-19T16:44:41Z"
+    }
+  ]
+}

@@ -567,6 +567,9 @@ SOURCE = StateSource(
     # or reshaped report, not a quiet year. From 2027 last year is read too.
     min_rows=150,
     publish_since=None,
+    # The owner accepted GFP's terms for the website only (docs/adr/0080), so
+    # South Dakota is left out of the snapshot the apps read.
+    in_apps=False,
     fetch=fetch,
     parse=parse,
 )

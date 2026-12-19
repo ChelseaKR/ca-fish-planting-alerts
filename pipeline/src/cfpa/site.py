@@ -42,6 +42,7 @@ from . import (
     guides,
     ics,
     indexnow,
+    lake_notice,
     llms,
     opendata,
     share_cards,
@@ -877,6 +878,8 @@ def _water_view(
         "county": w["counties"][0] if w["counties"] else "",
         "region_name": REGION_NAME_BY_CODE.get(w["region"], w["region"]),
         "cdfw_map_url": w["cdfw_map_url"],
+        # The same water on Lake Notice, or None (cfpa.lake_notice).
+        "lake_notice": lake_notice.link_for(w),
         "other_names": ", ".join(other_names) if other_names else "",
         "last_listed_label": w["last_listed_week"]["label"]
         if w["last_listed_week"]
@@ -2254,6 +2257,38 @@ def _fit_names(prefix: str, names: list[str], suffix: str, limit: int) -> str | 
     return None
 
 
+def _species_counts(n_this: int, n_next: int) -> str:
+    """How many waters are scheduled this week and next, for a description.
+    A week with none is left out: "and 0 next week" printed a count for a
+    week CDFW may simply not have posted yet."""
+    this_week = f"{_plural(n_this, 'water', 'waters')} scheduled this week"
+    if n_this and n_next:
+        return f"{this_week} and {n_next} next week"
+    if n_this:
+        return this_week
+    return f"{_plural(n_next, 'water', 'waters')} scheduled next week"
+
+
+def _county_title(county: str, species: str) -> str:
+    """The title, within ``WATER_TITLE_MAX``: the county, then the words its
+    searchers type. In Search Console's US rows for the 90 days to 2026-12-17,
+    Fresno County's page was shown for "fresno trout plant", "trout stocking
+    fresno" and "fresno fish planting schedule" at an average position of 9,
+    under a 74-character title that a result cut before its end. A long
+    county drops "plants", and a county with two species says "fish"."""
+    place = f"{county} County"
+    return site_states.fit_title(
+        [
+            f"{place} {species} plants & stocking schedule",
+            f"{place} {species} stocking schedule",
+            f"{place} fish stocking schedule",
+            f"{place} stocking schedule",
+        ],
+        SITE_NAME,
+        WATER_TITLE_MAX,
+    )
+
+
 def _county_description(
     county: str,
     *,
@@ -2414,10 +2449,7 @@ def _render_county_page(
     # Soonest week first, then alphabetical.
     later_rows.sort(key=lambda r: (r["week"], r["name"], r["slug"], r["species"]))
     trail = [ctx.home_crumb, ctx.counties_crumb, (f"{county} County", page_url)]
-    title = (
-        f"{county} County {species} planting schedule: fish plants this week"
-        f" | {SITE_NAME}"
-    )
+    title = _county_title(county, species)
     next_week = later_rows[0]["week"] if later_rows else ""
     next_names = sorted(
         {r["name"] for r in later_rows if r["week"] == next_week},
@@ -2790,10 +2822,8 @@ def _render_species_page(
     html = ctx.env.get_template("species.html.jinja").render(
         title=title,
         description=(
-            f"California {word} stocking schedule: "
-            f"{_plural(n_this, 'water', 'waters')} scheduled this week and "
-            f"{n_next} next week, by CDFW region and county, with each "
-            "water's history."
+            f"California {word} stocking schedule: {_species_counts(n_this, n_next)}"
+            ", by CDFW region and county, with each water's history."
             if n_this or n_next
             else f"California {word} stocking schedule: no water is on CDFW's "
             f"schedule for this week or next. {_plural(water_total, 'water', 'waters')} "

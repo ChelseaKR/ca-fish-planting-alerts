@@ -407,29 +407,27 @@ def _hub_description(
     """A hub's meta description. With a winter section it names the winter
     (DECISIONS 0070), as long as the whole line fits ``HUB_DESCRIPTION_MAX``
     with the agency's full name or else its short name; otherwise it is the
-    line every hub had before."""
+    plain line. The plain line takes the short name too when the full name
+    runs past the limit (New York's ran to 175 characters)."""
     wd = words(state)
     doing = (
         f"has {wd['verb']} {species} stocking" if schedule else f"has stocked {species}"
     )
     where = f" in {state['name']}: this week, "
-    plain = (
-        f"Where {state['agency']['name']} {doing}{where}"
-        + ("what is coming up" if schedule else "recent stockings")
-        + f", and the stocking history of all {state['waters_count']} waters."
-    )
-    if winter is None:
-        return plain
-    tail = (
-        f"winter dates at {winter['water_count']} waters through "
-        f"{winter['end_label']}, and the stocking history of all "
-        f"{state['waters_count']} waters."
-    )
-    for agency in (state["agency"]["name"], state["agency"]["short_name"]):
-        line = f"Where {agency} {doing}{where}{tail}"
-        if len(line) <= HUB_DESCRIPTION_MAX:
-            return line
-    return plain
+    agencies = (state["agency"]["name"], state["agency"]["short_name"])
+    plain_tail = (
+        "what is coming up" if schedule else "recent stockings"
+    ) + f", and the stocking history of all {state['waters_count']} waters."
+    tails = [plain_tail]
+    if winter is not None:
+        tails.insert(
+            0,
+            f"winter dates at {winter['water_count']} waters through "
+            f"{winter['end_label']}, and the stocking history of all "
+            f"{state['waters_count']} waters.",
+        )
+    lines = [f"Where {a} {doing}{where}{t}" for t in tails for a in agencies]
+    return next((x for x in lines if len(x) <= HUB_DESCRIPTION_MAX), lines[-1])
 
 
 def _state_common(
@@ -720,11 +718,19 @@ def _render_hub(
     species = _species_word([p for w in waters for p in w["plants"]])
     schedule = state["semantics"] in ("schedule", "plan")
     wd = words(state)
-    title = (
+    head = (
         f"{state['name']} {species} stocking {wd['kind']}"
         if schedule
         else f"{state['name']} {species} stocking report"
-    ) + f", from {state['agency']['short_name']} | {ctx.site_name}"
+    )
+    # The agency's name gives way before the title runs past the limit:
+    # Massachusetts' was 68 characters and Michigan's 63.
+    agency = state["agency"]["short_name"]
+    title = fit_title(
+        [f"{head}, from {agency}", f"{head}, {agency}", head],
+        ctx.site_name,
+        ctx.title_max,
+    )
     trail = [*_trail_root(ctx), (state["name"], page_url)]
     html = ctx.env.get_template("state_hub.html.jinja").render(
         title=title,

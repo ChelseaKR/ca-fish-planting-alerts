@@ -261,6 +261,10 @@ This repository was republished with a new history on 2026-09-18
   headless Chrome set it), so local builds and scripted checks are not
   counted as visits, and neither are their link and App Store clicks.
   Nothing on any page, the opt-out or the privacy policy changes.
+- Site: on lake, pond and reservoir pages the four gear searches now list
+  "Trout dough bait" and "Fishing bobbers" before "Trout rod and reel combo"
+  (ADR 0079). Same four links, words, tag and disclosure; only the order
+  changes.
 - CI: `publish-health` fails its run when the live site is unhealthy (ADR
   0076). It still opens or updates its issue, and still closes it on
   recovery; until now the run stayed green and the issue (#168) was the

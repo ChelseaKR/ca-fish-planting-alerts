@@ -718,6 +718,20 @@ def test_every_gear_set_keeps_the_copy_rules_and_the_count() -> None:
     ]
 
 
+def test_still_water_gear_lists_bait_and_bobbers_before_the_rod() -> None:
+    """ADR 0079. Same four searches as before, bait and bobbers first."""
+    assert [label for label, _ in site.STILL_WATER_GEAR] == [
+        "Trout dough bait",
+        "Fishing bobbers",
+        "Trout rod and reel combo",
+        "Landing net for trout",
+    ]
+    assert [g["label"] for g in site.gear_links(kind="still")][:2] == [
+        "Trout dough bait",
+        "Fishing bobbers",
+    ]
+
+
 def _water_name(path: Path) -> str:
     m = re.search(
         r'id="gear-heading">Gear for this water</h2>\s*<p>\s*Planning a trip to (.+?)\?',

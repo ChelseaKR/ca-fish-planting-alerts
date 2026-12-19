@@ -376,10 +376,12 @@ GEAR_CATEGORIES: tuple[tuple[str, str], ...] = (
 # (cfpa.water_kind, DECISIONS 0045): at a lake, pond or reservoir, bait under
 # a bobber; on a river or creek, spinners and waders. Same count as the
 # general four, still categories, never a product.
+# Bait and bobbers lead at still water (ADR 0079): someone checking a park
+# lake's stocking most likely owns a rod already.
 STILL_WATER_GEAR: tuple[tuple[str, str], ...] = (
-    ("Trout rod and reel combo", "trout rod and reel combo"),
     ("Trout dough bait", "trout dough bait"),
     ("Fishing bobbers", "fishing bobbers"),
+    ("Trout rod and reel combo", "trout rod and reel combo"),
     ("Landing net for trout", "trout landing net"),
 )
 MOVING_WATER_GEAR: tuple[tuple[str, str], ...] = (

@@ -36,6 +36,7 @@ from zoneinfo import ZoneInfo
 import jinja2
 
 from . import ics, state_coverage
+from .freshness import DEFAULT_MAX_READ_AGE_DAYS
 from .states import SOURCES
 from .thin import is_thin
 from .water_kind import WaterKind, water_kind
@@ -653,6 +654,37 @@ def stale_copy_sentence(state: dict[str, Any]) -> str:
     )
 
 
+def manual_old_sentence(state: dict[str, Any]) -> str:
+    """Say plainly when a hand-loaded file (DECISIONS 0061) is older than the
+    freshness allowance (DECISIONS 0065) at the latest check.
+
+    The download date alone reads as current: a page that lists next month's
+    dates from a file three weeks old must say the agency may have changed
+    them. The age is measured from the data itself (download time to the
+    latest check), never from the build's clock, so a rebuild of the same
+    data says the same thing. Empty while the file is within the allowance.
+    """
+    if state["source"].get("read_method") != "manual":
+        return ""
+    allowed = SOURCES[state["code"]].max_read_age_days
+    if allowed is None:
+        allowed = DEFAULT_MAX_READ_AGE_DAYS
+    downloaded = dt.datetime.fromisoformat(
+        state["source"]["fetched_at"].replace("Z", "+00:00")
+    )
+    checked = dt.datetime.fromisoformat(
+        state["checks"]["last_attempt_at"].replace("Z", "+00:00")
+    )
+    if checked - downloaded <= dt.timedelta(days=allowed):
+        return ""
+    short = state["agency"]["short_name"]
+    kind = "report" if state["semantics"] == "report" else words(state)["kind"]
+    return (
+        f"That file is more than {allowed} days old, so {short} may have "
+        f"changed its {kind} since then."
+    )
+
+
 def _freshness(state: dict[str, Any]) -> dict[str, Any]:
     """How a state page words its data's age.
 
@@ -679,6 +711,7 @@ def _freshness(state: dict[str, Any]) -> dict[str, Any]:
             )
     return {
         "manual_sentence": sentence,
+        "manual_old_sentence": manual_old_sentence(state) if manual else "",
         "stale_copy_sentence": stale_copy_sentence(state)
         if failed and not manual
         else "",

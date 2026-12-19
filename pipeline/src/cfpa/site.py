@@ -50,6 +50,7 @@ from . import (
     weeks,
 )
 from . import push as push_mod
+from . import search_names as search_names_mod
 from .snapshot import week_of
 from .states import registered_sources
 from .thin import is_thin
@@ -836,6 +837,7 @@ def _water_view(
     source_week_start: str,
     shared_name: bool = False,
     usgs_name: str | None = None,
+    search_names: tuple[str, ...] = (),
 ) -> dict[str, Any]:
     plants_sorted = sorted(w["plants"], key=lambda p: p["week"]["start"], reverse=True)
     other_names = [n for n in w["aliases"] if n != w["name"]]
@@ -853,6 +855,10 @@ def _water_view(
     species = species_phrase({p["species"] for p in w["plants"]})
     place = f"{w['name']} ({county_phrase(w['counties'])})"
     also = usgs_lake_name(w["name"], usgs_name)
+    # Reviewed search names (search_names.names_for), less any name the
+    # page already shows as CDFW's own or USGS's.
+    shown = {n.casefold() for n in [w["name"], also, *other_names] if n}
+    aka = [n for n in search_names if n.casefold() not in shown]
     return {
         "slug": w["slug"],
         "name": w["name"],
@@ -870,6 +876,11 @@ def _water_view(
         "search_place": (
             f"{w['name']} ({also}, {county_phrase(w['counties'])})" if also else place
         ),
+        # The reviewed names people search for this water by, joined for a
+        # sentence ("Prado Park or Prado Regional Park"), or "". The lede and
+        # description say "also known as"; the title and h1 keep CDFW's name.
+        "search_names": aka,
+        "also_known_as": search_names_mod.joined(aka),
         "county_phrase": county_phrase(w["counties"]),
         "species": species,
         "counties": counties,
@@ -1335,6 +1346,13 @@ def _water_description(view: dict[str, Any], *, source_week_label: str) -> str:
         status = "no week currently listed."
     weeks = _plural(view["listed_week_count"], "week", "weeks")
     head = f"{view['search_place']} {view['species']} stocking schedule: {status}"
+    # A reviewed search name goes right after the schedule, and only when
+    # it fits within the limit.
+    aka = (
+        f" Also known as {view['also_known_as']}." if view.get("also_known_as") else ""
+    )
+    if len(head) + len(aka) <= WATER_DESCRIPTION_MAX:
+        head += aka
     # Longest tail that keeps the whole description within the limit.
     tails = (
         f" CDFW planting history, {weeks} on record, and a calendar feed.",
@@ -3263,6 +3281,7 @@ def build_site(
     snapshot_v2: dict[str, Any] | None = None,
     ads: ads_mod.AdsConfig | None = None,
     usgs_lake_names: dict[int, str] | None = None,
+    search_names: dict[int, search_names_mod.SearchNames] | None = None,
     build_date: dt.date | None = None,
     push: push_mod.PushConfig | None = None,
     gift_guide: bool | None = None,
@@ -3315,6 +3334,11 @@ def build_site(
     ``cli.run``) maps a CDFW stock id to the geocoder's USGS match. A water
     whose USGS name is its CDFW name with "Lake" moved to the front shows
     both on its page (``usgs_lake_name``). None changes nothing.
+
+    ``search_names`` (``search_names.load_search_names``, passed by
+    ``cli.run``) holds the reviewed names people search for a water by. A
+    water whose CDFW name still matches its entry says "also known as" those
+    names in its lede and description. None changes nothing.
     """
     # Checked before anything is written: a bad ID must not half-build.
     ga4_measurement_id = ga4_measurement_id_or_none(ga4_measurement_id)
@@ -3439,6 +3463,9 @@ def build_site(
             source_week_start=source_week_start,
             shared_name=name_counts[w["name"]] > 1,
             usgs_name=(usgs_lake_names or {}).get(w["cdfw_stock_id"]),
+            search_names=search_names_mod.names_for(
+                search_names, w["cdfw_stock_id"], w["name"]
+            ),
         )
         for w in snapshot["waters"]
     }

@@ -11,6 +11,15 @@ This repository was republished with a new history on 2026-09-18
 
 ## [Unreleased]
 
+### Added
+
+- Site: eight California water pages say the name people search for them
+  by, from a reviewed table (`pipeline/data/water_search_names.json`), for
+  example "It is also known as Lake Skinner." on Skinner Lake's page. The
+  lede always carries it and the description does when it fits; the title
+  and heading keep CDFW's name. A page drops the name if CDFW renames the
+  water. Wording is a draft pending review.
+
 ### Changed
 
 - Site: the general four gear searches offer "Trout dough bait" in place of

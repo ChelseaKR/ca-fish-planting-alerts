@@ -26,6 +26,13 @@
     {%- endif -%}
   </p>
   {% include "_calendar_subscribe.html.jinja" %}
+  {#- ADR 0081: a water on the schedule this week or later has a matched
+      bring list further down. One in-page link, after the calendar box, that
+      says the list's links are affiliate links before anyone follows it
+      (the pattern of the /gifts/ line, DECISIONS 0072). -#}
+  {% if bring is defined and bring %}
+  <p class="bring-jump" id="bring-jump"><a href="#gear-heading">What to bring to {{ water.name }}</a>: a short list further down this page. Its links are affiliate links to Amazon.</p>
+  {% endif %}
   <dl>
     <dt>Last on the schedule</dt>
     <dd>{{ water_status.last_sentence|time_dates }}</dd>

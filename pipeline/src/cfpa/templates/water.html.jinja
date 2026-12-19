@@ -80,8 +80,18 @@
 {# The gear block sits right after the schedule table (DECISIONS 0045), about
    two phone screens down. Below "About this water" it was about four. #}
 {% if gear_links %}
+{# On the schedule this week or later: the four are matched to that week's
+   species, the kind of water and the season (ADR 0081), and the heading and
+   the sentence before the fixed text say which week. Otherwise the fixed
+   four, as before. #}
+{% if bring %}
+{% set gear_heading = "What to bring to " ~ water.name %}
+{% set gear_intro = water.name ~ (" is on CDFW's schedule this week, the week of " if bring.this_week else " is next on CDFW's schedule the week of ") ~ bring.week ~ ". Plants are subject to change. This short list is for " ~ bring.fits ~ "." %}
+{% set gear_noun = bring.fish %}
+{% else %}
 {% set gear_heading = "Gear for this water" %}
 {% set gear_intro = "Planning a trip to " ~ water.name ~ "?" %}
+{% endif %}
 {% set gear_placement = "water" %}
 {% include "_gear_block.html.jinja" %}
 {% endif %}

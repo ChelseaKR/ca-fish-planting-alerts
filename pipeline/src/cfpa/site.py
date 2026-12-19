@@ -424,6 +424,188 @@ def gear_links(
     return [{"label": label, "url": amazon_search_url(terms)} for label, terms in pairs]
 
 
+# The bring list (ADR 0081): a California water page whose water is on
+# CDFW's schedule this week or later swaps the fixed four for four searches
+# matched to that scheduled week: the species CDFW lists for it, whether the
+# water is still or moving, and the season the week starts in. Each entry is
+# a label, the search terms, and our own words for why it helps. Still four
+# links, still category searches: no product, brand, price, rating or image,
+# and nothing here says an item was tried. The page's own data and the weekly
+# rollover decide every word, so the page never changes while its lastmod
+# says it did not (0040).
+BringItem = tuple[str, str, str]
+_BRING_COMBO: BringItem = (
+    "Trout rod and reel combo",
+    "trout rod and reel combo",
+    "A light spinning rod around six to seven feet is a common choice for trout.",
+)
+_BRING_NET_WHY = "A landing net helps bring a fish in without losing it."
+_BRING_TROUT_NET: BringItem = (
+    "Landing net for trout",
+    "trout landing net",
+    _BRING_NET_WHY,
+)
+BRING_TROUT: dict[WaterKind | None, tuple[BringItem, ...]] = {
+    "still": (
+        (
+            "Trout dough bait",
+            "trout dough bait",
+            "Many anglers fish it under a bobber or near the bottom for planted "
+            "trout. Some waters do not allow bait, so check the water's rules "
+            "before you buy.",
+        ),
+        (
+            "Fishing bobbers",
+            "fishing bobbers",
+            "A small bobber holds the bait up off the bottom and shows a bite.",
+        ),
+        _BRING_COMBO,
+        _BRING_TROUT_NET,
+    ),
+    "moving": (
+        (
+            "Trout spinners and spoons",
+            "trout spinners spoons assortment",
+            "Small spinners and spoons are common lures for casting in moving "
+            "water, and they fit in a pocket.",
+        ),
+        _BRING_COMBO,
+        (
+            "Fishing waders",
+            "fishing waders",
+            "Waders are for wading shallow, slow water. Stay out of fast or "
+            "deep water.",
+        ),
+        _BRING_TROUT_NET,
+    ),
+    None: (
+        (
+            "Trout dough bait",
+            "trout dough bait",
+            "Many anglers use dough bait for planted trout. Some waters do not "
+            "allow bait, so check the water's rules before you buy.",
+        ),
+        (
+            "Trout lure and tackle assortment",
+            "trout lure tackle assortment",
+            "Small spinners, spoons, hooks and split shot cover the common ways "
+            "of fishing for planted trout.",
+        ),
+        _BRING_COMBO,
+        _BRING_TROUT_NET,
+    ),
+}
+BRING_CATFISH: tuple[BringItem, ...] = (
+    (
+        "Catfish bait",
+        "catfish bait",
+        "Prepared catfish baits are a common choice, fished on the bottom. "
+        "Check the water's rules on bait before you buy.",
+    ),
+    (
+        "Circle hooks",
+        "circle hooks",
+        "Circle hooks usually hook the fish in the corner of the mouth, which "
+        "makes release easier.",
+    ),
+    (
+        "Catfish rod and reel combos",
+        "catfish rod and reel combo",
+        "Catfish run bigger and pull harder than trout, so many anglers use a "
+        "stouter rod and heavier line.",
+    ),
+    ("Fishing landing net", "fishing landing net", _BRING_NET_WHY),
+)
+# Season by the month the scheduled week starts in: calendar months, not a
+# CDFW term (0040 draws winter the same way). October has no entry, and the
+# list then keeps its fourth item: a season is never guessed.
+BRING_SEASON_BY_MONTH: dict[int, str] = {
+    **dict.fromkeys(WINTER_MONTHS, "winter"),
+    **dict.fromkeys((3, 4, 5), "spring"),
+    **dict.fromkeys((6, 7, 8, 9), "summer"),
+}
+BRING_SEASON_ITEM: dict[str, BringItem] = {
+    "winter": (
+        "Insulated fishing gloves",
+        "insulated fishing gloves",
+        "Winter mornings at the water can be cold, and wet hands get cold fast.",
+    ),
+    "spring": (
+        "Packable rain jacket",
+        "packable rain jacket",
+        "Spring weather can change within hours. A light shell blocks wind and "
+        "rain and packs small.",
+    ),
+    "summer": (
+        "Polarized sunglasses",
+        "polarized fishing sunglasses",
+        "They cut the glare off the water, so it is easier to see into it.",
+    ),
+}
+_BRING_PLACE: dict[WaterKind | None, str] = {
+    "still": " at a lake or pond",
+    "moving": " on a river or creek",
+    None: "",
+}
+
+
+def bring_list(
+    *, species: set[str], kind: WaterKind | None, week_start: str
+) -> dict[str, Any] | None:
+    """The matched four for a water scheduled the week of ``week_start``, or
+    ``None`` when the species CDFW lists for that week is one this list has
+    no entry for (the page then keeps the fixed four).
+
+    ``species`` is what the schedule lists for that week. Trout decides when
+    it is among them; catfish alone gets the catfish four. When the week
+    starts in a month with a season, that season's item takes the place of
+    the landing net, so the count stays four.
+    """
+    if "Trout" in species:
+        fish, base = "trout", BRING_TROUT[kind]
+    elif species == {"Catfish"}:
+        fish, base = "catfish", BRING_CATFISH
+    else:
+        return None
+    season = BRING_SEASON_BY_MONTH.get(dt.date.fromisoformat(week_start).month, "")
+    entries = (*base[:-1], BRING_SEASON_ITEM[season]) if season else base
+    return {
+        "fish": fish,
+        "season": season,
+        "week": week_start,
+        # "for fishing for trout at a lake or pond in winter"
+        "fits": f"fishing for {fish}{_BRING_PLACE[kind]}"
+        + (f" in {season}" if season else ""),
+        "links": [
+            {"label": label, "url": amazon_search_url(terms), "why": why}
+            for label, terms, why in entries
+        ],
+    }
+
+
+def water_bring_list(
+    w: dict[str, Any], *, source_week_start: str
+) -> dict[str, Any] | None:
+    """``bring_list`` for the soonest week, this one or later, in which CDFW's
+    schedule lists ``w``; ``None`` when it lists none."""
+    weeks = sorted(
+        p["week"]["start"]
+        for p in w["plants"]
+        if p["status"] == "listed" and p["week"]["start"] >= source_week_start
+    )
+    if not weeks:
+        return None
+    species = {
+        p["species"]
+        for p in w["plants"]
+        if p["status"] == "listed" and p["week"]["start"] == weeks[0]
+    }
+    found = bring_list(species=species, kind=water_kind(w["name"]), week_start=weeks[0])
+    if found:
+        found["this_week"] = weeks[0] == source_week_start
+    return found
+
+
 # The "What to bring" guide at /gear/ (DECISIONS 0030). Section key, then
 # (label, search terms) pairs. Searches for a category, never a product, so
 # the page names no brand, price, rating or image. The prose around them lives
@@ -2122,6 +2304,9 @@ def _render_water_page(
     # Fewer than two dated rows: noindex,follow, no gear block, and out of
     # the sitemap (build_site asks the same function; DECISIONS 0041).
     thin = is_thin(w["plants"], f"/water/{w['slug']}/")
+    bring = (
+        None if thin else water_bring_list(w, source_week_start=ctx.source_week_start)
+    )
     # The region links are navigation, not this water's data: they are left
     # out of the lastmod (docs: a new water in the region can change them
     # without moving this date, a known under-report). Computed before the
@@ -2154,7 +2339,12 @@ def _render_water_page(
         breadcrumb=_relative_trail(trail, base_url=base_url, root="../../"),
         water=view,
         water_map=_water_map(point),
-        gear_links=[] if thin else gear_links(kind=water_kind(w["name"])),
+        gear_links=[]
+        if thin
+        else (bring["links"] if bring else gear_links(kind=water_kind(w["name"]))),
+        # The matched list for a water on the schedule this week or later
+        # (ADR 0081); None keeps the fixed four and their heading.
+        bring=bring,
         affiliate_rel=AFFILIATE_LINK_REL,
         # The holiday line to /gifts/ under the gear block (DECISIONS 0072).
         # Like the region links, it is not this water's data, so it is left

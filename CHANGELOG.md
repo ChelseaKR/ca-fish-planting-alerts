@@ -13,6 +13,14 @@ This repository was republished with a new history on 2026-09-18
 
 ### Changed
 
+- Site: a California water page whose water is on CDFW's schedule this week
+  or later heads its gear block "What to bring to" the water and matches its
+  four Amazon searches to that week: the species listed, lake or river, and
+  the season (ADR 0081). Each link gains a sentence of why it helps, and the
+  status block gains one in-page link to the list. Same pages, same count of
+  links, same tag, disclosure and rel values; every other page is unchanged.
+  The privacy page says "a short list of gear links" in place of naming the
+  old heading.
 - Site: the general four gear searches offer "Trout dough bait" in place of
   "Fishing waders" (ADR 0078). They show on the home page, `/county/`, county
   pages and water pages whose name says neither still nor moving water,

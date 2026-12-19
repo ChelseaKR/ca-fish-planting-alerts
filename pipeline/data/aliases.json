@@ -1361,6 +1361,15 @@
       "reviewed": false
     },
     {
+      "cdfw_stock_id": 12493,
+      "canonical_name": "Bullards Bar Reservoir",
+      "slug": "bullards-bar-reservoir",
+      "aliases": [
+        "Bullards Bar Reservoir"
+      ],
+      "reviewed": false
+    },
+    {
       "cdfw_stock_id": 12920,
       "canonical_name": "Prosser Reservoir",
       "slug": "prosser-reservoir",

@@ -2,19 +2,19 @@
  "schema": "cfpa-ca-last-good-v1",
  "source": {
   "url": "https://nrm.dfg.ca.gov/FishPlants/PublicPlantSearch",
-  "fetched_at": "2026-12-18T13:21:50Z",
+  "fetched_at": "2026-12-19T01:19:41Z",
   "stated_today": "2026-12-13",
   "stated_period": {
    "start": "2025-12-13",
    "end": "2026-12-27"
   },
-  "content_sha256": "7efc5c6654ce601a9c79dcca8050ab1ff39efc89d13a39ee3b0e6c4610821b9c"
+  "content_sha256": "8204236399e52b3a13cd107d31c6c69911c6a7c406957623afa3968e0230c577"
  },
  "checks": {
-  "last_attempt_at": "2026-12-18T13:21:50Z",
+  "last_attempt_at": "2026-12-19T01:19:41Z",
   "last_attempt_ok": true
  },
- "plant_count": 1922,
+ "plant_count": 1924,
  "water_counties": {
   "125": [
    "Modoc"
@@ -457,6 +457,9 @@
   ],
   "12470": [
    "Nevada"
+  ],
+  "12493": [
+   "Yuba"
   ],
   "13199": [
    "Nevada"

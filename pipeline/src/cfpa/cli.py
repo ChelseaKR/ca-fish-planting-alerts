@@ -534,6 +534,9 @@ def run(
         locations=_load_locations(locations_path),
     )
     snapshot_v2_mod.validate_snapshot_v2(snap_v2, v2_schema_path)
+    # What the apps read leaves out website-only states (docs/adr/0080).
+    app_v2 = snapshot_v2_mod.for_apps(snap_v2)
+    snapshot_v2_mod.validate_snapshot_v2(app_v2, v2_schema_path)
 
     _write_california(
         california,
@@ -551,7 +554,7 @@ def run(
             json.dumps(snap, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
         )
         (snap_dir / "v2.json").write_text(
-            json.dumps(snap_v2, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
+            json.dumps(app_v2, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
         )
         site_mod.build_site(
             snap,

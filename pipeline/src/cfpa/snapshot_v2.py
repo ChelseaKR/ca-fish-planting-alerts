@@ -414,6 +414,24 @@ def _check_plant(w: dict[str, Any], p: dict[str, Any], state: dict[str, Any]) ->
         )
 
 
+def for_apps(snap: dict[str, Any]) -> dict[str, Any]:
+    """The snapshot as written to ``snapshot/v2.json``, which the apps read:
+    every state except those kept to the website (``StateSource.in_apps``).
+    The site is built from the whole snapshot. Unchanged when no state is
+    website-only, so the file is byte-identical to before."""
+    web_only = {code for code, source in SOURCES.items() if not source.in_apps}
+    if not web_only:
+        return snap
+    kept = [w for w in snap["waters"] if w["state"] not in web_only]
+    ids = {w["id"] for w in kept}
+    return {
+        **snap,
+        "states": [s for s in snap["states"] if s["code"] not in web_only],
+        "waters": kept,
+        "this_week": [e for e in snap["this_week"] if e["water_id"] in ids],
+    }
+
+
 def check_invariants(snap: dict[str, Any]) -> None:
     """Rules JSON Schema can't state. Raises SnapshotV2Error."""
     states = {s["code"]: s for s in snap["states"]}

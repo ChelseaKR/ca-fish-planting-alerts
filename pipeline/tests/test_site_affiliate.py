@@ -706,6 +706,16 @@ def test_control_a_wrong_agency_in_the_sentence_is_noticed(tmp_path: Path) -> No
 # ---- gear that fits the water (DECISIONS 0045)
 
 
+def test_the_general_four_offer_dough_bait_and_not_waders() -> None:
+    """ADR 0078. A river or creek still offers waders."""
+    general = {g["label"]: g["url"] for g in site.gear_links()}
+    assert general["Trout dough bait"] == (
+        "https://www.amazon.com/s?k=trout+dough+bait&tag=trouttruck-20"
+    )
+    assert "Fishing waders" not in general
+    assert "Fishing waders" in [g["label"] for g in site.gear_links(kind="moving")]
+
+
 def test_every_gear_set_keeps_the_copy_rules_and_the_count() -> None:
     for pairs in (site.GEAR_CATEGORIES, site.STILL_WATER_GEAR, site.MOVING_WATER_GEAR):
         assert len(pairs) == len(site.GEAR_CATEGORIES)

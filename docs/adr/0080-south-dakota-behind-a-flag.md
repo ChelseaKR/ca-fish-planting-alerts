@@ -1,7 +1,8 @@
 # 0080. South Dakota is built and tested behind a flag that is off
 
-- Status: proposed (pending owner)
+- Status: accepted (terms accepted for the website only; flag still off)
 - Date: 2026-12-19
+- Approved by: Chelsea Kelly-Reif, 2026-12-19
 
 ## Context
 
@@ -22,6 +23,21 @@ do not forbid reuse, and its data host allows our reader:
   phrase that made Utah "ask first". Trout Truck's website is free and
   informational, but it carries gear links and a tip line, so whether the
   phrase covers it is the owner's call. DECISIONS 0004: unknown is not used.
+
+## Owner decision, 2026-12-19
+
+Chelsea accepted GFP's terms for the free Trout Truck website only, and not
+for any app. The terms she accepted (https://gfp.sd.gov/disclaimer/, read
+2026-12-19): "Anyone may view, copy or distribute information found on the
+State's website for personal or informational use without owing an
+obligation to the State." The same page says the State "makes no warranty
+that the materials contained within this information are free from
+copyright claims or other restrictions or limitations on free use or
+display." Any app use of South Dakota's data needs a new decision.
+
+The flag goes on only after one successful read of the report list and the
+report PDF from a GitHub-hosted runner, in a separate change. This change
+keeps the flag off.
 
 ## Decision
 

@@ -2,12 +2,11 @@
 of stockings done. Built and tested, but OFF unless ``CFPA_ENABLE_SOUTH_DAKOTA``
 is ``1`` (docs/adr/0080), the same way Oregon waits (0032).
 
-Why off: the State's website terms (https://gfp.sd.gov/disclaimer/, read
+Terms: the State's website terms (https://gfp.sd.gov/disclaimer/, read
 2026-12-19) let anyone "view, copy or distribute information found on the
-State's website for personal or informational use". That is the same phrase
-that made Utah "ask first" (growth/tt-utah-terms-2026-11-05.md). Trout Truck's
-website is free and informational, but whether that covers it is the owner's
-call, and DECISIONS 0004 says unknown is not used.
+State's website for personal or informational use". The owner accepted them
+on 2026-12-19 for the free website only, not for any app (docs/adr/0080). The
+flag stays off until one read from a GitHub-hosted runner has worked.
 
 Source. GFP's Fishery Reports page, https://apps.sd.gov/GF56FisheriesReports/,
 lists every report it serves in one script array (``var reports = [...]``).
@@ -553,7 +552,7 @@ SOURCE = StateSource(
         "section is not shown."
     ),
     # Shown on the pages once South Dakota is on, so it says only what the
-    # terms say; the open question is in the module doc and docs/adr/0080.
+    # terms say; the owner's website-only acceptance is in docs/adr/0080.
     license_summary=(
         "The State of South Dakota's website terms let anyone view, copy or "
         "distribute its information for personal or informational use."

@@ -70,6 +70,49 @@ axe, pa11y-ci and Lighthouse CI, whose `collect` step is the code that loads
 `uuid`) passed on Node 22.23.2 with the override in place. Drop the override
 when an `@lhci/cli` release asks for `uuid` 14 or later.
 
+About the `basic-ftp` override (raised 2026-12-19). `basic-ftp` comes in
+through `get-uri`, which both `@lhci/cli` (via `proxy-agent` 6) and puppeteer
+(via `proxy-agent` 8) load. The override first went in at 6.2.1 for
+GHSA-c475-qrg2-pj4r (#44). GHSA-5pm8-86m8-9m6r (medium, a `__proto__` fact
+name in an MLSD listing crashes `Client.list()`) is fixed in 6.2.4, and the
+6.2.1 pin itself was what stopped Dependabot: its security update reported
+`security_update_not_possible` because every path resolved to the pinned
+6.2.1. The override is now 6.2.6, the newest 6.2 patch, which also meets
+puppeteer's own `^6.2.4`. Drop it when `@lhci/cli` stops bringing
+`get-uri` 6 and its `basic-ftp@^5` range.
+
+About the `css-what` override (2026-12-19). GHSA-4x64-245j-54h4 (medium,
+selectors that carry raw CSS delimiters are accepted and written back out) is
+fixed only in 8.1.0. The one path to `css-what` is pa11y-ci 5.0.0, then
+cheerio 1.2.0, then cheerio-select 2.1.0 and css-select 5.2.2, which ask for
+`^6.1.0`, so Dependabot could not raise it. The override forces 8.1.0.
+`css-what` 8 is an ES module, which css-select loads with `require()`; Node
+22.12 and later allow that, as for `uuid`. pa11y-ci uses cheerio only to read
+a `--sitemap`, which `run.sh` does not pass, so this tool never handed it a
+selector from outside. Checked with the override in place: cheerio still
+parses a sitemap and a sitemap index and matches child, attribute and `:not`
+selectors, and the full `run.sh` passes. Drop the override when pa11y-ci
+moves to a cheerio whose css-select asks for `css-what` 8.1 or later.
+
+Waiver, `glob` (GHSA-c6wh-w8c3-cv3g, medium; recorded 2026-12-19, expires
+2027-03-19). The advisory: an absolute `ignore` pattern is skipped when the
+`root` or `cwd` path contains braces. It is fixed only in `glob` 14.0.6.
+Two packages here ask for `glob` 7: globby 7.1.1 (pa11y-ci 5.0.0) and rimraf
+3.0.2 (chrome-launcher 0.13.4, inside `@lhci/cli` 0.15.1). An override to 14
+was tried and rejected, because it breaks both callers. `glob` 9 and later
+dropped `nonull`, so globby returns an empty list for a URL given on the
+pa11y-ci command line, and a sweep would test no pages and still pass. And
+`glob` 14 is no longer a callable function, so rimraf throws `glob is not a
+function` (an uncaught error that ends the process) when it is asked to
+remove a path with glob characters in it that does not exist. Not
+affected: neither caller ever passes an `ignore` pattern. rimraf passes only
+`nosort` and `silent`. globby builds `ignore` only from `!`-prefixed
+patterns, and `run.sh` gives pa11y-ci no patterns at all (its URLs come from
+the generated config), so globby is called with an empty list. This is a
+local and CI test tool; none of it ships with the site or the apps. Review
+by 2027-03-19: drop the waiver once pa11y-ci and `@lhci/cli` stop asking for
+`glob` 7, or renew it with the same check.
+
 Overriding `puppeteer` alone to 25.x, with `lighthouse` left at 12.6.1, was
 tried earlier and rejected: `lighthouse` 12.6.1 did not finish its first run.
 Moving `lighthouse` to 13.5.0 as well runs clean (2026-10-23, `run.sh` passes).

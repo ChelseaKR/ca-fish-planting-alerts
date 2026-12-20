@@ -119,6 +119,27 @@
 </section>
 {% endif %}
 
+{# Last spring statewide (DECISIONS 0083): only while the current CDFW week
+   starts in March through June, when the record covers last year's spring
+   and CDFW listed a water in it. #}
+{% if spring %}
+<section class="home-spring" aria-labelledby="spring-heading">
+  <h2 id="spring-heading">Spring trout plants: last spring on the record</h2>
+  <p>
+    From {{ spring.label }}, CDFW's schedule listed {{ spring.water_count }}
+    California {{ "water" if spring.water_count == 1 else "waters" }} for planting, in
+    {{ spring.county_count }} {{ "county" if spring.county_count == 1 else "counties" }}.
+    The counties with the most waters on it then:
+  </p>
+  <ul class="water-index">
+    {% for c in spring.counties %}
+    <li><a href="{{ root }}county/{{ c.slug }}/#spring">{{ c.name }} County</a> <span class="muted">({{ c.count }} {{ "water" if c.count == 1 else "waters" }})</span></li>
+    {% endfor %}
+  </ul>
+  <p class="muted">A record of what was scheduled last spring, not a forecast for this one. Each county page lists its own spring waters.</p>
+</section>
+{% endif %}
+
 {% if region_links %}
 <h2>Browse by CDFW region</h2>
 <ul class="water-index">

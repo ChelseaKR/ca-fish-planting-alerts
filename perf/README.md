@@ -94,6 +94,19 @@ parses a sitemap and a sitemap index and matches child, attribute and `:not`
 selectors, and the full `run.sh` passes. Drop the override when pa11y-ci
 moves to a cheerio whose css-select asks for `css-what` 8.1 or later.
 
+About the `domutils` and `parse5` overrides (2026-12-22). Six `domutils`
+advisories (high; deeply nested documents use too much CPU or overflow the
+stack) cover every version through 4.0.2, and GHSA-wp8c-jm64-5g84 (high,
+`parse5`) is fixed only in 8.1.1. Both come in through pa11y-ci 5.0.0 and
+cheerio 1.2.0, which ask for `domutils` 3 and `parse5` 7, so `npm audit fix`
+could not raise them. The overrides force 4.1.2 and 8.1.1.
+Known cost: with `domutils` 4, cheerio's selectors throw `adapter.isTag is not
+a function`. pa11y-ci loads cheerio at start but selects with it only to read
+a `--sitemap`, which `run.sh` does not pass. Passing one now stops with that
+error; it does not skip pages and pass. The full `run.sh` passes with both in
+place. Drop both overrides when pa11y-ci moves to a cheerio that asks for
+`domutils` 4.0.3 or later and `parse5` 8.1.1 or later.
+
 Waiver, `glob` (GHSA-c6wh-w8c3-cv3g, medium; recorded 2026-12-19, expires
 2027-03-19). The advisory: an absolute `ignore` pattern is skipped when the
 `root` or `cwd` path contains braces. It is fixed only in `glob` 14.0.6.

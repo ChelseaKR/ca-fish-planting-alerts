@@ -1,7 +1,7 @@
 {
   "name": "trout-truck-site-checks",
   "private": true,
-  "description": "Accessibility and performance gates over the built site (ACCESSIBILITY-STANDARD 1, PERFORMANCE-STANDARD 3). Run through ./run.sh. The overrides move lighthouse, tmp, uuid, basic-ftp and css-what past their advisories, and glob 7 carries a dated waiver; see perf/README.md.",
+  "description": "Accessibility and performance gates over the built site (ACCESSIBILITY-STANDARD 1, PERFORMANCE-STANDARD 3). Run through ./run.sh. The overrides move lighthouse, tmp, uuid, basic-ftp, css-what, domutils and parse5 past their advisories, and glob 7 carries a dated waiver; see perf/README.md.",
   "engines": {
     "node": ">=22"
   },
@@ -16,6 +16,8 @@
     "tmp": "0.2.7",
     "uuid": "14.0.2",
     "basic-ftp": "6.2.6",
-    "css-what": "8.1.0"
+    "css-what": "8.1.0",
+    "domutils": "4.1.2",
+    "parse5": "8.1.1"
   }
 }

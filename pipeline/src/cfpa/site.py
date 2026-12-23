@@ -1291,6 +1291,88 @@ def _home_winter(
     }
 
 
+# The spring sections (DECISIONS 0083). "Spring" is March through June,
+# calendar months, not a CDFW term. Unlike the winter sections they are shown
+# only while the current CDFW week starts in spring: they answer "where was
+# it planted last spring" for the people who search before CDFW posts its
+# two-week window, and say nothing the rest of the year. The counting is the
+# winter sections' own (_county_winter, _home_winter) over a different season.
+SPRING_MONTHS = frozenset({3, 4, 5, 6})
+
+
+def is_spring_week(week_start: str) -> bool:
+    """Whether a CDFW week starting on ``week_start`` starts in spring."""
+    return bool(week_start) and dt.date.fromisoformat(week_start).month in SPRING_MONTHS
+
+
+def _first_week_on_or_after(d: dt.date) -> dt.date:
+    """The first CDFW week (Sunday) that starts on or after ``d``."""
+    start = dt.date.fromisoformat(week_of(d)["start"])
+    return start if start >= d else start + dt.timedelta(days=7)
+
+
+def latest_complete_spring(
+    source_week_start: str, recorded_since: str
+) -> dict[str, str] | None:
+    """The most recent March-to-June that ended before the current week,
+    when the record covers it from its March 1; otherwise None.
+
+    As with ``latest_complete_winter``, a county with no water listed in it
+    is then a fact about the record, never a gap read as absence. ``end`` is
+    exclusive (July 1)."""
+    if not source_week_start or not recorded_since:
+        return None
+    current = dt.date.fromisoformat(source_week_start)
+    year = current.year if current.month >= 7 else current.year - 1
+    start = dt.date(year, 3, 1)
+    end = dt.date(year, 7, 1)
+    if recorded_since > start.isoformat():
+        return None
+    return {
+        "start": start.isoformat(),
+        "end": end.isoformat(),
+        "label": f"March through June {year}",
+    }
+
+
+def spring_block_season(
+    source_week_start: str, recorded_since: str
+) -> dict[str, str] | None:
+    """The spring the spring sections show this week: last year's March to
+    June, and only while the current CDFW week starts in March through June.
+    None outside those weeks or when the record does not cover that spring."""
+    if not is_spring_week(source_week_start):
+        return None
+    return latest_complete_spring(source_week_start, recorded_since)
+
+
+def spring_block_changed(source_week_start: str, recorded_since: str) -> str | None:
+    """The CDFW week at which the spring sections last appeared or went away,
+    for a county page's lastmod; None when no spring section has ever been
+    shown on the record. The sections appear in the first week starting on
+    or after March 1 and go away in the first week starting on or after
+    July 1."""
+    if not source_week_start or not recorded_since:
+        return None
+    current = dt.date.fromisoformat(source_week_start)
+    year = current.year
+    shown = _first_week_on_or_after(dt.date(year, 3, 1))
+    hidden = _first_week_on_or_after(dt.date(year, 7, 1))
+    if current < shown:
+        # January or February: the last change was last July's removal.
+        year -= 1
+        changed = _first_week_on_or_after(dt.date(year, 7, 1))
+    elif current < hidden:
+        changed = shown
+    else:
+        changed = hidden
+    # A spring section existed that year only if the record covered the
+    # spring before it.
+    if recorded_since > dt.date(year - 1, 3, 1).isoformat():
+        return None
+    return changed.isoformat()
+
+
 def _weeks_phrase(n: float) -> str:
     whole = int(n) if n == int(n) else n
     return f"{whole} {'week' if whole == 1 else 'weeks'}"
@@ -2470,6 +2552,9 @@ def _render_county_page(
         county_winter=_county_winter(
             members, latest_complete_winter(ctx.source_week_start, ctx.recorded_since)
         ),
+        county_spring=_county_winter(
+            members, spring_block_season(ctx.source_week_start, ctx.recorded_since)
+        ),
         this_week_rows=this_week_rows,
         later_rows=later_rows,
         recent_weeks=_county_recent_weeks(
@@ -3484,6 +3569,10 @@ def build_site(
         default="",
     )
     winter_season = latest_complete_winter(source_week_start, recorded_since)
+    # The spring sections (DECISIONS 0083): this week's season, if any, and
+    # the week they last appeared or went away, which county lastmods count.
+    spring_season = spring_block_season(source_week_start, recorded_since)
+    spring_changed = spring_block_changed(source_week_start, recorded_since)
 
     week_is_empty = not snapshot["this_week"]
     upcoming_rows, recent_rows = (
@@ -3532,6 +3621,7 @@ def build_site(
         closest_script_tag=CLOSEST_SCRIPT_TAG,
         coords_path=f"assets/{COORDS_FILE}",
         winter=_home_winter(snapshot["waters"], winter_season, county_link),
+        spring=_home_winter(snapshot["waters"], spring_season, county_link),
         gear_links=gear_links(cold_months=is_winter_week(source_week_start)),
         affiliate_rel=AFFILIATE_LINK_REL,
     )
@@ -3714,12 +3804,15 @@ def build_site(
             else []
         )
         # The winter section changes at the rollover that makes a new
-        # winter the latest complete one (latest_complete_winter).
+        # winter the latest complete one (latest_complete_winter), and the
+        # spring section at the weeks it appears and goes away
+        # (spring_block_changed).
         lastmod = max(
             [
                 *(data_lastmods[w["id"]] for w in members),
                 *(county_first_seen[o["name"]] for o in region_counties),
                 *([winter_season["shown_from"]] if winter_season else []),
+                *([spring_changed] if spring_changed else []),
             ]
         )
         page_url = _render_county_page(

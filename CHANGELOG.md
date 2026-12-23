@@ -29,6 +29,12 @@ This repository was republished with a new history on 2026-09-18
 
 ### Added
 
+- Site: "Spring on the record" on California county pages and the home page
+  (ADR 0083, search review D6). From the CDFW week of 2027-03-07 through
+  June, each county page lists the waters CDFW's schedule listed from March
+  through June 2026, and the home page names the counties with the most.
+  A record of what was scheduled, never a forecast; hidden the rest of the
+  year and whenever the record does not cover that spring.
 - Site: California water pages answer the visit in the first screen
   (DECISIONS 0054). The status block opens with one sentence saying whether
   the water is on CDFW's schedule this week, when it is next, or when it was

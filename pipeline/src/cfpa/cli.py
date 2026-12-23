@@ -34,6 +34,7 @@ from . import legacy as legacy_mod
 from . import locations as locations_mod
 from . import parse as parse_mod
 from . import push as push_mod
+from . import search_names as search_names_mod
 from . import site as site_mod
 from . import snapshot as snapshot_mod
 from . import snapshot_v2 as snapshot_v2_mod
@@ -55,6 +56,7 @@ DEFAULT_SCHEMA_PATH = REPO_ROOT / "schema" / "snapshot.v1.json"
 DEFAULT_V2_SCHEMA_PATH = REPO_ROOT / "schema" / "snapshot.v2.json"
 DEFAULT_STATES_DIR = PIPELINE_DIR / "data" / "states"
 DEFAULT_LOCATIONS_PATH = PIPELINE_DIR / "data" / "water_locations.json"
+DEFAULT_SEARCH_NAMES_PATH = PIPELINE_DIR / "data" / "water_search_names.json"
 DEFAULT_SITE_OUT = REPO_ROOT / "site"
 DEFAULT_BASE_URL = site_mod.LEGACY_BASE_URL
 
@@ -144,6 +146,21 @@ def _load_usgs_lake_names(path: Path | None) -> dict[int, str] | None:
     except (OSError, ValueError, KeyError) as exc:
         raise snapshot_v2_mod.SnapshotV2Error(
             f"water locations at {path} could not be read: {exc}"
+        ) from exc
+
+
+def _load_search_names(
+    path: Path | None,
+) -> dict[int, search_names_mod.SearchNames] | None:
+    """Reviewed search names for the site (search_names.load_search_names),
+    or None. A file that fails its own checks refuses the run."""
+    if path is None:
+        return None
+    try:
+        return search_names_mod.load_search_names(path)
+    except (OSError, ValueError, KeyError, TypeError) as exc:
+        raise snapshot_v2_mod.SnapshotV2Error(
+            f"water search names at {path} could not be read: {exc}"
         ) from exc
 
 
@@ -451,6 +468,7 @@ def run(
     states_fixtures: Path | None = None,
     v2_schema_path: Path = DEFAULT_V2_SCHEMA_PATH,
     locations_path: Path | None = DEFAULT_LOCATIONS_PATH,
+    search_names_path: Path | None = DEFAULT_SEARCH_NAMES_PATH,
     source_log_path: Path | None = None,
     push: push_mod.PushConfig | None = None,
     fixture_export_path: str | None = None,
@@ -565,6 +583,7 @@ def run(
             cname=cname,
             snapshot_v2=snap_v2,
             usgs_lake_names=_load_usgs_lake_names(locations_path),
+            search_names=_load_search_names(search_names_path),
             # The /gear/ holiday section's date (DECISIONS 0043). None in
             # production: build_site then uses this run's generated_at.
             build_date=run_today,

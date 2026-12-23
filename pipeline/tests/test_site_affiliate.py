@@ -291,7 +291,14 @@ def test_every_water_page_has_the_gear_block_and_its_disclosure(built: Path) -> 
         page = _parse(path)
         links = [h for h, _ in page.anchors if _is_amazon(h)]
         assert len(links) == len(site.GEAR_CATEGORIES), path
-        assert "Gear for this water" in page.prose()
+        # A water on the schedule this week or later heads its matched four
+        # "What to bring to <water>" (ADR 0081); the rest keep the old words.
+        heading = (
+            f"What to bring to {_snapshot_water(built, path)['name']}"
+            if _bring(built, path)
+            else "Gear for this water"
+        )
+        assert heading in page.prose(), path
         assert DISCLOSURE in page.prose()
         assert ENDORSEMENT in page.prose()
 
@@ -728,14 +735,21 @@ def test_every_gear_set_keeps_the_copy_rules_and_the_count() -> None:
     ]
 
 
-def _water_name(path: Path) -> str:
-    m = re.search(
-        r'id="gear-heading">Gear for this water</h2>\s*<p>\s*Planning a trip to (.+?)\?',
-        path.read_text(encoding="utf-8"),
-        re.S,
+def _snapshot_water(out: Path, path: Path) -> dict[str, Any]:
+    """The California water a built page is for, from the build's snapshot."""
+    snap = json.loads((out / "snapshot" / "v1.json").read_text(encoding="utf-8"))
+    found: dict[str, Any] = next(
+        w for w in snap["waters"] if w["slug"] == path.parent.name
     )
-    assert m, path
-    return m.group(1).replace("&#39;", "'").replace("&amp;", "&")
+    return found
+
+
+def _bring(out: Path, path: Path) -> dict[str, Any] | None:
+    """The matched list this water's page should carry (ADR 0081), or None."""
+    snap = json.loads((out / "snapshot" / "v1.json").read_text(encoding="utf-8"))
+    return site.water_bring_list(
+        _snapshot_water(out, path), source_week_start=snap["source_week"]["start"]
+    )
 
 
 def test_california_water_pages_carry_the_set_for_their_kind(built: Path) -> None:
@@ -750,9 +764,13 @@ def test_california_water_pages_carry_the_set_for_their_kind(built: Path) -> Non
     for path in sorted((built / "water").glob("*/index.html")):
         if 'section class="gear"' not in path.read_text(encoding="utf-8"):
             continue
-        kind = water_kind(_water_name(path))
+        kind = water_kind(_snapshot_water(built, path)["name"])
         seen.add(kind)
-        assert _gear_labels(path) == want[kind], path
+        # On the schedule this week or later: the matched four (ADR 0081),
+        # checked label by label in test_site_bring_list.py.
+        bring = _bring(built, path)
+        expected = [g["label"] for g in bring["links"]] if bring else want[kind]
+        assert _gear_labels(path) == expected, path
     # The fixture has both kinds, so neither branch can pass by being absent.
     assert {"still", "moving"} <= seen
 

@@ -100,6 +100,7 @@
   <dt>Coordinates</dt><dd>{{ water_map.lat }}, {{ water_map.lon }}{% if water_map.cdfw_point %}, CDFW's own point for this water. Source: California Department of Fish and Wildlife, Planting Location dataset (CC BY 4.0).{% elif water_map.approximate %}, approximate: a point on the stream, which CDFW plants along its length. Source: U.S. Geological Survey.{% else %}, a point inside the water. Source: U.S. Geological Survey.{% endif %}</dd>
   {% endif %}
   {% if water.other_names %}<dt>Also listed by CDFW as</dt><dd>{{ water.other_names }}</dd>{% endif %}
+  {% include "_lake_notice_link.html.jinja" %}
 </dl>
 
 

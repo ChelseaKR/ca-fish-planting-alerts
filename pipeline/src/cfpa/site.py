@@ -42,6 +42,7 @@ from . import (
     guides,
     ics,
     indexnow,
+    lake_notice,
     llms,
     opendata,
     share_cards,
@@ -50,6 +51,7 @@ from . import (
     weeks,
 )
 from . import push as push_mod
+from . import search_names as search_names_mod
 from .snapshot import week_of
 from .states import registered_sources
 from .thin import is_thin
@@ -836,6 +838,7 @@ def _water_view(
     source_week_start: str,
     shared_name: bool = False,
     usgs_name: str | None = None,
+    search_names: tuple[str, ...] = (),
 ) -> dict[str, Any]:
     plants_sorted = sorted(w["plants"], key=lambda p: p["week"]["start"], reverse=True)
     other_names = [n for n in w["aliases"] if n != w["name"]]
@@ -853,6 +856,10 @@ def _water_view(
     species = species_phrase({p["species"] for p in w["plants"]})
     place = f"{w['name']} ({county_phrase(w['counties'])})"
     also = usgs_lake_name(w["name"], usgs_name)
+    # Reviewed search names (search_names.names_for), less any name the
+    # page already shows as CDFW's own or USGS's.
+    shown = {n.casefold() for n in [w["name"], also, *other_names] if n}
+    aka = [n for n in search_names if n.casefold() not in shown]
     return {
         "slug": w["slug"],
         "name": w["name"],
@@ -870,6 +877,11 @@ def _water_view(
         "search_place": (
             f"{w['name']} ({also}, {county_phrase(w['counties'])})" if also else place
         ),
+        # The reviewed names people search for this water by, joined for a
+        # sentence ("Prado Park or Prado Regional Park"), or "". The lede and
+        # description say "also known as"; the title and h1 keep CDFW's name.
+        "search_names": aka,
+        "also_known_as": search_names_mod.joined(aka),
         "county_phrase": county_phrase(w["counties"]),
         "species": species,
         "counties": counties,
@@ -877,6 +889,8 @@ def _water_view(
         "county": w["counties"][0] if w["counties"] else "",
         "region_name": REGION_NAME_BY_CODE.get(w["region"], w["region"]),
         "cdfw_map_url": w["cdfw_map_url"],
+        # The same water on Lake Notice, or None (cfpa.lake_notice).
+        "lake_notice": lake_notice.link_for(w),
         "other_names": ", ".join(other_names) if other_names else "",
         "last_listed_label": w["last_listed_week"]["label"]
         if w["last_listed_week"]
@@ -1335,6 +1349,13 @@ def _water_description(view: dict[str, Any], *, source_week_label: str) -> str:
         status = "no week currently listed."
     weeks = _plural(view["listed_week_count"], "week", "weeks")
     head = f"{view['search_place']} {view['species']} stocking schedule: {status}"
+    # A reviewed search name goes right after the schedule, and only when
+    # it fits within the limit.
+    aka = (
+        f" Also known as {view['also_known_as']}." if view.get("also_known_as") else ""
+    )
+    if len(head) + len(aka) <= WATER_DESCRIPTION_MAX:
+        head += aka
     # Longest tail that keeps the whole description within the limit.
     tails = (
         f" CDFW planting history, {weeks} on record, and a calendar feed.",
@@ -2254,6 +2275,38 @@ def _fit_names(prefix: str, names: list[str], suffix: str, limit: int) -> str | 
     return None
 
 
+def _species_counts(n_this: int, n_next: int) -> str:
+    """How many waters are scheduled this week and next, for a description.
+    A week with none is left out: "and 0 next week" printed a count for a
+    week CDFW may simply not have posted yet."""
+    this_week = f"{_plural(n_this, 'water', 'waters')} scheduled this week"
+    if n_this and n_next:
+        return f"{this_week} and {n_next} next week"
+    if n_this:
+        return this_week
+    return f"{_plural(n_next, 'water', 'waters')} scheduled next week"
+
+
+def _county_title(county: str, species: str) -> str:
+    """The title, within ``WATER_TITLE_MAX``: the county, then the words its
+    searchers type. In Search Console's US rows for the 90 days to 2026-12-17,
+    Fresno County's page was shown for "fresno trout plant", "trout stocking
+    fresno" and "fresno fish planting schedule" at an average position of 9,
+    under a 74-character title that a result cut before its end. A long
+    county drops "plants", and a county with two species says "fish"."""
+    place = f"{county} County"
+    return site_states.fit_title(
+        [
+            f"{place} {species} plants & stocking schedule",
+            f"{place} {species} stocking schedule",
+            f"{place} fish stocking schedule",
+            f"{place} stocking schedule",
+        ],
+        SITE_NAME,
+        WATER_TITLE_MAX,
+    )
+
+
 def _county_description(
     county: str,
     *,
@@ -2414,10 +2467,7 @@ def _render_county_page(
     # Soonest week first, then alphabetical.
     later_rows.sort(key=lambda r: (r["week"], r["name"], r["slug"], r["species"]))
     trail = [ctx.home_crumb, ctx.counties_crumb, (f"{county} County", page_url)]
-    title = (
-        f"{county} County {species} planting schedule: fish plants this week"
-        f" | {SITE_NAME}"
-    )
+    title = _county_title(county, species)
     next_week = later_rows[0]["week"] if later_rows else ""
     next_names = sorted(
         {r["name"] for r in later_rows if r["week"] == next_week},
@@ -2790,10 +2840,8 @@ def _render_species_page(
     html = ctx.env.get_template("species.html.jinja").render(
         title=title,
         description=(
-            f"California {word} stocking schedule: "
-            f"{_plural(n_this, 'water', 'waters')} scheduled this week and "
-            f"{n_next} next week, by CDFW region and county, with each "
-            "water's history."
+            f"California {word} stocking schedule: {_species_counts(n_this, n_next)}"
+            ", by CDFW region and county, with each water's history."
             if n_this or n_next
             else f"California {word} stocking schedule: no water is on CDFW's "
             f"schedule for this week or next. {_plural(water_total, 'water', 'waters')} "
@@ -3263,6 +3311,7 @@ def build_site(
     snapshot_v2: dict[str, Any] | None = None,
     ads: ads_mod.AdsConfig | None = None,
     usgs_lake_names: dict[int, str] | None = None,
+    search_names: dict[int, search_names_mod.SearchNames] | None = None,
     build_date: dt.date | None = None,
     push: push_mod.PushConfig | None = None,
     gift_guide: bool | None = None,
@@ -3315,6 +3364,11 @@ def build_site(
     ``cli.run``) maps a CDFW stock id to the geocoder's USGS match. A water
     whose USGS name is its CDFW name with "Lake" moved to the front shows
     both on its page (``usgs_lake_name``). None changes nothing.
+
+    ``search_names`` (``search_names.load_search_names``, passed by
+    ``cli.run``) holds the reviewed names people search for a water by. A
+    water whose CDFW name still matches its entry says "also known as" those
+    names in its lede and description. None changes nothing.
     """
     # Checked before anything is written: a bad ID must not half-build.
     ga4_measurement_id = ga4_measurement_id_or_none(ga4_measurement_id)
@@ -3439,6 +3493,9 @@ def build_site(
             source_week_start=source_week_start,
             shared_name=name_counts[w["name"]] > 1,
             usgs_name=(usgs_lake_names or {}).get(w["cdfw_stock_id"]),
+            search_names=search_names_mod.names_for(
+                search_names, w["cdfw_stock_id"], w["name"]
+            ),
         )
         for w in snapshot["waters"]
     }

@@ -286,8 +286,10 @@ def test_county_titles_name_the_county_and_the_search_terms(built):
         html = _html(out, f"county/{site.county_slug(county)}")
         title = re.search(r"<title>([^<]+)</title>", html).group(1)
         h1 = re.search(r"<h1>([^<]+)</h1>", html).group(1)
-        assert title.startswith(f"{county} County ") and "planting schedule" in title
-        assert "fish plants this week" in title
+        # The words its searchers type; test_site_search_titles.py holds the
+        # length (the old title ran 74 to 91 characters).
+        assert title.startswith(f"{county} County ")
+        assert title.endswith(" stocking schedule | Trout Truck")
         assert h1.startswith(f"{county} County ") and h1.endswith("planting schedule")
         titles.append(title)
     assert len(titles) == len(set(titles))

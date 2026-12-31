@@ -36,6 +36,7 @@ from zoneinfo import ZoneInfo
 import jinja2
 
 from . import ics, state_coverage
+from .freshness import DEFAULT_MAX_READ_AGE_DAYS
 from .states import SOURCES
 from .thin import is_thin
 from .water_kind import WaterKind, water_kind
@@ -407,29 +408,27 @@ def _hub_description(
     """A hub's meta description. With a winter section it names the winter
     (DECISIONS 0070), as long as the whole line fits ``HUB_DESCRIPTION_MAX``
     with the agency's full name or else its short name; otherwise it is the
-    line every hub had before."""
+    plain line. The plain line takes the short name too when the full name
+    runs past the limit (New York's ran to 175 characters)."""
     wd = words(state)
     doing = (
         f"has {wd['verb']} {species} stocking" if schedule else f"has stocked {species}"
     )
     where = f" in {state['name']}: this week, "
-    plain = (
-        f"Where {state['agency']['name']} {doing}{where}"
-        + ("what is coming up" if schedule else "recent stockings")
-        + f", and the stocking history of all {state['waters_count']} waters."
-    )
-    if winter is None:
-        return plain
-    tail = (
-        f"winter dates at {winter['water_count']} waters through "
-        f"{winter['end_label']}, and the stocking history of all "
-        f"{state['waters_count']} waters."
-    )
-    for agency in (state["agency"]["name"], state["agency"]["short_name"]):
-        line = f"Where {agency} {doing}{where}{tail}"
-        if len(line) <= HUB_DESCRIPTION_MAX:
-            return line
-    return plain
+    agencies = (state["agency"]["name"], state["agency"]["short_name"])
+    plain_tail = (
+        "what is coming up" if schedule else "recent stockings"
+    ) + f", and the stocking history of all {state['waters_count']} waters."
+    tails = [plain_tail]
+    if winter is not None:
+        tails.insert(
+            0,
+            f"winter dates at {winter['water_count']} waters through "
+            f"{winter['end_label']}, and the stocking history of all "
+            f"{state['waters_count']} waters.",
+        )
+    lines = [f"Where {a} {doing}{where}{t}" for t in tails for a in agencies]
+    return next((x for x in lines if len(x) <= HUB_DESCRIPTION_MAX), lines[-1])
 
 
 def _state_common(
@@ -653,6 +652,37 @@ def stale_copy_sentence(state: dict[str, Any]) -> str:
     )
 
 
+def manual_old_sentence(state: dict[str, Any]) -> str:
+    """Say plainly when a hand-loaded file (DECISIONS 0061) is older than the
+    freshness allowance (DECISIONS 0065) at the latest check.
+
+    The download date alone reads as current: a page that lists next month's
+    dates from a file three weeks old must say the agency may have changed
+    them. The age is measured from the data itself (download time to the
+    latest check), never from the build's clock, so a rebuild of the same
+    data says the same thing. Empty while the file is within the allowance.
+    """
+    if state["source"].get("read_method") != "manual":
+        return ""
+    allowed = SOURCES[state["code"]].max_read_age_days
+    if allowed is None:
+        allowed = DEFAULT_MAX_READ_AGE_DAYS
+    downloaded = dt.datetime.fromisoformat(
+        state["source"]["fetched_at"].replace("Z", "+00:00")
+    )
+    checked = dt.datetime.fromisoformat(
+        state["checks"]["last_attempt_at"].replace("Z", "+00:00")
+    )
+    if checked - downloaded <= dt.timedelta(days=allowed):
+        return ""
+    short = state["agency"]["short_name"]
+    kind = "report" if state["semantics"] == "report" else words(state)["kind"]
+    return (
+        f"That file is more than {allowed} days old, so {short} may have "
+        f"changed its {kind} since then."
+    )
+
+
 def _freshness(state: dict[str, Any]) -> dict[str, Any]:
     """How a state page words its data's age.
 
@@ -679,6 +709,7 @@ def _freshness(state: dict[str, Any]) -> dict[str, Any]:
             )
     return {
         "manual_sentence": sentence,
+        "manual_old_sentence": manual_old_sentence(state) if manual else "",
         "stale_copy_sentence": stale_copy_sentence(state)
         if failed and not manual
         else "",
@@ -720,11 +751,19 @@ def _render_hub(
     species = _species_word([p for w in waters for p in w["plants"]])
     schedule = state["semantics"] in ("schedule", "plan")
     wd = words(state)
-    title = (
+    head = (
         f"{state['name']} {species} stocking {wd['kind']}"
         if schedule
         else f"{state['name']} {species} stocking report"
-    ) + f", from {state['agency']['short_name']} | {ctx.site_name}"
+    )
+    # The agency's name gives way before the title runs past the limit:
+    # Massachusetts' was 68 characters and Michigan's 63.
+    agency = state["agency"]["short_name"]
+    title = fit_title(
+        [f"{head}, from {agency}", f"{head}, {agency}", head],
+        ctx.site_name,
+        ctx.title_max,
+    )
     trail = [*_trail_root(ctx), (state["name"], page_url)]
     html = ctx.env.get_template("state_hub.html.jinja").render(
         title=title,

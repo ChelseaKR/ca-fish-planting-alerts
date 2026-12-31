@@ -1337,6 +1337,32 @@ links on any page. Two fixes to existing water pages.
   block fed the 2026-10-23 re-rank. Moving it up makes it more prominent on
   about 310 California pages. Revert the move alone if that is a worry.
 
+### Addendum 2026-11-24: the gear block moves above the planting history
+
+Chelsea chose to build this on 2026-11-24, from the gear report of that day
+(outside this repo). It replaces the position under "Moved up" above, and the
+unchanged gear position in the water-page trim planned for 2027-01-04.
+
+- **What.** On a California water page the block now sits right above the
+  "Planting history" heading, after the status block, the lede, the
+  other-waters list a page with nothing scheduled shows, and the
+  last-checked line.
+- **Why.** GA4, 10-27 to 11-23: 3 `gear_click` events, all on California
+  water pages. Measured on 14 live water pages on 2026-11-24 (390 x 844):
+  the block started 2.6 to 3.4 screens down on 13 of them and 4.8 on
+  `/water/kings-river-below-pine-flat-dam/` (49 history rows). Moving it
+  above the table raises it by the table's height: 0.35 to 0.75 screens on
+  the 13, about 2.6 on that river page. Expected effect: small, and too small
+  to read in GA4 at this traffic.
+- **Not changed.** The block's words, links, label, disclosure, endorsement
+  sentence, rel values, click labels and the 0072 line. Thin pages (0041)
+  still carry none. County pages, the home page, other states' water pages,
+  URLs, titles, headings, descriptions and sitemap `lastmod` (this is layout,
+  not the water's data).
+- **Risk.** The same one as above, a little stronger: the affiliate block now
+  comes before the site's own record. Revert this change alone if search
+  figures for California water pages fall after it ships.
+
 ## 0049 — National framing; every California URL unchanged (2026-11-05)
 
 Chelsea, 2026-11-05: "reorient trout truck as a national platform not

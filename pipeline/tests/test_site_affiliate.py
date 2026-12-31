@@ -735,6 +735,20 @@ def test_every_gear_set_keeps_the_copy_rules_and_the_count() -> None:
     ]
 
 
+def test_still_water_gear_lists_bait_and_bobbers_before_the_rod() -> None:
+    """ADR 0079. Same four searches as before, bait and bobbers first."""
+    assert [label for label, _ in site.STILL_WATER_GEAR] == [
+        "Trout dough bait",
+        "Fishing bobbers",
+        "Trout rod and reel combo",
+        "Landing net for trout",
+    ]
+    assert [g["label"] for g in site.gear_links(kind="still")][:2] == [
+        "Trout dough bait",
+        "Fishing bobbers",
+    ]
+
+
 def _snapshot_water(out: Path, path: Path) -> dict[str, Any]:
     """The California water a built page is for, from the build's snapshot."""
     snap = json.loads((out / "snapshot" / "v1.json").read_text(encoding="utf-8"))
@@ -775,16 +789,47 @@ def test_california_water_pages_carry_the_set_for_their_kind(built: Path) -> Non
     assert {"still", "moving"} <= seen
 
 
-def test_the_gear_block_follows_the_schedule_table_on_water_pages(built: Path) -> None:
-    """Moved up from below "About this water" (DECISIONS 0045)."""
+def _gear_sits_above_history(html: str) -> bool:
+    """True when the one gear block comes after the status block, the lede and
+    the last-checked line, and right before the "Planting history" heading,
+    with no other heading or table between them."""
+    lede = html.find('class="lede"')
+    checked_line = html.find("CDFW's schedule was last checked", max(lede, 0))
+    gear = html.find('<section class="gear"')
+    history = html.find("<h2>Planting history</h2>")
+    if not 0 <= lede < checked_line < gear < history:
+        return False
+    end = html.index("</section>", gear) + len("</section>")
+    return html.count('<section class="gear"') == 1 and not html[end:history].strip()
+
+
+def test_the_gear_block_sits_above_the_schedule_table_on_water_pages(
+    built: Path,
+) -> None:
+    """DECISIONS 0045, addendum 2026-11-24."""
     checked = 0
     for path in sorted((built / "water").glob("*/index.html")):
         html = path.read_text(encoding="utf-8")
-        gear = html.find('<section class="gear"')
-        if gear < 0:
+        if '<section class="gear"' not in html:
             continue
-        history = html.find("<h2>Planting history</h2>")
-        about = html.find("<h2>About this water</h2>")
-        assert 0 <= history < gear < about, path
+        assert _gear_sits_above_history(html), path
         checked += 1
     assert checked > 0
+
+
+def test_the_gear_order_check_catches_the_block_below_the_table(built: Path) -> None:
+    """Negative control: the same page with the block moved back under the
+    table, where 0045 first put it, must fail."""
+    html = next(
+        text
+        for path in sorted((built / "water").glob("*/index.html"))
+        if '<section class="gear"' in (text := path.read_text(encoding="utf-8"))
+    )
+    assert _gear_sits_above_history(html)
+    start = html.index('<section class="gear"')
+    block = html[start : html.index("</section>", start) + len("</section>")]
+    without = html.replace(block, "", 1)
+    about = without.index("<h2>About this water</h2>")
+    moved = without[:about] + block + without[about:]
+    assert moved != html and moved.count(block) == 1
+    assert not _gear_sits_above_history(moved)

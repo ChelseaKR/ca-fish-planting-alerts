@@ -287,11 +287,19 @@ This repository was republished with a new history on 2026-09-18
 
 ### Changed
 
+- Site: on a California water page the gear block, with its affiliate links
+  and disclosure unchanged, now sits above the "Planting history" table
+  instead of below it (DECISIONS 0045, addendum 2026-11-24). No other page
+  changes.
 - Site: Google Analytics loads only on trouttruck.com and never in an
   automated browser (`navigator.webdriver`, as Playwright, Puppeteer and
   headless Chrome set it), so local builds and scripted checks are not
   counted as visits, and neither are their link and App Store clicks.
   Nothing on any page, the opt-out or the privacy policy changes.
+- Site: on lake, pond and reservoir pages the four gear searches now list
+  "Trout dough bait" and "Fishing bobbers" before "Trout rod and reel combo"
+  (ADR 0079). Same four links, words, tag and disclosure; only the order
+  changes.
 - CI: `publish-health` fails its run when the live site is unhealthy (ADR
   0076). It still opens or updates its issue, and still closes it on
   recovery; until now the run stayed green and the issue (#168) was the

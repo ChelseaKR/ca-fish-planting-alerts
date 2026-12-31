@@ -1,0 +1,46 @@
+{
+  "schema": "cfpa-water-search-names-v1",
+  "note": "Reviewed names people search for a California water by, each tied to one CDFW stock id. A water page shows a name only while CDFW's current name for that stock id still equals cdfw_name. Source: Search Console, US rows, 2026-08-01 to 2026-12-17; reviewed 2026-12-19 (growth/trout-truck-water-aliases-DRAFT-2026-12-19.md, high-confidence rows only).",
+  "waters": [
+    {
+      "cdfw_stock_id": 7564,
+      "cdfw_name": "Skinner Lake",
+      "search_names": ["Lake Skinner"]
+    },
+    {
+      "cdfw_stock_id": 6967,
+      "cdfw_name": "Mojave Narrows Regional Park Lake",
+      "search_names": ["Mojave Narrows"]
+    },
+    {
+      "cdfw_stock_id": 7379,
+      "cdfw_name": "Rancho Jurupa Park Pond",
+      "search_names": ["Rancho Jurupa Park"]
+    },
+    {
+      "cdfw_stock_id": 7115,
+      "cdfw_name": "Hansen Dam Lake",
+      "search_names": ["Hansen Dam"]
+    },
+    {
+      "cdfw_stock_id": 6898,
+      "cdfw_name": "Apollo Community Regional Park Lake",
+      "search_names": ["Apollo Park"]
+    },
+    {
+      "cdfw_stock_id": 28309,
+      "cdfw_name": "Elk Grove Park Pond",
+      "search_names": ["Elk Grove Pond"]
+    },
+    {
+      "cdfw_stock_id": 27449,
+      "cdfw_name": "Prado Park Lake",
+      "search_names": ["Prado Park", "Prado Regional Park"]
+    },
+    {
+      "cdfw_stock_id": 501475,
+      "cdfw_name": "Tule River North Fork, Middle Fork #1",
+      "search_names": ["North Fork Middle Fork Tule River"]
+    }
+  ]
+}

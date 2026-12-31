@@ -119,6 +119,8 @@ def _hub_line(h: dict[str, Any]) -> str:
     )
     if h["manual"]:
         text += f" {h['manual_sentence']}"
+        if h.get("manual_old_sentence"):
+            text += f" {h['manual_old_sentence']}"
     else:
         text += f" {h['agency_short']}'s data was last read {h['fetched_label']}."
         if h["attempt_failed"]:

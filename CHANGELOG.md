@@ -11,6 +11,23 @@ This repository was republished with a new history on 2026-09-18
 
 ## [Unreleased]
 
+### Added
+
+- Site: eight California water pages say the name people search for them
+  by, from a reviewed table (`pipeline/data/water_search_names.json`), for
+  example "It is also known as Lake Skinner." on Skinner Lake's page. The
+  lede always carries it and the description does when it fits; the title
+  and heading keep CDFW's name. A page drops the name if CDFW renames the
+  water. Wording is a draft pending review.
+
+### Changed
+
+- Site: the general four gear searches offer "Trout dough bait" in place of
+  "Fishing waders" (ADR 0078). They show on the home page, `/county/`, county
+  pages and water pages whose name says neither still nor moving water,
+  in every state that carries the block. River and creek pages keep waders.
+  Tag and disclosure are unchanged.
+
 ### Fixed
 
 - California reads again after CDFW changed its schedule page: the rows now
@@ -21,6 +38,12 @@ This repository was republished with a new history on 2026-09-18
 
 ### Added
 
+- Site: California water pages answer the visit in the first screen
+  (DECISIONS 0054). The status block opens with one sentence saying whether
+  the water is on CDFW's schedule this week, when it is next, or when it was
+  last, and the calendar subscribe action now sits right under it. Each
+  same-county water link says where that water stands, with this week's
+  waters first. URLs, titles and H1s are unchanged.
 - Docs: an Accessibility Conformance Report for the website against WCAG
   2.2 Level A and AA (`docs/a11y/ACR.md`), based on the VPAT 2.5 Rev WCAG
   edition, with the evidence for each criterion, a third-party content

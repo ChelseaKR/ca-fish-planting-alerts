@@ -1,0 +1,9 @@
+{#
+  One plain link to the same water on Lake Notice, the owner's toxic-algae
+  advisory site (cfpa.lake_notice): a row of "About this water", only on a
+  water with an exact match. Same tab, no data-ga-event, so the GA4 click
+  listener does not report it.
+#}
+{% if water.lake_notice %}
+<dt>Toxic algae</dt><dd><a href="{{ water.lake_notice.url }}">Toxic algae advisories for {{ water.lake_notice.name }}</a> on Lake Notice, from the State Water Board's reports.</dd>
+{% endif %}

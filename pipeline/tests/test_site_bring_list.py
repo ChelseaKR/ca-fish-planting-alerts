@@ -239,11 +239,7 @@ def _jump_problems(html: str) -> list[str]:
         problems.append("the jump link's target is missing or repeated")
     if "affiliate links to Amazon" not in m.group(1):
         problems.append("the jump link does not say the links are affiliate links")
-    if (
-        re.search(r"https?://", m.group(1), re.I)
-        or "amazon" in m.group(1).lower()
-        or "rel=" in m.group(1)
-    ):
+    if "://" in m.group(1) or "rel=" in m.group(1):
         problems.append("the jump link is itself an outside link")
     calendar = html.find('class="calendar-subscribe')
     if not 0 <= calendar < m.start() < html.find('<section class="gear"'):

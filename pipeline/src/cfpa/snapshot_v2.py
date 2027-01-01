@@ -263,13 +263,16 @@ def _state_waters(
 
 
 def _stale_copy(stale: StaleCopy) -> dict[str, Any]:
-    return {
+    out: dict[str, Any] = {
         "source_last_edit_at": _iso_z(stale.source_last_edit_at)
         if stale.source_last_edit_at
         else None,
         "source_record_count": stale.source_record_count,
         "copy_record_count": stale.copy_record_count,
     }
+    if stale.metadata_retired:
+        out["metadata_retired"] = True
+    return out
 
 
 def _state_entry(

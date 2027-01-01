@@ -179,20 +179,43 @@ def waiting_reason(
     return stale_copy_verdict(stale, source.agency_short_name, now=now, limit=limit)
 
 
+# While ArcGIS Hub's v3 layer-metadata endpoint returns HTTP 410 ("This API is
+# no longer supported") and Hub's OGC Search v1 replacement omits layer edit
+# dates, Massachusetts waits through the winter off-season and goes red on
+# March 1 if Hub still has not rebuilt its CSV by spring stocking (0071
+# addendum 2027-01-01).
+RETIRED_METADATA_WAIT_UNTIL = dt.datetime(2027, 3, 1, tzinfo=dt.UTC)
+
+
 def stale_copy_verdict(
     stale: Mapping[str, Any], agency: str, *, now: dt.datetime, limit: int
 ) -> tuple[str | None, str | None]:
     """The second half of ``waiting_reason``, for facts already known to be
     the latest attempt's: (waiting, None) when the agency's last edit to its
-    layer is older than the allowance, else (None, extra words for the stuck
-    line). publish-health reads the same facts from the live snapshot, which
-    carries ``stale_copy`` only when the latest attempt failed on Hub's flag
-    (``snapshot_v2``), and judges them here so the two checks agree."""
+    layer is older than the allowance (or Hub retired its v3 layer-metadata
+    API with HTTP 410 before ``RETIRED_METADATA_WAIT_UNTIL``), else (None,
+    extra words for the stuck line). publish-health reads the same facts from
+    the live snapshot, which carries ``stale_copy`` only when the latest
+    attempt failed on Hub's flag (``snapshot_v2``), and judges them here so
+    the two checks agree."""
     try:
         edited = _parse_when(
             stale.get("source_last_edit_at"), "stale_copy.source_last_edit_at"
         )
     except FreshnessInputError:
+        if (
+            stale.get("metadata_retired") is True
+            and stale.get("source_last_edit_at") is None
+        ):
+            if now < RETIRED_METADATA_WAIT_UNTIL:
+                return (
+                    "Hub's file is stale, and Hub retired its v3 layer-metadata "
+                    "API (HTTP 410); waiting until 2027-03-01 or a rebuilt file"
+                ), None
+            return None, (
+                "Hub's file is stale and Hub retired its v3 layer-metadata API "
+                "(HTTP 410); winter wait ended 2027-03-01"
+            )
         return None, (
             f"Hub's file is stale and {agency}'s last edit to its layer could "
             "not be read"

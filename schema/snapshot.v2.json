@@ -151,7 +151,8 @@
               "properties": {
                 "source_last_edit_at": { "oneOf": [{ "type": "null" }, { "$ref": "#/$defs/datetime" }], "description": "The agency's last edit to its layer." },
                 "source_record_count": { "type": ["integer", "null"], "minimum": 0, "description": "Records in the agency's layer." },
-                "copy_record_count": { "type": "integer", "minimum": 0, "description": "Records in the last good read: the copy the data shown came from." }
+                "copy_record_count": { "type": "integer", "minimum": 0, "description": "Records in the last good read: the copy the data shown came from." },
+                "metadata_retired": { "type": "boolean", "description": "True when ArcGIS Hub answered HTTP 410 retiring its v3 dataset-metadata API on this attempt (docs/DECISIONS.md 0071 addendum 2027-01-01)." }
               }
             }
           }

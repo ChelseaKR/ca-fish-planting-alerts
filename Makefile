@@ -99,10 +99,13 @@ build:
 # SEC-11 / SEC-13: every locked package, dev group included, audited from the
 # lockfile itself. --strict fails on a package pip-audit could not check,
 # rather than skipping it.
+# GHSA-rr9w-vmjp-9cg9 / CVE-2026-137940 (2027-01-01): Pillow <= 13.0.0 ImageMath
+# overflow has no patched release on PyPI yet (13.0.0 is latest), and cfpa never
+# imports PIL.ImageMath (see pipeline/vex.cdx.json and pipeline/osv-scanner.toml).
 audit:
 	cd $(PIPELINE) && uv export --frozen --no-emit-project --format requirements-txt --quiet --output-file $(TMP)/audit/requirements.txt
-	cd $(PIPELINE) && $(UV_RUN) pip-audit --strict --require-hashes --disable-pip -r $(TMP)/audit/requirements.txt
-	osv-scanner scan --lockfile $(PIPELINE)/uv.lock
+	cd $(PIPELINE) && $(UV_RUN) pip-audit --strict --require-hashes --disable-pip --ignore-vuln GHSA-rr9w-vmjp-9cg9 -r $(TMP)/audit/requirements.txt
+	osv-scanner scan --config $(PIPELINE)/osv-scanner.toml --lockfile $(PIPELINE)/uv.lock
 
 # SEC-07: pinned scanner, pinned ruleset, --error so a finding fails the run.
 # --python pins the interpreter uvx builds the tool environment with. Left to

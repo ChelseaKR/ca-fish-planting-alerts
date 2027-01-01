@@ -1,0 +1,641 @@
+section,county,water,species,date,number,federal,size,per_pound,purpose
+county,Aurora,Plankinton Community Fishing Pond,Largemouth Bass,5/19/2026,50,,Adult,2.3,Maintenance
+county,Aurora,Plankinton Community Fishing Pond,Bluegill,9/10/2026,150,,Adult,5.0,Supplemental
+county,Aurora,Plankinton Community Fishing Pond,Channel Catfish,9/10/2026,10,,Adult,0.3,Supplemental
+county,Aurora,Plankinton Community Fishing Pond,Black Crappie,9/10/2026,40,,Adult,5.0,Supplemental
+county,Aurora,Plankinton Community Fishing Pond,Largemouth Bass,9/10/2026,10,,Adult,3.0,Supplemental
+county,Aurora,Wilmarth,Largemouth Bass,5/19/2026,"1,000",,Adult,2.3,Maintenance
+county,Beadle,Byron,Walleye,5/14/2026,"1,900,000",,Fry,0.0,Maintenance
+county,Beadle,Ravine Park,Yellow Perch,4/8/2026,80,,Adult,1.0,Maintenance
+county,Beadle,Staum,Largemouth Bass,5/19/2026,150,,Adult,2.3,Maintenance
+county,Bennett,Allen Dam,Rainbow Trout,3/4/2026,250,,Adult,0.6,Maintenance
+county,Bennett,Cedar Creek Dam #1,Rainbow Trout,2/26/2026,390,,Adult,0.6,Maintenance
+county,Bennett,Cedar Creek Dam #1,Rainbow Trout,3/4/2026,110,,Adult,0.6,Maintenance
+county,Bennett,Cedar Creek Dam #1,Rainbow Trout,10/22/2026,"1,000",,Adult,0.6,Maintenance
+county,Bennett,Cedar Creek Dam #2,Rainbow Trout,2/25/2026,350,,Adult,0.6,Maintenance
+county,Bennett,Little White River,Yellow Perch,4/23/2026,"1,200",,Adult,4.0,Supplemental
+county,Bennett,Little White River,Walleye,6/12/2026,"40,020",,Juvenile,"1,740.0",Maintenance
+county,Bon Homme,Henry,Walleye,6/11/2026,"8,294",,Juvenile,"1,276.0",Maintenance
+county,Brookings,Brush,Walleye,5/11/2026,"1,850,000",,Fry,0.0,Maintenance
+county,Brookings,Christensen,Saugeye,5/12/2026,"100,000",,Fry,0.0,Maintenance
+county,Brookings,Dakota Nature Park East,Largemouth Bass,5/21/2026,47,,Adult,2.5,Maintenance
+county,Brookings,Dakota Nature Park East,Bluegill,5/21/2026,326,,Adult,4.5,Maintenance
+county,Brookings,Dakota Nature Park East,Channel Catfish,5/21/2026,131,,Adult,0.5,Maintenance
+county,Brookings,Dakota Nature Park East,Rainbow Trout,10/8/2026,"1,072",,Adult,0.6,Maintenance
+county,Brookings,Dakota Nature Park West,Largemouth Bass,5/21/2026,164,,Adult,2.5,Maintenance
+county,Brookings,Dakota Nature Park West,Bluegill,5/21/2026,814,,Adult,4.5,Maintenance
+county,Brookings,Dakota Nature Park West,Channel Catfish,5/21/2026,338,,Adult,0.5,Maintenance
+county,Brookings,Dakota Nature Park West,Bluegill,6/26/2026,349,,Adult,3.0,Maintenance
+county,Brookings,Dakota Nature Park West,Bluegill,6/26/2026,349,,Adult,3.0,Supplemental
+county,Brookings,Indian Hills Urban Fishing Pond,Rainbow Trout,5/11/2026,736,,Adult,1.0,Maintenance
+county,Brookings,Interstate Urban Fishing Pond,Northern Pike,4/15/2026,191,,Adult,0.3,Supplemental
+county,Brookings,Interstate Urban Fishing Pond,Black Crappie,4/15/2026,20,,Adult,1.0,Supplemental
+county,Brookings,Nelson,Walleye,5/11/2026,"175,000",,Fry,0.0,Maintenance
+county,Brookings,Sinai,Muskellunge,6/3/2026,180,,Adult,1.1,Maintenance
+county,Brown,Elm,Saugeye,6/7/2026,"84,546",,Juvenile,"1,281.0",Maintenance
+county,Brown,Willow Creek,Saugeye,5/11/2026,"200,000",,Fry,0.0,Maintenance
+county,Brown,Wylie Park,Rainbow Trout,3/26/2026,"1,566",,Adult,1.2,Maintenance
+county,Brown,Wylie Park,Rainbow Trout,3/30/2026,44,,Adult,0.3,Maintenance
+county,Brown,Wylie Park,Rainbow Trout,4/1/2026,550,,Adult,1.1,Maintenance
+county,Brown,Wylie Park,Bluegill,5/19/2026,500,,Adult,6.0,Maintenance
+county,Brown,Wylie Park,Largemouth Bass,5/19/2026,200,,Adult,2.3,Maintenance
+county,Brown,Wylie Park,Rainbow Trout,9/29/2026,"1,050",,Adult,0.7,Maintenance
+county,Brown,Wylie Park,Rainbow Trout,10/14/2026,"1,176",,Adult,0.7,Maintenance
+county,Butte,Belle Fourche Reservoir,Yellow Perch,4/22/2026,"2,500",,Adult,4.0,Supplemental
+county,Butte,Belle Fourche Reservoir,Yellow Perch,4/23/2026,"5,000",,Adult,4.0,Supplemental
+county,Butte,Belle Fourche Reservoir,Gizzard Shad,5/4/2026,185,,Adult,2.0,Supplemental
+county,Butte,Belle Fourche Reservoir,Gizzard Shad,5/7/2026,215,,Adult,2.0,Maintenance
+county,Butte,Belle Fourche Reservoir,Gizzard Shad,5/8/2026,300,,Adult,2.0,Maintenance
+county,Butte,Newell,White Crappie,4/13/2026,35,,Adult,1.0,Supplemental
+county,Butte,Newell,Yellow Perch,4/22/2026,500,,Adult,4.0,Supplemental
+county,Butte,Newell,Gizzard Shad,5/6/2026,40,,Adult,3.0,Maintenance
+county,Butte,Newell,Gizzard Shad,5/7/2026,60,,Adult,2.0,Maintenance
+county,Campbell,Campbell,Bluegill,5/27/2026,100,,Adult,10.9,Maintenance
+county,Campbell,Campbell,Channel Catfish,7/30/2026,45,,Adult,0.5,Supplemental
+county,Charles Mix,Dante,Channel Catfish,9/30/2026,"1,250",,Juvenile,22.0,Maintenance
+county,Charles Mix,Dante,Largemouth Bass,9/30/2026,500,,Juvenile,42.0,Maintenance
+county,Charles Mix,Dante,Rainbow Trout,10/14/2026,900,,Adult,0.7,Maintenance
+county,Charles Mix,Lakeview FMA,Largemouth Bass,5/22/2026,100,,Adult,1.4,Maintenance
+county,Charles Mix,Lakeview FMA,Bluegill,6/2/2026,250,,Adult,2.3,New
+county,Charles Mix,Platte,Largemouth Bass,6/24/2026,"2,217",,Juvenile,295.0,Maintenance
+county,Charles Mix,Platte City Pond,Black Crappie,3/27/2026,50,,Adult,2.0,Maintenance
+county,Charles Mix,Platte City Pond,White Bass,5/13/2026,20,,Adult,1.0,Maintenance
+county,Charles Mix,Platte City Pond,Largemouth Bass,5/18/2026,30,,Adult,2.0,Maintenance
+county,Charles Mix,Platte City Pond,Bluegill,5/18/2026,50,,Adult,4.0,Maintenance
+county,Charles Mix,Platte City Pond,Channel Catfish,6/3/2026,20,,Adult,0.3,Maintenance
+county,Charles Mix,Snake Creek Kids Fishing Pond,Black Crappie,3/27/2026,100,,Adult,2.0,Maintenance
+county,Charles Mix,Snake Creek Kids Fishing Pond,Black Crappie,3/27/2026,50,,Adult,2.0,Maintenance
+county,Charles Mix,Snake Creek Kids Fishing Pond,White Bass,5/13/2026,30,,Adult,1.0,Maintenance
+county,Charles Mix,Snake Creek Kids Fishing Pond,Largemouth Bass,5/18/2026,50,,Adult,2.0,Maintenance
+county,Charles Mix,Snake Creek Kids Fishing Pond,Channel Catfish,6/3/2026,50,,Adult,0.3,Maintenance
+county,Clark,Bailey,Walleye,5/7/2026,"100,000",,Fry,0.0,Maintenance
+county,Clark,Casey Slough,Walleye,5/11/2026,"425,000",,Fry,0.0,Maintenance
+county,Clark,Christopherson,Saugeye,5/12/2026,"300,000",,Fry,0.0,Maintenance
+county,Clark,Dry 1,Walleye,5/11/2026,"1,450,000",,Fry,0.0,Maintenance
+county,Clark,Dry 2,Walleye,5/13/2026,"4,500,000",,Fry,0.0,Maintenance
+county,Clark,Indian Springs,Yellow Perch,4/1/2026,"4,000",,Adult,25.0,Supplemental
+county,Clark,North Swan,Walleye,5/8/2026,"100,000",,Fry,0.0,Maintenance
+county,Clark,Reid,Walleye,5/7/2026,"600,000",,Fry,0.0,Maintenance
+county,Clark,Seefeldt,Saugeye,5/12/2026,"300,000",,Fry,0.0,Maintenance
+county,Codington,Bramble CFP,Northern Pike,4/15/2026,125,,Adult,0.3,Maintenance
+county,Codington,Bramble CFP,Bluegill,5/26/2026,200,,Adult,5.0,Maintenance
+county,Codington,Bramble CFP,White Bass,6/1/2026,76,,Adult,0.5,Maintenance
+county,Codington,Dry,Walleye,5/7/2026,"700,000",,Fry,0.0,Maintenance
+county,Codington,Forsberg City Park,Largemouth Bass,7/7/2026,3,,Adult,2.0,Maintenance
+county,Codington,Forsberg City Park,Bluegill,7/7/2026,215,,Adult,4.5,Maintenance
+county,Codington,Forsberg City Park,Bluegill,7/7/2026,35,,Adult,15.0,Maintenance
+county,Codington,Forsberg Park City Park,Walleye,5/14/2026,"100,000",,Fry,0.0,Maintenance
+county,Codington,Forsberg Park City Park,Largemouth Bass,5/26/2026,515,,Adult,2.1,Maintenance
+county,Codington,Goose,Walleye,5/8/2026,"1,100,000",,Fry,0.0,Maintenance
+county,Codington,Grass,Walleye,5/13/2026,"1,125,000",,Fry,0.0,Maintenance
+county,Codington,Horseshoe,Walleye,5/14/2026,"800,000",,Fry,0.0,Maintenance
+county,Codington,Kampeska,Walleye,5/15/2026,"5,200,000",,Fry,0.0,Maintenance
+county,Codington,Kampeska,Largemouth Bass,5/22/2026,"20,000",,Fry,0.0,Maintenance
+county,Codington,Kampeska Pits,Bluegill,5/19/2026,900,,Adult,6.0,Maintenance
+county,Codington,Kampeska Pits,Largemouth Bass,5/19/2026,400,,Adult,2.3,Maintenance
+county,Codington,Lions CFP,Rainbow Trout,3/26/2026,705,,Adult,1.2,Maintenance
+county,Codington,Lions CFP,Rainbow Trout,3/26/2026,465,,Adult,0.8,Maintenance
+county,Codington,Lions CFP,Rainbow Trout,3/30/2026,37,,Adult,0.3,Maintenance
+county,Codington,Lions CFP,Rainbow Trout,4/1/2026,272,,Adult,1.1,Maintenance
+county,Codington,Lions CFP,Rainbow Trout,9/29/2026,900,,Adult,0.7,Maintenance
+county,Codington,Long,Walleye,5/8/2026,"1,450,000",,Fry,0.0,Maintenance
+county,Codington,Punished Woman,Walleye,5/14/2026,"500,000",,Fry,0.0,Maintenance
+county,Codington,Redlin South CFP,Rainbow Trout,3/31/2026,705,,Adult,1.1,Maintenance
+county,Codington,Wolf Slough,Walleye,5/13/2026,"300,000",,Fry,0.0,Maintenance
+county,Corson,Morristown East,Smallmouth Bass,7/29/2026,112,,Juvenile,6.0,Supplemental
+county,Corson,Pudwell,Largemouth Bass,5/28/2026,200,,Adult,1.4,Maintenance
+county,Corson,Trail City,Largemouth Bass,6/29/2026,120,,Juvenile,4.0,Transfer
+county,Corson,Trail City,Yellow Perch,7/23/2026,"3,357",,Juvenile,74.6,Supplemental
+county,Custer,Bismark,Rainbow Trout,3/17/2026,500,,Adult,0.6,Maintenance
+county,Custer,Bismark,Rainbow Trout,4/1/2026,500,,Adult,1.5,Maintenance
+county,Custer,Bismark,Rainbow Trout,4/30/2026,390,,Adult,1.2,Maintenance
+county,Custer,Bismark,Rainbow Trout,4/30/2026,360,,Adult,1.0,Maintenance
+county,Custer,Bismark,Rainbow Trout,6/1/2026,750,,Adult,1.5,Maintenance
+county,Custer,Bismark,Rainbow Trout,9/17/2026,750,,Adult,0.7,Maintenance
+county,Custer,Bismark,Rainbow Trout,9/18/2026,250,,Adult,0.7,Maintenance
+county,Custer,Center,Rainbow Trout,4/1/2026,"1,400",,Adult,1.5,Maintenance
+county,Custer,Center,Rainbow Trout,4/7/2026,100,,Adult,0.5,Maintenance
+county,Custer,Center,Rainbow Trout,4/7/2026,543,,Adult,1.4,Maintenance
+county,Custer,Center,Rainbow Trout,4/8/2026,"1,357",,Adult,1.4,Maintenance
+county,Custer,Center,Rainbow Trout,6/9/2026,"1,100",,Adult,1.0,Maintenance
+county,Custer,Center,Rainbow Trout,9/10/2026,870,,Adult,0.7,Maintenance
+county,Custer,Center,Rainbow Trout,9/11/2026,288,,Adult,0.2,Maintenance
+county,Custer,Center,Rainbow Trout,9/15/2026,"1,130",,Adult,0.7,Maintenance
+county,Custer,Center,Rainbow Trout,9/15/2026,576,,Adult,0.2,Introductory
+county,Custer,Center,Rainbow Trout,9/16/2026,576,,Adult,0.2,Maintenance
+county,Custer,Center,Rainbow Trout,9/17/2026,288,,Adult,0.2,Maintenance
+county,Custer,Center,Rainbow Trout,9/18/2026,"1,056",,Adult,0.6,Maintenance
+county,Custer,Center,Rainbow Trout,9/21/2026,288,,Adult,0.2,Maintenance
+county,Custer,Center,Rainbow Trout,9/22/2026,288,,Adult,0.2,Maintenance
+county,Custer,Cow Camp Pond,Rainbow Trout,11/6/2026,125,,Juvenile,5.9,Maintenance
+county,Custer,Fishermans Flat,Rainbow Trout,11/6/2026,125,,Juvenile,5.9,Maintenance
+county,Custer,French Creek,Rainbow Trout,4/13/2026,800,,Adult,1.3,Maintenance
+county,Custer,French Creek,Rainbow Trout,5/27/2026,400,,Adult,1.5,Maintenance
+county,Custer,Grace Coolidge Creek,Rainbow Trout,5/6/2026,700,,Adult,1.0,Maintenance
+county,Custer,Grace Coolidge Creek,Rainbow Trout,6/1/2026,800,,Adult,1.5,Maintenance
+county,Custer,Grace Coolidge Creek,Rainbow Trout,9/22/2026,600,,Adult,0.7,Maintenance
+county,Custer,Grace Coolidge Dams,Rainbow Trout,5/6/2026,700,,Adult,1.0,Maintenance
+county,Custer,Grace Coolidge Dams,Rainbow Trout,6/23/2026,800,,Adult,1.5,Maintenance
+county,Custer,Grace Coolidge Dams,Rainbow Trout,9/16/2026,600,,Adult,0.7,Maintenance
+county,Custer,Lakota,Rainbow Trout,4/1/2026,700,,Adult,1.5,Maintenance
+county,Custer,Lakota,Northern Pike,4/1/2026,130,,Adult,1.0,Maintenance
+county,Custer,Lakota,Rainbow Trout,9/25/2026,700,,Adult,0.9,Maintenance
+county,Custer,Legion,Rainbow Trout,3/17/2026,400,,Adult,0.6,Maintenance
+county,Custer,Legion,Rainbow Trout,4/13/2026,400,,Adult,1.2,Maintenance
+county,Custer,Legion,Rainbow Trout,5/22/2026,140,,Adult,1.0,Maintenance
+county,Custer,Legion,Rainbow Trout,5/22/2026,260,,Adult,0.9,Maintenance
+county,Custer,Legion,Rainbow Trout,9/24/2026,800,,Adult,0.7,Maintenance
+county,Custer,Mortenson - Dreamcatcher Pond,Rainbow Trout,4/1/2026,300,,Adult,1.5,Maintenance
+county,Custer,Powerline Draw,Rainbow Trout,11/6/2026,125,,Juvenile,5.9,Maintenance
+county,Custer,Robbers Roost,Rainbow Trout,11/6/2026,125,,Juvenile,5.9,Maintenance
+county,Custer,Spokane Fish Management Agreement,Rainbow Trout,5/27/2026,100,,Adult,0.9,Maintenance
+county,Custer,Stockade,Walleye,6/12/2026,"30,450",,Juvenile,"1,740.0",Maintenance
+county,Custer,Stockade,Walleye,9/24/2026,"10,710",,Juvenile,6.5,Maintenance
+county,Custer,Sylvan,Rainbow Trout,4/1/2026,"1,200",,Adult,1.2,Maintenance
+county,Custer,Sylvan,Rainbow Trout,4/7/2026,113,,Adult,0.5,Maintenance
+county,Custer,Sylvan,Rainbow Trout,4/7/2026,543,,Adult,1.4,Maintenance
+county,Custer,Sylvan,Rainbow Trout,4/8/2026,544,,Adult,1.4,Maintenance
+county,Custer,Sylvan,Rainbow Trout,5/21/2026,"1,200",,Adult,1.0,Maintenance
+county,Custer,Sylvan,Rainbow Trout,6/15/2026,"1,200",,Adult,0.9,Maintenance
+county,Custer,Sylvan,Rainbow Trout,9/9/2026,"1,600",,Adult,0.7,Maintenance
+county,Custer,Sylvan,Rainbow Trout,9/10/2026,800,,Adult,0.7,Maintenance
+county,Day,Anderson,Walleye,6/18/2026,"11,737",,Juvenile,631.0,Maintenance
+county,Day,Blue Dog Hatchery,Yellow Perch,4/1/2026,640,,Adult,4.0,Transfer
+county,Day,Blue Dog Hatchery,Yellow Perch,4/1/2026,"1,250",,Adult,25.0,Transfer
+county,Day,Enemy Swim,Walleye,6/9/2026,"151,010",,Juvenile,"1,609.0",Maintenance
+county,Day,Enemy Swim,Walleye,10/13/2026,"3,169",,Juvenile,15.2,Maintenance
+county,Day,Enemy Swim,Walleye,10/14/2026,"11,410",,Juvenile,14.2,Maintenance
+county,Day,Grant,Walleye,5/14/2026,"200,000",,Fry,0.0,Maintenance
+county,Day,Gravley,Walleye,5/14/2026,"200,000",,Fry,0.0,Maintenance
+county,Day,Hauge,Walleye,5/14/2026,"300,000",,Fry,0.0,Maintenance
+county,Day,Hauge West,Walleye,7/28/2026,"12,327",,Juvenile,110.5,Maintenance
+county,Day,Haugen GPA,Saugeye,7/23/2026,"1,566",,Juvenile,116.0,Maintenance
+county,Day,Hayenga,Walleye,5/14/2026,"200,000",,Fry,0.0,Maintenance
+county,Day,Horseshoe,Walleye,5/8/2026,"300,000",,Fry,0.0,Maintenance
+county,Day,Ingvold,Walleye,5/14/2026,"200,000",,Fry,0.0,Maintenance
+county,Day,Krause East,Walleye,5/9/2026,"100,000",,Fry,0.0,Maintenance
+county,Day,Krause West,Walleye,5/9/2026,"75,000",,Fry,0.0,Maintenance
+county,Day,Lardy,Walleye,5/14/2026,"300,000",,Fry,0.0,Maintenance
+county,Day,Lynn,Walleye,5/9/2026,"800,000",,Fry,0.0,Maintenance
+county,Day,Lynn,Muskellunge,6/3/2026,165,,Adult,1.1,Maintenance
+county,Day,Lynn,Muskellunge,10/21/2026,"1,442",,Juvenile,3.9,Maintenance
+county,Day,Middle Lynn,Muskellunge,6/3/2026,120,,Adult,1.1,Maintenance
+county,Day,Pickerel,Walleye,10/8/2026,"3,845",,Juvenile,10.8,Maintenance
+county,Day,Pickerel,Walleye,10/13/2026,"10,032",,Juvenile,15.2,Maintenance
+county,Day,Pierpont,Saugeye,5/12/2026,"75,000",,Fry,0.0,Maintenance
+county,Day,Rush South,Walleye,5/9/2026,"850,000",,Fry,0.0,Maintenance
+county,Day,Stangland Slough,Walleye,6/16/2026,"18,797",,Juvenile,878.0,Maintenance
+county,Day,Stianson,Saugeye,6/15/2026,"10,735",,Juvenile,568.0,Maintenance
+county,Deuel,Astoria,Walleye,5/14/2026,"100,000",,Fry,0.0,Maintenance
+county,Deuel,Bullhead,Walleye,4/24/2026,"112,500",,Fry,0.0,Experimental
+county,Deuel,Bullhead,Walleye,5/7/2026,"113,000",,Fry,0.0,Maintenance
+county,Deuel,Clear,Walleye,5/5/2026,"129,840",,Fry,"123,657.0",Experimental
+county,Deuel,Clear,Walleye,5/7/2026,"131,000",,Fry,0.0,Maintenance
+county,Deuel,Coteau South,Walleye,5/14/2026,"200,000",,Fry,0.0,Maintenance
+county,Deuel,Ketchum,Walleye,5/14/2026,"100,000",,Fry,0.0,Maintenance
+county,Deuel,Oliver,Walleye,5/14/2026,"200,000",,Fry,0.0,Maintenance
+county,Deuel,Round,Walleye,5/7/2026,"525,000",,Fry,0.0,Maintenance
+county,Deuel,School,Walleye,5/14/2026,"400,000",,Fry,0.0,Maintenance
+county,Dewey,Little Moreau #2,Rainbow Trout,10/14/2026,960,,Adult,0.7,Maintenance
+county,Douglas,Armour Kids Fishing Pond,Black Crappie,3/23/2026,300,,Adult,2.0,Supplemental
+county,Douglas,Armour Kids Fishing Pond,White Bass,5/13/2026,100,,Adult,1.0,Maintenance
+county,Douglas,Armour Kids Fishing Pond,Largemouth Bass,5/18/2026,100,,Adult,2.0,Maintenance
+county,Douglas,Armour Kids Fishing Pond,Bluegill,5/18/2026,150,,Adult,4.0,Maintenance
+county,Douglas,Armour Kids Fishing Pond,Channel Catfish,6/3/2026,100,,Adult,0.3,Maintenance
+county,Douglas,Armour Kids Fishing Pond,Rainbow Trout,10/14/2026,980,,Adult,0.6,Maintenance
+county,Edmunds,Mina,Saugeye,6/7/2026,"42,273",,Juvenile,"1,281.0",Maintenance
+county,Edmunds,Mina,Saugeye,6/7/2026,"15,756",,Juvenile,"1,212.0",Maintenance
+county,Edmunds,Mina C-Store Pond,Bluegill,5/19/2026,150,,Adult,6.0,Maintenance
+county,Edmunds,Mina C-Store Pond,Largemouth Bass,5/19/2026,60,,Adult,2.3,Maintenance
+county,Edmunds,Roscoe,Yellow Perch,7/9/2026,237,,Juvenile,20.0,Supplemental
+county,Edmunds,Roscoe,Yellow Perch,7/13/2026,390,,Juvenile,20.0,Supplemental
+county,Edmunds,Roscoe,Yellow Perch,7/14/2026,413,,Juvenile,20.0,Supplemental
+county,Edmunds,Roscoe,Yellow Perch,7/22/2026,"6,754",,Juvenile,90.7,Supplemental
+county,Edmunds,Scatterwood North,Walleye,5/8/2026,"600,000",,Fry,0.0,Maintenance
+county,Fall River,Angostura Reservoir,Walleye,4/24/2026,"5,000,000",Y,Fry,"3,500.0",Supplemental
+county,Fall River,Coldbrook,Rainbow Trout,3/23/2026,330,,Adult,0.5,Maintenance
+county,Fall River,Coldbrook,Rainbow Trout,3/23/2026,670,,Adult,1.5,Maintenance
+county,Fall River,Coldbrook,Rainbow Trout,5/22/2026,500,,Adult,1.0,Maintenance
+county,Fall River,Coldbrook,Rainbow Trout,6/26/2026,"1,000",,Adult,1.5,Maintenance
+county,Fall River,Coldbrook,Rainbow Trout,10/8/2026,500,,Adult,0.8,Maintenance
+county,Fall River,Cottonwood Springs,Rainbow Trout,3/23/2026,165,,Adult,0.5,Maintenance
+county,Fall River,Cottonwood Springs,Rainbow Trout,3/23/2026,335,,Adult,1.5,Maintenance
+county,Fall River,Cottonwood Springs,Rainbow Trout,6/26/2026,500,,Adult,1.3,Maintenance
+county,Fall River,Cottonwood Springs,Rainbow Trout,10/8/2026,500,,Adult,0.8,Maintenance
+county,Fall River,Edgemont Airport South Pond,Rainbow Trout,4/1/2026,200,,Adult,1.3,Maintenance
+county,Fall River,Edgemont Airport South Pond,Rainbow Trout,6/26/2026,400,,Adult,1.3,Maintenance
+county,Fall River,Edgemont City Pond,Rainbow Trout,4/1/2026,200,,Adult,1.3,Maintenance
+county,Fall River,Edgemont City Pond,Rainbow Trout,6/26/2026,200,,Adult,1.3,Maintenance
+county,Faulk,Cresbard,Walleye,6/12/2026,"6,362",,Juvenile,"2,545.0",Maintenance
+county,Faulk,Faulkton,Largemouth Bass,5/28/2026,160,,Adult,1.4,Maintenance
+county,Faulk,Faulkton,Walleye,6/12/2026,"6,362",,Juvenile,"2,545.0",Maintenance
+county,Grant,Berkner Pond,Northern Pike,4/1/2026,90,,Adult,0.3,Maintenance
+county,Grant,Berkner Pond,Bluegill,5/19/2026,200,,Adult,6.0,Maintenance
+county,Grant,Berkner Pond,Largemouth Bass,5/19/2026,80,,Adult,2.3,Maintenance
+county,Grant,Berkner Pond,White Bass,6/1/2026,120,,Adult,0.5,Maintenance
+county,Grant,Flynn Pond,Rainbow Trout,3/31/2026,705,,Adult,1.1,Maintenance
+county,Grant,Hunter’s Quarry,Rainbow Trout,4/1/2026,497,,Adult,1.2,Maintenance
+county,Grant,Summit,Walleye,5/14/2026,"200,000",,Fry,0.0,Maintenance
+county,Gregory,Fairfax,Black Crappie,3/24/2026,250,,Adult,2.0,Supplemental
+county,Gregory,Fairfax,Black Crappie,3/27/2026,150,,Adult,2.0,Maintenance
+county,Hamlin,Fedt Slough,Walleye,5/14/2026,"250,000",,Fry,0.0,Maintenance
+county,Hamlin,Three Buck,Walleye,5/10/2026,"300,000",,Fry,0.0,Maintenance
+county,Hand,Dakotah,Rainbow Trout,10/7/2026,600,,Adult,1.0,Maintenance
+county,Hand,Jones,Largemouth Bass,5/27/2026,175,,Adult,1.4,Maintenance
+county,Hanson,Miller FMA,Rainbow Trout,10/6/2026,"1,001",,Adult,1.0,Maintenance
+county,Harding,Gardner,Gizzard Shad,5/7/2026,100,,Adult,2.0,Maintenance
+county,Harding,Gardner,Walleye,6/12/2026,"30,719",,Juvenile,"1,807.0",Maintenance
+county,Hughes,Capitol,Channel Catfish,3/4/2026,12,,Adult,0.5,Transfer
+county,Hughes,Capitol,Channel Catfish,3/5/2026,11,,Adult,0.5,Transfer
+county,Hughes,Capitol,Channel Catfish,3/10/2026,75,,Adult,0.5,Transfer
+county,Hughes,Capitol,Northern Pike,3/23/2026,30,,Adult,0.3,Transfer
+county,Hughes,Capitol,Black Crappie,3/27/2026,100,,Adult,4.0,Transfer
+county,Hughes,Capitol,Yellow Perch,4/30/2026,750,Y,Adult,10.0,Supplemental
+county,Hughes,Capitol,White Bass,5/4/2026,15,,Adult,0.5,Transfer
+county,Hughes,Capitol,White Bass,5/12/2026,117,,Adult,0.8,Transfer
+county,Hughes,Capitol,Largemouth Bass,5/21/2026,329,,Adult,1.4,Maintenance
+county,Hughes,Capitol,Bluegill,5/27/2026,400,,Adult,10.9,Maintenance
+county,Hughes,Capitol,Smallmouth Bass,6/2/2026,47,,Adult,0.7,Transfer
+county,Hughes,Capitol Lake,Rainbow Trout,10/13/2026,"1,356",,Adult,1.0,Maintenance
+county,Hughes,Capitol Lake,Rainbow Trout,10/14/2026,234,,Adult,0.2,Maintenance
+county,Hughes,Mikkelson Pond,Channel Catfish,3/11/2026,41,,Adult,0.5,Transfer
+county,Hughes,Mikkelson Pond,Black Crappie,3/27/2026,50,,Adult,4.0,Transfer
+county,Hughes,Mikkelson Pond,Yellow Perch,4/30/2026,500,Y,Adult,10.0,Supplemental
+county,Hughes,Mikkelson Pond,White Bass,5/13/2026,45,,Adult,0.8,Transfer
+county,Hughes,Mikkelson Pond,Largemouth Bass,5/21/2026,175,,Adult,1.4,Maintenance
+county,Hughes,Mikkelson Pond,Bluegill,5/27/2026,260,,Adult,10.9,Maintenance
+county,Hughes,Mikkelson Pond,Smallmouth Bass,6/2/2026,20,,Adult,0.7,Transfer
+county,Hughes,Mikkelson Pond,Rainbow Trout,10/12/2026,678,,Adult,1.0,Maintenance
+county,Hughes,Woodruff,Bluegill,5/29/2026,350,,Adult,8.0,Transfer
+county,Hutchinson,Freeman Community Fishing Pond,Largemouth Bass,5/13/2026,100,,Adult,2.3,Maintenance
+county,Hutchinson,Freeman Community Fishing Pond,Bluegill,6/11/2026,145,,Adult,3.0,Supplemental
+county,Hutchinson,Freeman Community Fishing Pond,Black Crappie,6/11/2026,20,,Adult,3.0,Supplemental
+county,Hutchinson,Freeman Community Fishing Pond,Largemouth Bass,6/11/2026,15,,Adult,0.5,Supplemental
+county,Hutchinson,Freeman Community Fishing Pond,Channel Catfish,6/11/2026,9,,Adult,0.2,Maintenance
+county,Hutchinson,Menno,Channel Catfish,5/4/2026,"4,000",,Juvenile,49.0,Supplemental
+county,Hutchinson,Tripp,Largemouth Bass,5/13/2026,100,,Adult,2.3,Maintenance
+county,Hyde,Holabird,Bluegill,5/29/2026,290,,Adult,8.0,Transfer
+county,Hyde,Mission,Bluegill,5/28/2026,200,,Adult,8.0,Transfer
+county,Hyde,Rezac,Yellow Perch,4/30/2026,"2,500",Y,Adult,10.0,Introductory
+county,Hyde,Rezac,Walleye,5/12/2026,"250,000",,Fry,0.0,Maintenance
+county,Jerauld,Eilers FMA,Bluegill,9/10/2026,150,,Adult,5.0,Introductory
+county,Jerauld,Eilers FMA,Black Crappie,9/10/2026,100,,Adult,5.0,Introductory
+county,Jerauld,Eilers FMA,Channel Catfish,9/10/2026,3,,Adult,0.3,Introductory
+county,Jerauld,Eilers FMA,Largemouth Bass,9/10/2026,10,,Juvenile,3.0,Introductory
+county,Jones,Lower Booth,Bluegill,5/28/2026,478,,Adult,20.0,Maintenance
+county,Jones,Murdo City Pond,Largemouth Bass,5/21/2026,329,,Adult,1.4,Maintenance
+county,Kingsbury,Arlington Community Fishing Pond,Northern Pike,4/16/2026,25,,Adult,0.3,Maintenance
+county,Kingsbury,Arlington Community Fishing Pond,Largemouth Bass,5/13/2026,40,,Adult,2.3,Maintenance
+county,Kingsbury,Hwy 81 Southwest,Walleye,6/11/2026,"10,208",,Juvenile,"1,276.0",Maintenance
+county,Kingsbury,Thompson,Walleye,5/10/2026,"6,250,000",,Fry,0.0,Maintenance
+county,Kingsbury,Whitewood,Walleye,5/11/2026,"2,500,000",,Fry,0.0,Maintenance
+county,Lake,Brant,Walleye,6/11/2026,"73,370",,Juvenile,"1,276.0",Maintenance
+county,Lake,Fods Slough,Yellow Perch,4/9/2026,120,,Adult,1.8,Maintenance
+county,Lake,George,Walleye,6/11/2026,"14,036",,Juvenile,"1,276.0",Maintenance
+county,Lake,Henry,Walleye,5/5/2026,"101,582",,Fry,"123,657.0",Experimental
+county,Lake,Henry,Walleye,5/7/2026,"107,000",,Fry,0.0,Maintenance
+county,Lake,Herman,Saugeye,6/7/2026,"123,624",,Juvenile,"1,212.0",Maintenance
+county,Lake,Herman Pond,Channel Catfish,9/2/2026,"2,480",,Juvenile,62.0,Introductory
+county,Lake,Madison,Walleye,6/11/2026,"184,890",,Juvenile,"1,276.0",Maintenance
+county,Lake,Madison CFP,Rainbow Trout,10/7/2026,500,,Adult,1.0,Maintenance
+county,Lawrence,Cox,Rainbow Trout,1/27/2026,327,,Adult,0.4,Maintenance
+county,Lawrence,Cox,Rainbow Trout,3/9/2026,375,,Adult,1.1,Maintenance
+county,Lawrence,Cox,Rainbow Trout,4/9/2026,420,,Adult,0.8,Maintenance
+county,Lawrence,Cox,Rainbow Trout,8/5/2026,623,,Adult,0.7,Maintenance
+county,Lawrence,Cox,Rainbow Trout,9/22/2026,288,,Adult,0.2,Maintenance
+county,Lawrence,Dalton,Rainbow Trout,4/8/2026,600,,Adult,1.4,Maintenance
+county,Lawrence,Dalton,Rainbow Trout,7/10/2026,450,,Adult,1.0,Maintenance
+county,Lawrence,Frawley Pond,Rainbow Trout,11/9/2026,250,,Adult,1.3,Maintenance
+county,Lawrence,Iron Creek Lake,Rainbow Trout,4/7/2026,600,,Adult,0.3,Maintenance
+county,Lawrence,Iron Creek Lake,Rainbow Trout,4/8/2026,"1,488",,Adult,0.8,Maintenance
+county,Lawrence,Iron Creek Lake,Rainbow Trout,4/9/2026,600,,Adult,0.3,Maintenance
+county,Lawrence,Iron Creek Lake,Rainbow Trout,4/10/2026,"1,760",,Adult,1.0,Maintenance
+county,Lawrence,Iron Creek Lake,Rainbow Trout,9/15/2026,"1,056",,Adult,0.6,Maintenance
+county,Lawrence,Mirror Lower,Rainbow Trout,2/12/2026,361,,Adult,0.4,Maintenance
+county,Lawrence,Mirror Lower,Rainbow Trout,3/9/2026,330,,Adult,1.0,Maintenance
+county,Lawrence,Mirror Lower,Rainbow Trout,4/9/2026,558,,Adult,0.8,Maintenance
+county,Lawrence,Mirror Lower,Rainbow Trout,6/1/2026,16,,Adult,0.2,Maintenance
+county,Lawrence,Mirror Lower,Largemouth Bass,6/1/2026,124,,Adult,1.4,Supplemental
+county,Lawrence,Mirror Lower,Channel Catfish,6/2/2026,100,,Adult,0.3,Maintenance
+county,Lawrence,Mirror Lower,Rainbow Trout,9/9/2026,472,,,0.3,Maintenance
+county,Lawrence,Mirror Lower,Channel Catfish,10/29/2026,"1,325",,Adult,12.7,Maintenance
+county,Lawrence,Mirror Upper,Rainbow Trout,2/12/2026,399,,Adult,0.4,Maintenance
+county,Lawrence,Mirror Upper,Rainbow Trout,3/9/2026,330,,Adult,1.0,Maintenance
+county,Lawrence,Mirror Upper,Rainbow Trout,4/9/2026,558,,Adult,0.8,Maintenance
+county,Lawrence,Mirror Upper,Rainbow Trout,8/5/2026,656,,Adult,0.7,Maintenance
+county,Lawrence,Mirror Upper,Rainbow Trout,9/14/2026,288,,Adult,0.2,Maintenance
+county,Lawrence,Reausaw,Rainbow Trout,4/14/2026,"1,500",,Adult,1.5,Maintenance
+county,Lawrence,Reausaw,Rainbow Trout,9/21/2026,500,,Adult,0.7,Maintenance
+county,Lawrence,Roubaix,Rainbow Trout,4/14/2026,"1,782",,Adult,1.2,Maintenance
+county,Lawrence,Roubaix,Rainbow Trout,4/14/2026,718,,Adult,1.5,Maintenance
+county,Lawrence,Roubaix,Rainbow Trout,10/2/2026,800,,Adult,0.8,Maintenance
+county,Lawrence,Strawberry Hill Pond,Rainbow Trout,4/9/2026,330,,Adult,1.0,Maintenance
+county,Lincoln,Alvin,Saugeye,5/12/2026,"100,000",,Fry,0.0,Maintenance
+county,Lincoln,Alvin,Saugeye,6/7/2026,"16,968",,Juvenile,"1,212.0",Maintenance
+county,Lincoln,Alvin,Channel Catfish,9/2/2026,"9,610",,Juvenile,62.0,Supplemental
+county,Lincoln,Canton CFP,Bluegill,8/18/2026,275,,Adult,5.0,Introductory
+county,Lincoln,Canton CFP,Black Crappie,8/18/2026,200,,Adult,5.0,Introductory
+county,Lincoln,Canton CFP,Channel Catfish,8/18/2026,40,,Adult,0.3,Introductory
+county,Lincoln,Canton CFP,Largemouth Bass,8/18/2026,15,,Adult,1.0,Introductory
+county,Lincoln,Lake Ole – Harrisburg,Largemouth Bass,5/21/2026,33,,Adult,2.5,Maintenance
+county,Lincoln,Lake Ole – Harrisburg,Bluegill,5/21/2026,163,,Adult,4.5,Maintenance
+county,Lincoln,Lake Ole – Harrisburg,Bluegill,6/26/2026,70,,Adult,3.0,Maintenance
+county,Lincoln,Lake Ole – Harrisburg,Bluegill,6/26/2026,70,,Adult,3.0,Supplemental
+county,Lincoln,Lake Ole – Harrisburg,Rainbow Trout,10/7/2026,500,,Adult,1.0,Maintenance
+county,Lincoln,Rollings GPA,Largemouth Bass,5/13/2026,100,,Adult,2.3,Maintenance
+county,Lincoln,Rollings GPA,Rainbow Trout,10/14/2026,814,,Adult,1.0,Maintenance
+county,Lincoln,Tea South CFP,Rainbow Trout,10/14/2026,678,,Adult,1.0,Maintenance
+county,Lincoln,Tea South Community Fishing Pond,Rainbow Trout,4/9/2026,500,,Adult,1.4,Maintenance
+county,Lincoln,Tea South Community Fishing Pond,Largemouth Bass,5/13/2026,50,,Adult,2.3,Maintenance
+county,Lincoln,Worthing CFP,Rainbow Trout,10/14/2026,226,,Adult,1.0,Maintenance
+county,Lincoln,Worthing Community Fishing Pond,Largemouth Bass,5/13/2026,50,,Adult,2.3,Maintenance
+county,Lyman,Brakke,Walleye,9/18/2026,"1,600",,Juvenile,6.4,Maintenance
+county,Lyman,Brakke,Walleye,10/8/2026,"1,603",,Juvenile,7.0,Maintenance
+county,Lyman,Byre,Walleye,9/18/2026,"1,600",,Juvenile,6.4,Maintenance
+county,Lyman,Byre,Walleye,10/8/2026,"1,604",,Juvenile,10.8,Maintenance
+county,Lyman,Fate,Walleye,9/18/2026,"1,600",,Juvenile,6.4,Maintenance
+county,Lyman,Fate,Walleye,10/8/2026,"1,070",,Juvenile,10.8,Maintenance
+county,Lyman,Fate,Walleye,10/8/2026,502,,Juvenile,7.0,Maintenance
+county,Lyman,Lookout Dam,Bluegill,5/28/2026,150,,Adult,8.0,Transfer
+county,Lyman,Reliance,Black Crappie,3/23/2026,601,,Adult,2.0,Supplemental
+county,Lyman,Reliance,Channel Catfish,9/30/2026,"1,250",,Juvenile,22.0,Maintenance
+county,Lyman,Reliance,Largemouth Bass,9/30/2026,"1,099",,Juvenile,42.0,Supplemental
+county,Marshall,Buffalo South,Walleye,5/11/2026,"900,000",,Fry,0.0,Maintenance
+county,Marshall,Bullhead,Walleye,5/13/2026,"100,000",,Fry,0.0,Maintenance
+county,Marshall,Clear,Walleye,10/6/2026,"5,742",,Juvenile,13.4,Maintenance
+county,Marshall,Clear,Walleye,10/7/2026,"7,006",,Juvenile,14.4,Maintenance
+county,Marshall,Cottonwood,Walleye,5/13/2026,"175,000",,Fry,0.0,Maintenance
+county,Marshall,Nine Mile,Walleye,6/18/2026,"14,825",,Juvenile,658.0,Maintenance
+county,Marshall,Piyas,Walleye,5/11/2026,"750,000",,Fry,0.0,Maintenance
+county,Marshall,Red Iron South,Walleye,5/12/2026,"300,000",,Fry,0.0,Maintenance
+county,Marshall,Roy,Walleye,6/11/2026,"150,475",,Juvenile,"1,343.0",Maintenance
+county,Marshall,White,Saugeye,5/12/2026,"200,000",,Fry,0.0,Maintenance
+county,McCook,Lehrman Slough,Bluegill,6/16/2026,500,,Adult,4.0,Introductory
+county,McCook,Lehrman Slough,Black Crappie,6/16/2026,60,,Adult,3.0,Introductory
+county,McCook,Lehrman Slough,Channel Catfish,6/16/2026,10,,Adult,0.2,Introductory
+county,McCook,Lehrman Slough,Bluegill,6/26/2026,404,,Adult,3.0,Supplemental
+county,McCook,Lehrman Slough,Bluegill,6/26/2026,404,,Adult,3.0,Supplemental
+county,McPherson,Eureka,Bluegill,5/27/2026,305,,Adult,10.9,Maintenance
+county,McPherson,Eureka,Largemouth Bass,7/15/2026,114,,Juvenile,3.0,Supplemental
+county,McPherson,Keisz,Yellow Perch,4/30/2026,400,,Adult,8.0,Supplemental
+county,McPherson,Keisz,Yellow Perch,7/23/2026,"3,730",,Juvenile,74.6,Supplemental
+county,McPherson,Long,Walleye,5/13/2026,"300,000",,Fry,0.0,Maintenance
+county,McPherson,Long,Yellow Perch,7/23/2026,"7,459",,Juvenile,74.6,Supplemental
+county,McPherson,Pudwill CFP,Rainbow Trout,4/8/2026,469,,Adult,1.1,Introductory
+county,McPherson,Pudwill CFP,Bluegill,5/19/2026,100,,Adult,6.0,Maintenance
+county,McPherson,Pudwill CFP,Largemouth Bass,5/19/2026,40,,Adult,2.3,Maintenance
+county,McPherson,Schumacher GPA,Walleye,5/13/2026,"300,000",,Fry,0.0,Maintenance
+county,McPherson,Schumacher GPA,Yellow Perch,7/23/2026,"7,459",,Juvenile,74.6,Supplemental
+county,McPherson,Schumacher NRP,Largemouth Bass,7/16/2026,107,,Juvenile,3.0,Supplemental
+county,McPherson,Twin,Yellow Perch,4/30/2026,600,,Adult,8.0,Maintenance
+county,McPherson,Twin,Walleye,5/13/2026,"300,000",,Fry,0.0,Maintenance
+county,McPherson,Twin,Yellow Perch,7/22/2026,"19,728",,Juvenile,74.6,Supplemental
+county,Meade,Curlew,Walleye,6/12/2026,"30,450",,Juvenile,"1,740.0",Maintenance
+county,Meade,Fort Meade BLM Pond,Channel Catfish,6/2/2026,75,,Adult,0.3,Maintenance
+county,Meade,Opal,Yellow Perch,4/22/2026,700,,Adult,4.0,Supplemental
+county,Meade,Sturgis City Pond,Rainbow Trout,3/9/2026,375,,Adult,1.1,Maintenance
+county,Meade,Sturgis City Pond,Rainbow Trout,4/9/2026,330,,Adult,1.0,Maintenance
+county,Minnehaha,Baltic Community Fishing Pond,Northern Pike,4/16/2026,25,,Adult,0.3,Maintenance
+county,Minnehaha,Baltic Community Fishing Pond,Largemouth Bass,5/13/2026,40,,Adult,2.3,Maintenance
+county,Minnehaha,Baltic Community Fishing Pond,Largemouth Bass,6/3/2026,15,,Adult,0.5,Maintenance
+county,Minnehaha,Clear,Walleye,5/12/2026,"250,000",,Fry,0.0,Maintenance
+county,Minnehaha,Covell Lake,Rainbow Trout,10/5/2026,"1,380",,Adult,1.0,Maintenance
+county,Minnehaha,Covell Lake,Rainbow Trout,10/12/2026,814,,Adult,1.0,Maintenance
+county,Minnehaha,Diamond,Channel Catfish,9/2/2026,"6,820",,Juvenile,62.0,Introductory
+county,Minnehaha,Family Park,Rainbow Trout,10/5/2026,"1,840",,Adult,1.0,Maintenance
+county,Minnehaha,Family Park,Largemouth Bass,10/6/2026,88,,Juvenile,2.0,Supplemental
+county,Minnehaha,Family Park,Rainbow Trout,10/6/2026,"1,840",,Adult,1.0,Maintenance
+county,Minnehaha,Family Park Urban Fishing Pond,Rainbow Trout,3/26/2026,"1,368",,Adult,1.7,Maintenance
+county,Minnehaha,Family Park Urban Fishing Pond,Rainbow Trout,3/26/2026,"1,037",,Adult,1.5,Maintenance
+county,Minnehaha,Family Park Urban Fishing Pond,Rainbow Trout,4/9/2026,"1,595",,Adult,1.4,Maintenance
+county,Minnehaha,Family Park Urban Fishing Pond,Largemouth Bass,5/13/2026,300,,Adult,2.3,Maintenance
+county,Minnehaha,Heritage Pond,Northern Pike,4/16/2026,25,,Adult,0.3,Maintenance
+county,Minnehaha,Heritage Pond,Largemouth Bass,5/13/2026,70,,Adult,2.3,Maintenance
+county,Minnehaha,Heritage Pond,Largemouth Bass,5/13/2026,40,,Adult,2.3,Maintenance
+county,Minnehaha,Heritage Pond,Largemouth Bass,6/3/2026,9,,Adult,0.5,Maintenance
+county,Minnehaha,Island,Walleye,4/24/2026,"110,000",,Fry,0.0,Experimental
+county,Minnehaha,Island,Walleye,5/7/2026,"110,000",,Fry,0.0,Maintenance
+county,Minnehaha,Island,Muskellunge,6/3/2026,45,,Adult,1.1,Maintenance
+county,Minnehaha,Island South,Walleye,6/11/2026,"4,460",,Juvenile,"1,276.0",Maintenance
+county,Minnehaha,Loss,Walleye,6/11/2026,"6,380",,Juvenile,"1,276.0",Maintenance
+county,Minnehaha,Outdoor Campus East Pond,Largemouth Bass,5/13/2026,50,,Adult,2.3,Maintenance
+county,Minnehaha,Outdoor Campus East Pond,Rainbow Trout,10/12/2026,904,,Adult,1.0,Maintenance
+county,Minnehaha,Scott,Saugeye,6/7/2026,"16,968",,Juvenile,"1,212.0",Maintenance
+county,Minnehaha,Scott,Yellow Perch,10/21/2026,401,,Adult,2.0,Supplemental
+county,Minnehaha,Scott,Yellow Perch,10/23/2026,763,,Adult,2.0,Supplemental
+county,Minnehaha,Wall,Channel Catfish,5/4/2026,"16,000",,Juvenile,49.0,Supplemental
+county,Minnehaha,Wall,Yellow Perch,10/28/2026,300,,Adult,2.0,Supplemental
+county,Moody,Trent Community Fishing Pond,Northern Pike,4/16/2026,25,,Adult,0.3,Maintenance
+county,Moody,Trent Community Fishing Pond,Largemouth Bass,5/13/2026,40,,Adult,2.3,Maintenance
+county,Moody,Trent Community Fishing Pond,Largemouth Bass,6/3/2026,25,,Adult,0.5,Maintenance
+county,Pennington,Battle Creek - Reach 3,Rainbow Trout,4/22/2026,200,,Adult,1.1,Maintenance
+county,Pennington,Boxelder City Pond,Largemouth Bass,5/13/2026,50,,Adult,2.3,Maintenance
+county,Pennington,Boxelder City Pond,Rainbow Trout,9/17/2026,50,,Adult,0.7,Maintenance
+county,Pennington,Canyon,Rainbow Trout,2/27/2026,"1,400",,Adult,0.6,Maintenance
+county,Pennington,Canyon,Rainbow Trout,3/19/2026,600,,Adult,0.6,Maintenance
+county,Pennington,Canyon,Rainbow Trout,4/22/2026,300,,Adult,1.1,Maintenance
+county,Pennington,Canyon,Rainbow Trout,5/29/2026,700,,Adult,1.5,Maintenance
+county,Pennington,Canyon,Rainbow Trout,6/15/2026,"1,300",,Adult,0.9,Maintenance
+county,Pennington,Canyon Lake,Rainbow Trout,9/21/2026,700,,Adult,0.8,Maintenance
+county,Pennington,Canyon Lake,Rainbow Trout,9/28/2026,"1,000",,Adult,0.9,Maintenance
+county,Pennington,Canyon Lake Park Ponds,Rainbow Trout,6/15/2026,300,,Adult,0.9,Maintenance
+county,Pennington,Canyon Lake Park Ponds,Rainbow Trout,9/21/2026,200,,Adult,0.8,Maintenance
+county,Pennington,Canyon Lake Park Ponds,Rainbow Trout,9/28/2026,200,,Adult,0.9,Maintenance
+county,Pennington,Canyon Park Ponds,Rainbow Trout,2/27/2026,400,,Adult,0.6,Maintenance
+county,Pennington,Canyon Park Ponds,Rainbow Trout,3/19/2026,300,,Adult,0.6,Maintenance
+county,Pennington,Canyon Park Ponds,Rainbow Trout,4/28/2026,300,,Adult,1.1,Maintenance
+county,Pennington,Canyon Park Ponds,Rainbow Trout,5/29/2026,300,,Adult,0.9,Maintenance
+county,Pennington,Deerfield,Rainbow Trout,4/20/2026,"1,860",,Adult,1.1,Maintenance
+county,Pennington,Deerfield,Rainbow Trout,4/20/2026,473,,Adult,1.0,Maintenance
+county,Pennington,Deerfield,Rainbow Trout,4/21/2026,"1,167",,Adult,1.0,Maintenance
+county,Pennington,Deerfield,Walleye,6/11/2026,"30,700",,Juvenile,434.9,Maintenance
+county,Pennington,Deerfield,Walleye,7/15/2026,"24,737",,,34.5,Maintenance
+county,Pennington,Deerfield,Rainbow Trout,8/27/2026,"1,408",,Adult,0.8,Maintenance
+county,Pennington,Deerfield,Rainbow Trout,8/28/2026,"1,408",,Adult,0.8,Maintenance
+county,Pennington,Deerfield,Rainbow Trout,9/9/2026,880,,Adult,0.8,Maintenance
+county,Pennington,Deerfield,Rainbow Trout,9/9/2026,396,,Adult,0.6,Maintenance
+county,Pennington,Horsethief,Rainbow Trout,3/18/2026,"1,500",,Adult,0.6,Maintenance
+county,Pennington,Horsethief,Rainbow Trout,4/9/2026,"1,500",,Adult,1.3,Maintenance
+county,Pennington,Horsethief,Rainbow Trout,6/15/2026,"1,500",,Adult,0.9,Maintenance
+county,Pennington,Jackon Blvd Pond,Rainbow Trout,3/19/2026,200,,Adult,0.5,Maintenance
+county,Pennington,Jackon Blvd Pond,Channel Catfish,3/27/2026,60,,Adult,1.0,Supplemental
+county,Pennington,Jackon Blvd Pond,Rainbow Trout,4/8/2026,273,,Adult,1.4,Maintenance
+county,Pennington,Jackon Blvd Pond,White Bass,5/13/2026,30,,Adult,1.0,Introductory
+county,Pennington,Jackon Blvd Pond,Largemouth Bass,5/13/2026,40,,Adult,2.3,Maintenance
+county,Pennington,Jackon Blvd Pond,Channel Catfish,5/29/2026,50,,Adult,0.3,Maintenance
+county,Pennington,Jackson Blvd Pond,Rainbow Trout,9/17/2026,30,,Adult,0.7,Maintenance
+county,Pennington,Jackson Blvd Pond,Channel Catfish,10/1/2026,54,,Adult,0.4,Maintenance
+county,Pennington,Longview,White Bass,5/13/2026,90,,Adult,1.0,Introductory
+county,Pennington,Longview,Largemouth Bass,5/13/2026,120,,Adult,2.3,Maintenance
+county,Pennington,Longview,Channel Catfish,5/29/2026,100,,Adult,0.3,Maintenance
+county,Pennington,Longview Pond,Rainbow Trout,11/9/2026,250,,Adult,1.3,Maintenance
+county,Pennington,Major,Rainbow Trout,3/23/2026,500,,Adult,0.5,Maintenance
+county,Pennington,Major,Rainbow Trout,5/12/2026,400,,Adult,1.1,Maintenance
+county,Pennington,Major Lake,Rainbow Trout,9/15/2026,200,,Adult,0.7,Maintenance
+county,Pennington,Medicine Mountain Boy Scout Camp,Rainbow Trout,4/15/2026,200,,Adult,1.5,Maintenance
+county,Pennington,Medicine Mountain Boy Scout Camp,Rainbow Trout,6/10/2026,350,,Adult,1.5,Maintenance
+county,Pennington,Medicine Mountain Boy Scout Camp,Rainbow Trout,9/18/2026,200,,Adult,0.7,Maintenance
+county,Pennington,Memorial Pond,Rainbow Trout,3/19/2026,330,,Adult,0.5,Maintenance
+county,Pennington,Memorial Pond,Channel Catfish,3/23/2026,300,,Adult,1.0,Supplemental
+county,Pennington,Memorial Pond,Rainbow Trout,4/8/2026,400,,Adult,1.4,Maintenance
+county,Pennington,Memorial Pond,Channel Catfish,5/29/2026,75,,Adult,0.3,Maintenance
+county,Pennington,Memorial Pond,Rainbow Trout,9/21/2026,400,,Adult,0.8,Maintenance
+county,Pennington,Mitchell,Rainbow Trout,3/23/2026,200,,Adult,0.5,Maintenance
+county,Pennington,Mitchell,Rainbow Trout,5/12/2026,200,,Adult,1.1,Maintenance
+county,Pennington,Mitchell,Rainbow Trout,9/15/2026,200,,Adult,0.7,Maintenance
+county,Pennington,New Underwood Dam,Channel Catfish,3/19/2026,600,,Juvenile,1.0,Supplemental
+county,Pennington,Newton Fork Dam,Rainbow Trout,3/23/2026,150,,Adult,0.5,Maintenance
+county,Pennington,Newton Fork Dam,Rainbow Trout,5/12/2026,300,,Adult,1.1,Maintenance
+county,Pennington,Newton Fork Dam,Rainbow Trout,9/15/2026,150,,Adult,0.7,Maintenance
+county,Pennington,Outdoor Campus West Display Pond,Rainbow Trout,3/19/2026,150,,Adult,0.5,Maintenance
+county,Pennington,Outdoor Campus West Display Pond,Rainbow Trout,4/8/2026,191,,Adult,1.4,Maintenance
+county,Pennington,Outdoor Campus West Display Pond,Rainbow Trout,5/7/2026,100,,Adult,1.0,Maintenance
+county,Pennington,Outdoor Campus West Display Pond,Rainbow Trout,5/29/2026,150,,Adult,0.9,Maintenance
+county,Pennington,Outdoor Campus West Display Pond,Rainbow Trout,6/15/2026,300,,Adult,0.9,Maintenance
+county,Pennington,Outdoor Campus West Display Pond,Rainbow Trout,9/3/2026,150,,Adult,0.7,Maintenance
+county,Pennington,Outdoor Campus West Display Pond,Rainbow Trout,9/17/2026,150,,Adult,0.7,Maintenance
+county,Pennington,Outdoor Campus West Display Pond,Rainbow Trout,9/28/2026,150,,Adult,0.9,Maintenance
+county,Pennington,Outdoor Campus West Display Pond,Rainbow Trout,10/26/2026,150,,Adult,0.6,Maintenance
+county,Pennington,Outdoor Campus West Pond,Channel Catfish,3/27/2026,60,,Adult,1.0,Supplemental
+county,Pennington,Outdoor Campus West Pond,White Bass,5/13/2026,25,,Adult,1.0,Introductory
+county,Pennington,Outdoor Campus West Pond,Largemouth Bass,5/13/2026,60,,Adult,2.3,Maintenance
+county,Pennington,Outdoor Campus West Pond,Channel Catfish,5/29/2026,50,,Adult,0.3,Maintenance
+county,Pennington,Pactola Reservoir,Rainbow Trout,3/9/2026,"1,026",,Adult,0.3,Maintenance
+county,Pennington,Pactola Reservoir,Rainbow Trout,3/9/2026,"1,730",,Adult,0.4,Maintenance
+county,Pennington,Pactola Reservoir,Rainbow Trout,4/2/2026,496,,Adult,0.3,Maintenance
+county,Pennington,Pactola Reservoir,Rainbow Trout,4/7/2026,440,,Adult,0.2,Maintenance
+county,Pennington,Pactola Reservoir,Rainbow Trout,4/9/2026,500,,Adult,0.3,Maintenance
+county,Pennington,Pactola Reservoir,Rainbow Trout,4/14/2026,520,,Adult,0.3,Maintenance
+county,Pennington,Pactola Reservoir,Rainbow Trout,4/21/2026,440,,Adult,0.2,Maintenance
+county,Pennington,Pactola Reservoir,Rainbow Trout,8/31/2026,440,,Adult,0.2,Maintenance
+county,Pennington,Pactola Reservoir,Rainbow Trout,8/31/2026,440,,Adult,0.2,Maintenance
+county,Pennington,Pactola Reservoir,Rainbow Trout,9/1/2026,880,,Adult,0.2,Maintenance
+county,Pennington,Pactola Reservoir,Rainbow Trout,9/2/2026,880,,Adult,0.2,Maintenance
+county,Pennington,Pactola Reservoir,Rainbow Trout,9/3/2026,440,,Adult,0.2,Maintenance
+county,Pennington,Pactola Reservoir,Rainbow Trout,9/3/2026,472,,Adult,0.3,Maintenance
+county,Pennington,Pactola Reservoir,Rainbow Trout,9/4/2026,944,,Adult,0.3,Maintenance
+county,Pennington,Pactola Reservoir,Rainbow Trout,9/8/2026,472,,Adult,0.3,Maintenance
+county,Pennington,Pactola Reservoir,Rainbow Trout,9/9/2026,472,,Adult,0.3,Maintenance
+county,Pennington,Rapid Creek - Section 3,Rainbow Trout,4/8/2026,150,,Adult,1.4,Maintenance
+county,Pennington,Rapid Creek - Section 3,Rainbow Trout,5/7/2026,200,,Adult,1.0,Maintenance
+county,Pennington,Rapid Creek - Section 3,Rainbow Trout,9/17/2026,300,,Adult,0.7,Maintenance
+county,Pennington,Rapid Creek - Section 6,Rainbow Trout,4/8/2026,250,,Adult,1.4,Maintenance
+county,Pennington,Rapid Creek - Section 6,Rainbow Trout,5/7/2026,250,,Adult,1.0,Maintenance
+county,Pennington,Roosevelt,Channel Catfish,3/23/2026,225,,Adult,1.0,Maintenance
+county,Pennington,Roosevelt,Channel Catfish,3/27/2026,100,,Adult,1.0,Maintenance
+county,Pennington,Roosevelt,White Bass,5/13/2026,40,,Adult,1.0,Introductory
+county,Pennington,Roosevelt,Largemouth Bass,5/13/2026,110,,Adult,2.3,Maintenance
+county,Pennington,Roosevelt,Channel Catfish,5/29/2026,50,,Adult,0.3,Maintenance
+county,Pennington,Sheridan,Rainbow Trout,4/8/2026,"1,488",,Adult,0.8,Maintenance
+county,Pennington,Sheridan,Rainbow Trout,4/13/2026,"1,760",,Adult,1.0,Maintenance
+county,Pennington,Sheridan,Rainbow Trout,4/15/2026,"1,760",,Adult,1.0,Maintenance
+county,Pennington,Sheridan,Walleye,4/18/2026,"580,000",,Fry,0.0,Maintenance
+county,Pennington,Sheridan,Walleye,5/21/2026,"32,271",,Fry,"1,090.6",Maintenance
+county,Pennington,Sheridan,Rainbow Trout,10/15/2026,"1,186",,Adult,1.0,Maintenance
+county,Pennington,Sheridan,Rainbow Trout,10/15/2026,"1,840",,Adult,1.0,Maintenance
+county,Pennington,Sheridan,Rainbow Trout,10/15/2026,"2,088",,Adult,1.6,Maintenance
+county,Pennington,Slate Creek Dam,Rainbow Trout,5/27/2026,250,,Adult,0.9,Maintenance
+county,Pennington,Spring Creek - Section 3,Rainbow Trout,3/24/2026,800,,Adult,1.5,Maintenance
+county,Pennington,Spring Creek - Section 3,Rainbow Trout,4/15/2026,200,,Adult,1.5,Maintenance
+county,Pennington,Sunday Gulch Pond,Rainbow Trout,4/15/2026,400,,Adult,1.5,Maintenance
+county,Pennington,Sunday Gulch Pond,Rainbow Trout,5/27/2026,400,,Adult,0.9,Maintenance
+county,Pennington,Sunday Gulch Pond,Rainbow Trout,6/10/2026,500,,Adult,1.5,Maintenance
+county,Pennington,Sunday Gulch Pond,Rainbow Trout,9/11/2026,"1,000",,Adult,0.7,Maintenance
+county,Pennington,Tick Park,Channel Catfish,3/23/2026,150,,Adult,1.0,Maintenance
+county,Pennington,Tick Park,Northern Pike,4/1/2026,30,,Adult,1.0,Maintenance
+county,Pennington,Tick Park,White Bass,5/13/2026,90,,Adult,1.0,Introductory
+county,Pennington,Tick Park,Largemouth Bass,5/13/2026,120,,Adult,2.3,Maintenance
+county,Pennington,Tick Park,Channel Catfish,5/29/2026,50,,Adult,0.3,Maintenance
+county,Perkins,Coal Springs,Walleye,6/12/2026,"19,877",,Juvenile,"1,807.0",Maintenance
+county,Perkins,Flat Creek Dam,Yellow Perch,4/22/2026,"1,000",,Adult,4.0,Supplemental
+county,Perkins,Flat Creek Dam,Walleye,6/12/2026,"30,719",,Juvenile,"1,807.0",Maintenance
+county,Perkins,Lemmon East,Yellow Perch,4/22/2026,"1,000",,Adult,4.0,Supplemental
+county,Perkins,Owen Dam,Yellow Perch,4/22/2026,"1,000",,Adult,4.0,Supplemental
+county,Perkins,Owen Dam,Gizzard Shad,5/14/2026,100,,Adult,2.0,Supplemental
+county,Perkins,Owen Dam,Walleye,6/12/2026,"19,877",,Juvenile,"1,807.0",Maintenance
+county,Perkins,Shadehill Reservoir,Walleye,5/11/2026,"5,000,000",,Fry,0.0,Maintenance
+county,Perkins,Shadehill Reservoir,Gizzard Shad,5/13/2026,500,,Adult,2.0,Supplemental
+county,Perkins,Shadehill Reservoir,Gizzard Shad,5/14/2026,510,,Adult,2.0,Supplemental
+county,Perkins,Sorum Dam,Walleye,6/12/2026,"19,877",,Juvenile,"1,807.0",Maintenance
+county,Perkins,US Forest Service Pasture 9,Rainbow Trout,4/13/2026,600,,Adult,1.2,Maintenance
+county,Perkins,US Forest Service Pasture 9,Rainbow Trout,10/9/2026,600,,Adult,0.8,Maintenance
+county,Potter,Potts,Largemouth Bass,5/28/2026,150,,Adult,1.4,Maintenance
+county,Potter,Simon,Channel Catfish,8/3/2026,21,,Adult,0.5,Supplemental
+county,Roberts,Drywood North,Walleye,5/12/2026,"600,000",,Fry,0.0,Maintenance
+county,Sanborn,Prior Lake CFP,Bluegill,9/10/2026,300,,Adult,5.0,Supplemental
+county,Sanborn,Prior Lake CFP,Channel Catfish,9/10/2026,20,,Adult,0.3,Supplemental
+county,Sanborn,Prior Lake CFP,Black Crappie,9/10/2026,80,,Adult,5.0,Supplemental
+county,Sanborn,Prior Lake CFP,Largemouth Bass,9/10/2026,20,,Adult,3.0,Supplemental
+county,Sanborn,Prior Lake CFP,Rainbow Trout,10/7/2026,500,,Adult,1.0,Maintenance
+county,Sanborn,Prior Lake Community Fishing Pond,Northern Pike,4/17/2026,36,,Adult,0.3,Maintenance
+county,Sanborn,Prior Lake Community Fishing Pond,Largemouth Bass,5/11/2026,100,,Adult,2.0,Supplemental
+county,Spink,Cottonwood,Walleye,5/12/2026,"825,000",,Fry,0.0,Maintenance
+county,Spink,Mud,Walleye,5/12/2026,"200,000",,Fry,0.0,Maintenance
+county,Spink,Redfield,Saugeye,5/12/2026,"175,000",,Fry,0.0,Maintenance
+county,Spink,Twin,Walleye,5/12/2026,"625,000",,Fry,0.0,Maintenance
+county,Stanley,Hayes,Largemouth Bass,5/27/2026,175,,Adult,1.4,Maintenance
+county,Sully,Cottonwood,Black Crappie,3/27/2026,374,,Adult,4.0,Transfer
+county,Sully,"Morris, Milt Farm Pond",Rainbow Trout,10/12/2026,678,,Adult,1.0,Maintenance
+county,Sully,"Morris, Milt Farm Pond Managed Fishery",Channel Catfish,3/19/2026,17,,Adult,0.2,Transfer
+county,Sully,"Morris, Milt Farm Pond Managed Fishery",Black Crappie,3/27/2026,50,,Adult,4.0,Transfer
+county,Sully,"Morris, Milt Farm Pond Managed Fishery",Yellow Perch,4/30/2026,500,Y,Adult,10.0,Supplemental
+county,Sully,"Morris, Milt Farm Pond Managed Fishery",White Bass,5/13/2026,45,,Adult,0.8,Transfer
+county,Sully,"Morris, Milt Farm Pond Managed Fishery",Largemouth Bass,5/21/2026,149,,Adult,1.4,Maintenance
+county,Sully,"Morris, Milt Farm Pond Managed Fishery",Bluegill,5/28/2026,190,,Adult,8.0,Transfer
+county,Sully,"Morris, Milt Farm Pond Managed Fishery",Smallmouth Bass,6/2/2026,25,,Adult,0.7,Transfer
+county,Sully,Sully,Northern Pike,3/23/2026,100,,Adult,0.3,Transfer
+county,Sully,Sully,Northern Pike,3/24/2026,130,,Adult,0.3,Transfer
+county,Tripp,Roosevelt,Saugeye,10/6/2026,"3,141",,Juvenile,9.0,Maintenance
+county,Tripp,Winner City Pond,Black Crappie,3/20/2026,95,,Adult,2.0,Maintenance
+county,Tripp,Winner City Pond,White Bass,5/13/2026,52,,Adult,1.0,Maintenance
+county,Tripp,Winner City Pond,Largemouth Bass,5/18/2026,55,,Adult,2.0,Maintenance
+county,Tripp,Winner City Pond,Bluegill,5/18/2026,100,,Adult,4.0,Maintenance
+county,Tripp,Winner City Pond,Rainbow Trout,10/20/2026,300,,Adult,0.6,Maintenance
+county,Turner,Hurley Community Fishing Pond,Largemouth Bass,5/13/2026,50,,Adult,2.3,Maintenance
+county,Turner,Marion Community Fishing Pond,Largemouth Bass,5/13/2026,50,,Adult,2.3,Maintenance
+county,Turner,Swan,Walleye,6/11/2026,"15,312",,Juvenile,"1,276.0",Maintenance
+county,Union,Elk Point Community Fishing Pond,Largemouth Bass,5/13/2026,50,,Adult,2.3,Maintenance
+county,Union,Elk Point Community Fishing Pond,Bluegill,8/18/2026,75,,Adult,5.0,Supplemental
+county,Union,Elk Point Community Fishing Pond,Black Crappie,8/18/2026,50,,Adult,5.0,Supplemental
+county,Union,Elk Point Community Fishing Pond,Channel Catfish,8/18/2026,5,,Adult,0.3,Supplemental
+county,Union,McCook,Saugeye,6/7/2026,"46,056",,Juvenile,"1,212.0",Maintenance
+county,Walworth,Spring,Bluegill,5/27/2026,300,,Adult,10.9,Maintenance
+county,Yankton,Beaver,Saugeye,5/12/2026,"100,000",,Fry,0.0,Maintenance
+county,Yankton,Kubal Fish Management Agreement,Largemouth Bass,5/13/2026,50,,Adult,2.3,Maintenance
+county,Yankton,Marindahl,Saugeye,5/12/2026,"200,000",,Fry,0.0,Maintenance
+county,Yankton,Marindahl,Largemouth Bass,5/13/2026,150,,Adult,2.3,Maintenance
+county,Yankton,Mission Hill Community Fishing Pond,Largemouth Bass,5/13/2026,50,,Adult,2.3,Maintenance
+county,Yankton,Mission Hill Community Fishing Pond,Bluegill,8/18/2026,75,,Adult,5.0,Supplemental
+county,Yankton,Mission Hill Community Fishing Pond,Black Crappie,8/18/2026,50,,Adult,5.0,Supplemental
+county,Yankton,Mission Hill Community Fishing Pond,Channel Catfish,8/18/2026,5,,Adult,0.3,Supplemental
+county,Yankton,Westside Community Fishing Pond,Largemouth Bass,5/13/2026,50,,Adult,2.3,Maintenance
+missouri-river,,,,9/9/2026,,,,,
+missouri-river,,,,9/10/2026,,,,,
+missouri-river,,,,10/19/2026,,,,,
+missouri-river,,,Rainbow Trout,3/5/2026,,,,,
+missouri-river,,,Rainbow Trout,3/19/2026,,,,,
+missouri-river,,,Rainbow Trout,3/24/2026,,,,,
+missouri-river,,,,6/8/2026,,,,,
+missouri-river,,,,6/8/2026,,,,,
+missouri-river,,,,6/8/2026,,,,,
+missouri-river,,,,6/9/2026,,,,,
+missouri-river,,,,6/9/2026,,,,,
+missouri-river,,,,6/10/2026,,,,,
+missouri-river,,,,6/10/2026,,,,,
+missouri-river,,,,6/10/2026,,,,,
+missouri-river,,,,6/10/2026,,,,,
+missouri-river,,,,6/12/2026,,,,,
+missouri-river,,,,6/13/2026,,,,,
+missouri-river,,,Chinook Salmon,10/21/2026,,,,,
+missouri-river,,,Chinook Salmon,10/26/2026,,,,,
+missouri-river,,,Chinook Salmon,10/27/2026,,,,,
+missouri-river,,,,5/28/2026,,,,,
+missouri-river,,,,5/28/2026,,,,,
+missouri-river,,,,6/8/2026,,,,,
+missouri-river,,,,6/9/2026,,,,,
+missouri-river,,,Chinook Salmon,3/30/2026,,,,,
+missouri-river,,,Chinook Salmon,3/30/2026,,,,,
+missouri-river,,,Chinook Salmon,3/30/2026,,,,,
+missouri-river,,,Chinook Salmon,3/31/2026,,,,,
+missouri-river,,,Chinook Salmon,4/1/2026,,,,,
+missouri-river,,,,5/12/2026,,,,,

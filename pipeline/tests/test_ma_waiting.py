@@ -555,3 +555,72 @@ def test_waiting_never_rescues_a_state_that_is_not_old(ma_dir):
     _write(ma_dir, _checks(last_success_at="2026-11-12T13:22:11Z"))
     [reading] = freshness.check(ma_dir, {"MA": SOURCES["MA"]}, now=NOW)
     assert reading.status == "fresh"
+
+
+HUB_V3_RETIRED_410 = {
+    "message": (
+        "This API is no longer supported. Use Hub OGC Search API "
+        "https://hub.arcgis.com/api/search/definition/ for content search and "
+        "Hub Download API https://hub.arcgis.com/api/download/v1/definition/ "
+        "for downloads"
+    ),
+    "status": 410,
+}
+
+
+def test_retired_hub_v3_410_waits_in_winter_and_validates_v2_schema(tmp_path: Path):
+    import jsonschema
+
+    states, history = _stale_run(tmp_path, httpx.Response(410, json=HUB_V3_RETIRED_410))
+    stale = json.loads((states / "ma.json").read_text("utf-8"))["checks"]["stale_copy"]
+    assert stale == {
+        "checked_at": "2026-11-14T17:25:22Z",
+        "source_last_edit_at": None,
+        "source_record_count": None,
+        "copy_record_count": 150,
+        "metadata_retired": True,
+    }
+    assert StateHistory.load(states / "ma.json", "MA").checks.stale_copy == (
+        history.checks.stale_copy
+    )
+
+    v1 = _v1(tmp_path / "v1")
+    v2 = snapshot_v2.build_snapshot_v2(
+        v1, [(SOURCES["MA"], history)], generated_at=GENERATED
+    )
+    schema = json.loads(V2_SCHEMA.read_text("utf-8"))
+    jsonschema.validate(v2, schema)
+    ma_entry = next(s for s in v2["states"] if s["code"] == "MA")
+    assert ma_entry["checks"]["stale_copy"]["metadata_retired"] is True
+
+    winter = dt.datetime(2027, 1, 1, 18, 0, tzinfo=dt.UTC)
+    [reading] = freshness.check(states, {"MA": SOURCES["MA"]}, now=winter)
+    assert reading.fresh and reading.status == "waiting"
+    assert reading.waiting is not None and "HTTP 410" in reading.waiting
+
+    # Negative control 1: on 2027-03-01 (spring stocking), the winter wait ends and goes red.
+    spring = dt.datetime(2027, 3, 1, 0, 0, tzinfo=dt.UTC)
+    [spring_reading] = freshness.check(states, {"MA": SOURCES["MA"]}, now=spring)
+    assert not spring_reading.fresh and spring_reading.status == "STUCK"
+    assert (
+        spring_reading.problem is not None
+        and "winter wait ended 2027-03-01" in spring_reading.problem
+    )
+
+
+@pytest.mark.parametrize(
+    "bad_410",
+    [
+        httpx.Response(410, text="<html>Gone</html>"),
+        httpx.Response(410, json={"message": "Dataset deleted", "status": 410}),
+        httpx.Response(404, json=HUB_V3_RETIRED_410),
+    ],
+    ids=["html-410", "non-retirement-410", "404-with-410-body"],
+)
+def test_non_retirement_410_or_404_stays_stuck(tmp_path: Path, bad_410: httpx.Response):
+    states, _ = _stale_run(tmp_path, bad_410)
+    stale = json.loads((states / "ma.json").read_text("utf-8"))["checks"]["stale_copy"]
+    assert "metadata_retired" not in stale
+    winter = dt.datetime(2027, 1, 1, 18, 0, tzinfo=dt.UTC)
+    [reading] = freshness.check(states, {"MA": SOURCES["MA"]}, now=winter)
+    assert not reading.fresh and reading.status == "STUCK"

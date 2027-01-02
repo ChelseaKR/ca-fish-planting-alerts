@@ -2106,6 +2106,25 @@ sentence below as written.
   again, likely in March. If Hub still has not rebuilt the file then, the
   job goes red, and that red is real.
 
+### Addendum 2027-01-01: Hub retired `/api/v3/datasets` with HTTP 410
+
+- **What changed upstream.** Esri retired ArcGIS Hub API v3:
+  `GET /api/v3/datasets/<id>_0` now answers `HTTP 410 Gone` (`"This API is no
+  longer supported. Use Hub OGC Search API ..."`), while Hub's replacement
+  `/api/search/v1/collections/all/items/<id>` dropped per-layer endpoints
+  (`_0` is `404`) and exposes only the item card's `modified` date
+  (`2026-04-14`), not `layer.editingInfo.lastEditDate` or `recordCount`.
+  `services1.arcgis.com` and `mass.gov` remain off-limits (0034).
+- **Rule.** When `DOWNLOAD_URL` still answers `cacheStatus` `"stale"` and
+  `METADATA_URL` answers `HTTP 410` with Hub's retirement JSON on that same
+  attempt, `checks.stale_copy` records `metadata_retired: true` (leaving
+  `source_last_edit_at` and `source_record_count` `null`, never guessed).
+  Before `2027-03-01T00:00:00Z`, `cfpa.freshness` and `check_publish_health`
+  treat that state as `waiting`. Any other metadata failure (`500`, `403`,
+  `404`, non-JSON `410`, or unparseable `source_last_edit_at`) stays `STUCK`,
+  any rebuilt file (`cacheStatus` not `"stale"`) is read normally, and on
+  `2027-03-01` (spring stocking) an un-rebuilt stale cache goes red again.
+
 ## 0072 — A line to /gifts/ on California water pages, 2026-11-27 to 2026-12-26 (2026-11-15)
 
 Proposed in the Trout Truck money brief of 2026-11-15 (action 3, outside

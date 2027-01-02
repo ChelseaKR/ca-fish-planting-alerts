@@ -251,6 +251,27 @@ def layer_facts(text: str) -> tuple[dt.datetime | None, int | None]:
     return edited, records
 
 
+def _is_retired_hub_v3(exc: StateFetchError) -> bool:
+    """Hub answered HTTP 410 saying /api/v3/datasets is no longer supported."""
+    cause = exc.__cause__
+    if (
+        not isinstance(cause, httpx.HTTPStatusError)
+        or cause.response.status_code != 410
+    ):
+        return False
+    try:
+        doc = json.loads(cause.response.text)
+    except json.JSONDecodeError:
+        return False
+    msg = doc.get("message") if isinstance(doc, dict) else None
+    return (
+        isinstance(doc, dict)
+        and doc.get("status") == 410
+        and isinstance(msg, str)
+        and "no longer supported" in msg.lower()
+    )
+
+
 def _stale_copy_error(
     client: httpx.Client,
     user_agent: str,
@@ -260,17 +281,22 @@ def _stale_copy_error(
     """The failed check for a stale Hub file, with what Hub's metadata says
     about MassWildlife's layer: one more request, after the Crawl-delay. If
     it cannot be read, both facts are unknown (DECISIONS 0071), which the
-    freshness watchdog counts as stuck."""
+    freshness watchdog counts as stuck unless Hub answered HTTP 410 retiring
+    the v3 metadata API during the winter off-season."""
     edited: dt.datetime | None = None
     records: int | None = None
+    retired = False
     try:
         check_robots_strict(client, METADATA_URL, user_agent)
         sleep(delay)
         edited, records = layer_facts(get_text(client, METADATA_URL, user_agent).text)
-    except StateFetchError:
-        pass
+    except StateFetchError as exc:
+        retired = _is_retired_hub_v3(exc)
     facts = (
-        "MassWildlife's layer was last edited "
+        "Hub retired its v3 layer-metadata API (HTTP 410), so MassWildlife's "
+        "last edit and record count are unavailable there"
+        if retired
+        else "MassWildlife's layer was last edited "
         + (edited.strftime("%Y-%m-%d %H:%M UTC") if edited else "(unknown)")
         + ", with "
         + (str(records) if records is not None else "an unknown number of")
@@ -282,6 +308,7 @@ def _stale_copy_error(
         f"so the file is not current; not read. {facts}",
         source_last_edit_at=edited,
         source_record_count=records,
+        metadata_retired=retired,
     )
 
 

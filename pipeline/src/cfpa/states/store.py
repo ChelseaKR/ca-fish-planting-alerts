@@ -147,9 +147,10 @@ class StaleCopy:
     source_last_edit_at: dt.datetime | None
     source_record_count: int | None
     copy_record_count: int
+    metadata_retired: bool = False
 
     def to_json(self) -> dict[str, Any]:
-        return {
+        out: dict[str, Any] = {
             "checked_at": _iso_z(self.checked_at),
             "source_last_edit_at": _iso_z(self.source_last_edit_at)
             if self.source_last_edit_at
@@ -157,16 +158,21 @@ class StaleCopy:
             "source_record_count": self.source_record_count,
             "copy_record_count": self.copy_record_count,
         }
+        if self.metadata_retired:
+            out["metadata_retired"] = True
+        return out
 
     @classmethod
     def from_json(cls, d: dict[str, Any]) -> StaleCopy:
         edited = d.get("source_last_edit_at")
         count = d.get("source_record_count")
+        retired = d.get("metadata_retired")
         return cls(
             checked_at=_parse_dt(d["checked_at"]),
             source_last_edit_at=_parse_dt(edited) if edited else None,
             source_record_count=int(count) if count is not None else None,
             copy_record_count=int(d["copy_record_count"]),
+            metadata_retired=retired is True,
         )
 
 
@@ -526,6 +532,7 @@ def record_failure(
     source_last_edit_at: dt.datetime | None = None,
     source_record_count: int | None = None,
     stale_copy: bool = False,
+    metadata_retired: bool = False,
 ) -> StateHistory:
     """The fetch failed or was refused: say so, change no data. With
     ``stale_copy``, the failure was the host's own stale flag, and what its
@@ -543,6 +550,7 @@ def record_failure(
                 source_last_edit_at=source_last_edit_at,
                 source_record_count=source_record_count,
                 copy_record_count=records_in_last_good_read(history),
+                metadata_retired=metadata_retired,
             )
             if stale_copy
             else None,

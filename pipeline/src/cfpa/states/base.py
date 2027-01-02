@@ -77,10 +77,12 @@ class StaleCopyError(StateFetchError):
         *,
         source_last_edit_at: dt.datetime | None,
         source_record_count: int | None,
+        metadata_retired: bool = False,
     ) -> None:
         super().__init__(message)
         self.source_last_edit_at = source_last_edit_at
         self.source_record_count = source_record_count
+        self.metadata_retired = metadata_retired
 
 
 class RobotsUnreadableError(StateFetchError):

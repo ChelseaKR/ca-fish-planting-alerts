@@ -2,10 +2,10 @@
   "schema": "cfpa-state-history-v1",
   "state": "TN",
   "checks": {
-    "last_attempt_at": "2027-01-02T01:18:13Z",
+    "last_attempt_at": "2027-01-02T13:21:38Z",
     "last_success_at": "2027-01-01T18:49:21Z",
     "last_attempt_ok": false,
-    "last_error": "robots.txt at https://www.tn.gov/robots.txt answered HTTP 403; an unreadable robots.txt puts the host off-limits",
+    "last_error": "robots.txt at https://www.tn.gov/robots.txt could not be fetched ([Errno 104] Connection reset by peer); the host is off-limits",
     "content_sha256": "8660dca953939ac53cd005ee7f9ae319a5a0bb1bc88b0b478d86dfd6816234b0",
     "last_modified": null,
     "read_method": "manual",
